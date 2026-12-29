@@ -5,3 +5,7 @@ bottle_rocket_short/bottle_rocket_explainer_short_download.mp4
 bottle_rocket_3d/frames_3d/
 bottle_rocket_3d/preview_3d/
 bottle_rocket_3d/final_qa_frames/
+bottle_rocket_3d_v2/frames_v2/
+bottle_rocket_3d_v2/test_frames/
+bottle_rocket_3d_v2/preview_v2/
+bottle_rocket_3d_v2/test_concat.txt
