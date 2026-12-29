@@ -2,3 +2,6 @@ bottle_rocket_short/vo_clips/
 bottle_rocket_short/preview_frames/
 bottle_rocket_short/*.wav
 bottle_rocket_short/bottle_rocket_explainer_short_download.mp4
+bottle_rocket_3d/frames_3d/
+bottle_rocket_3d/preview_3d/
+bottle_rocket_3d/final_qa_frames/
