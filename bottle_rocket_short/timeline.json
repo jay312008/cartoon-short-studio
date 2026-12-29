@@ -1,0 +1,1880 @@
+{
+  "total_duration": 40.078,
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "index": 0,
+      "id": "air_hop",
+      "text": "Fill a plastic bottle with air, and it barely hops.",
+      "start": 0.0,
+      "end": 3.108,
+      "duration": 3.108,
+      "words": [
+        {
+          "word": "Fill",
+          "start": 0.1,
+          "end": 0.312,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "a",
+          "start": 0.3232,
+          "end": 0.379,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "plastic",
+          "start": 0.3902,
+          "end": 0.8143,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "bottle",
+          "start": 0.8255,
+          "end": 1.0933,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "with",
+          "start": 1.1045,
+          "end": 1.2384,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "air",
+          "start": 1.2495,
+          "end": 1.4727,
+          "highlight": true,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "and",
+          "start": 1.7295,
+          "end": 1.7852,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "it",
+          "start": 1.7964,
+          "end": 1.8857,
+          "highlight": false,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "barely",
+          "start": 1.8969,
+          "end": 2.1648,
+          "highlight": true,
+          "scene_id": "air_hop"
+        },
+        {
+          "word": "hops",
+          "start": 2.1759,
+          "end": 2.6,
+          "highlight": true,
+          "scene_id": "air_hop"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "water_blast",
+      "text": "Add one-third water, and it blasts over a hundred feet.",
+      "start": 3.108,
+      "end": 6.448,
+      "duration": 3.34,
+      "words": [
+        {
+          "word": "Add",
+          "start": 3.208,
+          "end": 3.42,
+          "highlight": false,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "one-third",
+          "start": 3.4312,
+          "end": 3.7883,
+          "highlight": true,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "water",
+          "start": 3.7995,
+          "end": 4.1455,
+          "highlight": true,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "and",
+          "start": 4.391,
+          "end": 4.4468,
+          "highlight": false,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "it",
+          "start": 4.458,
+          "end": 4.5473,
+          "highlight": false,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "blasts",
+          "start": 4.5585,
+          "end": 4.9714,
+          "highlight": true,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "over",
+          "start": 4.9825,
+          "end": 5.1723,
+          "highlight": false,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "a",
+          "start": 5.1835,
+          "end": 5.217,
+          "highlight": false,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "hundred",
+          "start": 5.2281,
+          "end": 5.5406,
+          "highlight": true,
+          "scene_id": "water_blast"
+        },
+        {
+          "word": "feet",
+          "start": 5.5518,
+          "end": 5.9089,
+          "highlight": false,
+          "scene_id": "water_blast"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "drill_cork",
+      "text": "First, drill a tight hole straight through a rubber cork.",
+      "start": 6.448,
+      "end": 9.492,
+      "duration": 3.044,
+      "words": [
+        {
+          "word": "First",
+          "start": 6.548,
+          "end": 7.0391,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "drill",
+          "start": 7.1842,
+          "end": 7.3404,
+          "highlight": true,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "a",
+          "start": 7.3516,
+          "end": 7.4074,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "tight",
+          "start": 7.4185,
+          "end": 7.6752,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "hole",
+          "start": 7.6864,
+          "end": 7.9319,
+          "highlight": true,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "straight",
+          "start": 7.9431,
+          "end": 8.2332,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "through",
+          "start": 8.2444,
+          "end": 8.3783,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "a",
+          "start": 8.3895,
+          "end": 8.4453,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "rubber",
+          "start": 8.4565,
+          "end": 8.702,
+          "highlight": false,
+          "scene_id": "drill_cork"
+        },
+        {
+          "word": "cork",
+          "start": 8.7132,
+          "end": 9.0257,
+          "highlight": true,
+          "scene_id": "drill_cork"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "insert_valve",
+      "text": "Push a brass bike valve all the way inside.",
+      "start": 9.492,
+      "end": 12.104,
+      "duration": 2.612,
+      "words": [
+        {
+          "word": "Push",
+          "start": 9.592,
+          "end": 9.8152,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "a",
+          "start": 9.8264,
+          "end": 9.8822,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "brass",
+          "start": 9.8933,
+          "end": 10.217,
+          "highlight": true,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "bike",
+          "start": 10.2282,
+          "end": 10.4179,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "valve",
+          "start": 10.429,
+          "end": 10.7304,
+          "highlight": true,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "all",
+          "start": 10.7415,
+          "end": 10.8866,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "the",
+          "start": 10.8978,
+          "end": 10.9759,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "way",
+          "start": 10.9871,
+          "end": 11.1322,
+          "highlight": false,
+          "scene_id": "insert_valve"
+        },
+        {
+          "word": "inside",
+          "start": 11.1433,
+          "end": 11.6344,
+          "highlight": true,
+          "scene_id": "insert_valve"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "glue_fins",
+      "text": "Glue three stiff fins onto the tail for stability.",
+      "start": 12.104,
+      "end": 15.024,
+      "duration": 2.92,
+      "words": [
+        {
+          "word": "Glue",
+          "start": 12.204,
+          "end": 12.4607,
+          "highlight": true,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "three",
+          "start": 12.4719,
+          "end": 12.6839,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "stiff",
+          "start": 12.6951,
+          "end": 12.9518,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "fins",
+          "start": 12.9629,
+          "end": 13.2642,
+          "highlight": true,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "onto",
+          "start": 13.2754,
+          "end": 13.4875,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "the",
+          "start": 13.4986,
+          "end": 13.5768,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "tail",
+          "start": 13.5879,
+          "end": 13.8781,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "for",
+          "start": 13.8893,
+          "end": 14.0232,
+          "highlight": false,
+          "scene_id": "glue_fins"
+        },
+        {
+          "word": "stability",
+          "start": 14.0344,
+          "end": 14.5478,
+          "highlight": true,
+          "scene_id": "glue_fins"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "pour_water",
+      "text": "Now fill the bottle exactly one-third with water.",
+      "start": 15.024,
+      "end": 17.824,
+      "duration": 2.8,
+      "words": [
+        {
+          "word": "Now",
+          "start": 15.124,
+          "end": 15.3807,
+          "highlight": false,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "fill",
+          "start": 15.3919,
+          "end": 15.6039,
+          "highlight": true,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "the",
+          "start": 15.6151,
+          "end": 15.682,
+          "highlight": false,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "bottle",
+          "start": 15.6932,
+          "end": 15.9722,
+          "highlight": false,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "exactly",
+          "start": 15.9834,
+          "end": 16.4745,
+          "highlight": false,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "one-third",
+          "start": 16.4856,
+          "end": 16.8651,
+          "highlight": true,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "with",
+          "start": 16.8763,
+          "end": 16.9655,
+          "highlight": false,
+          "scene_id": "pour_water"
+        },
+        {
+          "word": "water",
+          "start": 16.9767,
+          "end": 17.345,
+          "highlight": true,
+          "scene_id": "pour_water"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "plug_flip",
+      "text": "Jam the cork in tight, and flip it upside down.",
+      "start": 17.824,
+      "end": 20.768,
+      "duration": 2.944,
+      "words": [
+        {
+          "word": "Jam",
+          "start": 17.924,
+          "end": 18.203,
+          "highlight": true,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "the",
+          "start": 18.2142,
+          "end": 18.2811,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "cork",
+          "start": 18.2923,
+          "end": 18.549,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "in",
+          "start": 18.5602,
+          "end": 18.6495,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "tight",
+          "start": 18.6606,
+          "end": 18.9731,
+          "highlight": true,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "and",
+          "start": 19.2968,
+          "end": 19.3525,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "flip",
+          "start": 19.3638,
+          "end": 19.5758,
+          "highlight": true,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "it",
+          "start": 19.587,
+          "end": 19.6539,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "upside",
+          "start": 19.6651,
+          "end": 19.9999,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        },
+        {
+          "word": "down",
+          "start": 20.011,
+          "end": 20.29,
+          "highlight": false,
+          "scene_id": "plug_flip"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "pump_air",
+      "text": "Pump air through the valve until pressure hits eighty PSI.",
+      "start": 20.768,
+      "end": 23.8,
+      "duration": 3.032,
+      "words": [
+        {
+          "word": "Pump",
+          "start": 20.868,
+          "end": 21.1247,
+          "highlight": true,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "air",
+          "start": 21.1359,
+          "end": 21.2363,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "through",
+          "start": 21.2475,
+          "end": 21.3367,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "the",
+          "start": 21.3479,
+          "end": 21.426,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "valve",
+          "start": 21.4372,
+          "end": 21.7385,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "until",
+          "start": 21.7497,
+          "end": 21.9841,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "pressure",
+          "start": 21.9953,
+          "end": 22.2966,
+          "highlight": true,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "hits",
+          "start": 22.3078,
+          "end": 22.5198,
+          "highlight": false,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "eighty",
+          "start": 22.5868,
+          "end": 22.7542,
+          "highlight": true,
+          "scene_id": "pump_air"
+        },
+        {
+          "word": "PSI",
+          "start": 22.7653,
+          "end": 23.2787,
+          "highlight": true,
+          "scene_id": "pump_air"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "air_spring",
+      "text": "That trapped air acts like a coiled spring, slamming the water downward.",
+      "start": 23.8,
+      "end": 27.536,
+      "duration": 3.736,
+      "words": [
+        {
+          "word": "That",
+          "start": 23.9,
+          "end": 24.0674,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "trapped",
+          "start": 24.0786,
+          "end": 24.3911,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "air",
+          "start": 24.4023,
+          "end": 24.525,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "acts",
+          "start": 24.5362,
+          "end": 24.737,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "like",
+          "start": 24.7482,
+          "end": 24.8598,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "a",
+          "start": 24.871,
+          "end": 24.9156,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "coiled",
+          "start": 24.9268,
+          "end": 25.3397,
+          "highlight": true,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "spring",
+          "start": 25.3509,
+          "end": 25.7192,
+          "highlight": true,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "slamming",
+          "start": 25.9201,
+          "end": 26.2437,
+          "highlight": true,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "the",
+          "start": 26.2549,
+          "end": 26.333,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "water",
+          "start": 26.3442,
+          "end": 26.6121,
+          "highlight": false,
+          "scene_id": "air_spring"
+        },
+        {
+          "word": "downward",
+          "start": 26.6232,
+          "end": 27.0362,
+          "highlight": true,
+          "scene_id": "air_spring"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "newton_thrust",
+      "text": "Water is eight hundred times heavier than air, so blasting it down shoots the rocket up.",
+      "start": 27.536,
+      "end": 32.32,
+      "duration": 4.784,
+      "words": [
+        {
+          "word": "Water",
+          "start": 27.636,
+          "end": 28.0155,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "is",
+          "start": 28.0266,
+          "end": 28.1829,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "eight",
+          "start": 28.2387,
+          "end": 28.3503,
+          "highlight": true,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "hundred",
+          "start": 28.3615,
+          "end": 28.6293,
+          "highlight": true,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "times",
+          "start": 28.6405,
+          "end": 28.9418,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "heavier",
+          "start": 28.953,
+          "end": 29.2543,
+          "highlight": true,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "than",
+          "start": 29.2655,
+          "end": 29.3994,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "air",
+          "start": 29.4105,
+          "end": 29.6672,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "so",
+          "start": 29.9909,
+          "end": 30.1025,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "blasting",
+          "start": 30.1137,
+          "end": 30.5712,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "it",
+          "start": 30.5824,
+          "end": 30.6605,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "down",
+          "start": 30.6717,
+          "end": 30.8837,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "shoots",
+          "start": 30.8949,
+          "end": 31.1851,
+          "highlight": true,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "the",
+          "start": 31.1963,
+          "end": 31.2744,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "rocket",
+          "start": 31.2855,
+          "end": 31.5869,
+          "highlight": false,
+          "scene_id": "newton_thrust"
+        },
+        {
+          "word": "up",
+          "start": 31.598,
+          "end": 31.7989,
+          "highlight": true,
+          "scene_id": "newton_thrust"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "nasa_reveal",
+      "text": "It's the exact same physics NASA uses to launch real rockets into orbit.",
+      "start": 32.32,
+      "end": 36.428,
+      "duration": 4.108,
+      "words": [
+        {
+          "word": "It's",
+          "start": 32.42,
+          "end": 32.6209,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "the",
+          "start": 32.632,
+          "end": 32.699,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "exact",
+          "start": 32.7102,
+          "end": 33.0785,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "same",
+          "start": 33.0896,
+          "end": 33.3128,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "physics",
+          "start": 33.324,
+          "end": 33.6477,
+          "highlight": true,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "NASA",
+          "start": 33.6588,
+          "end": 33.9937,
+          "highlight": true,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "uses",
+          "start": 34.0048,
+          "end": 34.362,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "to",
+          "start": 34.3731,
+          "end": 34.4624,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "launch",
+          "start": 34.4736,
+          "end": 34.7749,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "real",
+          "start": 34.7861,
+          "end": 35.0205,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "rockets",
+          "start": 35.0316,
+          "end": 35.3776,
+          "highlight": true,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "into",
+          "start": 35.3888,
+          "end": 35.545,
+          "highlight": false,
+          "scene_id": "nasa_reveal"
+        },
+        {
+          "word": "orbit",
+          "start": 35.5562,
+          "end": 35.8798,
+          "highlight": true,
+          "scene_id": "nasa_reveal"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "outro_soar",
+      "text": "Air stores the power. Water delivers the punch.",
+      "start": 36.428,
+      "end": 40.078,
+      "duration": 3.65,
+      "words": [
+        {
+          "word": "Air",
+          "start": 36.528,
+          "end": 36.7624,
+          "highlight": true,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "stores",
+          "start": 36.7735,
+          "end": 37.0414,
+          "highlight": false,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "the",
+          "start": 37.0525,
+          "end": 37.1418,
+          "highlight": false,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "power",
+          "start": 37.153,
+          "end": 37.5771,
+          "highlight": true,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "Water",
+          "start": 37.8954,
+          "end": 38.2302,
+          "highlight": true,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "delivers",
+          "start": 38.2414,
+          "end": 38.565,
+          "highlight": false,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "the",
+          "start": 38.5762,
+          "end": 38.6543,
+          "highlight": false,
+          "scene_id": "outro_soar"
+        },
+        {
+          "word": "punch",
+          "start": 38.6655,
+          "end": 39.0896,
+          "highlight": true,
+          "scene_id": "outro_soar"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Fill",
+      "start": 0.1,
+      "end": 0.312,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "a",
+      "start": 0.3232,
+      "end": 0.379,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "plastic",
+      "start": 0.3902,
+      "end": 0.8143,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "bottle",
+      "start": 0.8255,
+      "end": 1.0933,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "with",
+      "start": 1.1045,
+      "end": 1.2384,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "air",
+      "start": 1.2495,
+      "end": 1.4727,
+      "highlight": true,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "and",
+      "start": 1.7295,
+      "end": 1.7852,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "it",
+      "start": 1.7964,
+      "end": 1.8857,
+      "highlight": false,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "barely",
+      "start": 1.8969,
+      "end": 2.1648,
+      "highlight": true,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "hops",
+      "start": 2.1759,
+      "end": 2.6,
+      "highlight": true,
+      "scene_id": "air_hop"
+    },
+    {
+      "word": "Add",
+      "start": 3.208,
+      "end": 3.42,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "one-third",
+      "start": 3.4312,
+      "end": 3.7883,
+      "highlight": true,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "water",
+      "start": 3.7995,
+      "end": 4.1455,
+      "highlight": true,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "and",
+      "start": 4.391,
+      "end": 4.4468,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "it",
+      "start": 4.458,
+      "end": 4.5473,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "blasts",
+      "start": 4.5585,
+      "end": 4.9714,
+      "highlight": true,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "over",
+      "start": 4.9825,
+      "end": 5.1723,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "a",
+      "start": 5.1835,
+      "end": 5.217,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "hundred",
+      "start": 5.2281,
+      "end": 5.5406,
+      "highlight": true,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "feet",
+      "start": 5.5518,
+      "end": 5.9089,
+      "highlight": false,
+      "scene_id": "water_blast"
+    },
+    {
+      "word": "First",
+      "start": 6.548,
+      "end": 7.0391,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "drill",
+      "start": 7.1842,
+      "end": 7.3404,
+      "highlight": true,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "a",
+      "start": 7.3516,
+      "end": 7.4074,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "tight",
+      "start": 7.4185,
+      "end": 7.6752,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "hole",
+      "start": 7.6864,
+      "end": 7.9319,
+      "highlight": true,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "straight",
+      "start": 7.9431,
+      "end": 8.2332,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "through",
+      "start": 8.2444,
+      "end": 8.3783,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "a",
+      "start": 8.3895,
+      "end": 8.4453,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "rubber",
+      "start": 8.4565,
+      "end": 8.702,
+      "highlight": false,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "cork",
+      "start": 8.7132,
+      "end": 9.0257,
+      "highlight": true,
+      "scene_id": "drill_cork"
+    },
+    {
+      "word": "Push",
+      "start": 9.592,
+      "end": 9.8152,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "a",
+      "start": 9.8264,
+      "end": 9.8822,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "brass",
+      "start": 9.8933,
+      "end": 10.217,
+      "highlight": true,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "bike",
+      "start": 10.2282,
+      "end": 10.4179,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "valve",
+      "start": 10.429,
+      "end": 10.7304,
+      "highlight": true,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "all",
+      "start": 10.7415,
+      "end": 10.8866,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "the",
+      "start": 10.8978,
+      "end": 10.9759,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "way",
+      "start": 10.9871,
+      "end": 11.1322,
+      "highlight": false,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "inside",
+      "start": 11.1433,
+      "end": 11.6344,
+      "highlight": true,
+      "scene_id": "insert_valve"
+    },
+    {
+      "word": "Glue",
+      "start": 12.204,
+      "end": 12.4607,
+      "highlight": true,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "three",
+      "start": 12.4719,
+      "end": 12.6839,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "stiff",
+      "start": 12.6951,
+      "end": 12.9518,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "fins",
+      "start": 12.9629,
+      "end": 13.2642,
+      "highlight": true,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "onto",
+      "start": 13.2754,
+      "end": 13.4875,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "the",
+      "start": 13.4986,
+      "end": 13.5768,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "tail",
+      "start": 13.5879,
+      "end": 13.8781,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "for",
+      "start": 13.8893,
+      "end": 14.0232,
+      "highlight": false,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "stability",
+      "start": 14.0344,
+      "end": 14.5478,
+      "highlight": true,
+      "scene_id": "glue_fins"
+    },
+    {
+      "word": "Now",
+      "start": 15.124,
+      "end": 15.3807,
+      "highlight": false,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "fill",
+      "start": 15.3919,
+      "end": 15.6039,
+      "highlight": true,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "the",
+      "start": 15.6151,
+      "end": 15.682,
+      "highlight": false,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "bottle",
+      "start": 15.6932,
+      "end": 15.9722,
+      "highlight": false,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "exactly",
+      "start": 15.9834,
+      "end": 16.4745,
+      "highlight": false,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "one-third",
+      "start": 16.4856,
+      "end": 16.8651,
+      "highlight": true,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "with",
+      "start": 16.8763,
+      "end": 16.9655,
+      "highlight": false,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "water",
+      "start": 16.9767,
+      "end": 17.345,
+      "highlight": true,
+      "scene_id": "pour_water"
+    },
+    {
+      "word": "Jam",
+      "start": 17.924,
+      "end": 18.203,
+      "highlight": true,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "the",
+      "start": 18.2142,
+      "end": 18.2811,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "cork",
+      "start": 18.2923,
+      "end": 18.549,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "in",
+      "start": 18.5602,
+      "end": 18.6495,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "tight",
+      "start": 18.6606,
+      "end": 18.9731,
+      "highlight": true,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "and",
+      "start": 19.2968,
+      "end": 19.3525,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "flip",
+      "start": 19.3638,
+      "end": 19.5758,
+      "highlight": true,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "it",
+      "start": 19.587,
+      "end": 19.6539,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "upside",
+      "start": 19.6651,
+      "end": 19.9999,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "down",
+      "start": 20.011,
+      "end": 20.29,
+      "highlight": false,
+      "scene_id": "plug_flip"
+    },
+    {
+      "word": "Pump",
+      "start": 20.868,
+      "end": 21.1247,
+      "highlight": true,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "air",
+      "start": 21.1359,
+      "end": 21.2363,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "through",
+      "start": 21.2475,
+      "end": 21.3367,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "the",
+      "start": 21.3479,
+      "end": 21.426,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "valve",
+      "start": 21.4372,
+      "end": 21.7385,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "until",
+      "start": 21.7497,
+      "end": 21.9841,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "pressure",
+      "start": 21.9953,
+      "end": 22.2966,
+      "highlight": true,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "hits",
+      "start": 22.3078,
+      "end": 22.5198,
+      "highlight": false,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "eighty",
+      "start": 22.5868,
+      "end": 22.7542,
+      "highlight": true,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "PSI",
+      "start": 22.7653,
+      "end": 23.2787,
+      "highlight": true,
+      "scene_id": "pump_air"
+    },
+    {
+      "word": "That",
+      "start": 23.9,
+      "end": 24.0674,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "trapped",
+      "start": 24.0786,
+      "end": 24.3911,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "air",
+      "start": 24.4023,
+      "end": 24.525,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "acts",
+      "start": 24.5362,
+      "end": 24.737,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "like",
+      "start": 24.7482,
+      "end": 24.8598,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "a",
+      "start": 24.871,
+      "end": 24.9156,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "coiled",
+      "start": 24.9268,
+      "end": 25.3397,
+      "highlight": true,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "spring",
+      "start": 25.3509,
+      "end": 25.7192,
+      "highlight": true,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "slamming",
+      "start": 25.9201,
+      "end": 26.2437,
+      "highlight": true,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "the",
+      "start": 26.2549,
+      "end": 26.333,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "water",
+      "start": 26.3442,
+      "end": 26.6121,
+      "highlight": false,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "downward",
+      "start": 26.6232,
+      "end": 27.0362,
+      "highlight": true,
+      "scene_id": "air_spring"
+    },
+    {
+      "word": "Water",
+      "start": 27.636,
+      "end": 28.0155,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "is",
+      "start": 28.0266,
+      "end": 28.1829,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "eight",
+      "start": 28.2387,
+      "end": 28.3503,
+      "highlight": true,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "hundred",
+      "start": 28.3615,
+      "end": 28.6293,
+      "highlight": true,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "times",
+      "start": 28.6405,
+      "end": 28.9418,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "heavier",
+      "start": 28.953,
+      "end": 29.2543,
+      "highlight": true,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "than",
+      "start": 29.2655,
+      "end": 29.3994,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "air",
+      "start": 29.4105,
+      "end": 29.6672,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "so",
+      "start": 29.9909,
+      "end": 30.1025,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "blasting",
+      "start": 30.1137,
+      "end": 30.5712,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "it",
+      "start": 30.5824,
+      "end": 30.6605,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "down",
+      "start": 30.6717,
+      "end": 30.8837,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "shoots",
+      "start": 30.8949,
+      "end": 31.1851,
+      "highlight": true,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "the",
+      "start": 31.1963,
+      "end": 31.2744,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "rocket",
+      "start": 31.2855,
+      "end": 31.5869,
+      "highlight": false,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "up",
+      "start": 31.598,
+      "end": 31.7989,
+      "highlight": true,
+      "scene_id": "newton_thrust"
+    },
+    {
+      "word": "It's",
+      "start": 32.42,
+      "end": 32.6209,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "the",
+      "start": 32.632,
+      "end": 32.699,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "exact",
+      "start": 32.7102,
+      "end": 33.0785,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "same",
+      "start": 33.0896,
+      "end": 33.3128,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "physics",
+      "start": 33.324,
+      "end": 33.6477,
+      "highlight": true,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "NASA",
+      "start": 33.6588,
+      "end": 33.9937,
+      "highlight": true,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "uses",
+      "start": 34.0048,
+      "end": 34.362,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "to",
+      "start": 34.3731,
+      "end": 34.4624,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "launch",
+      "start": 34.4736,
+      "end": 34.7749,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "real",
+      "start": 34.7861,
+      "end": 35.0205,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "rockets",
+      "start": 35.0316,
+      "end": 35.3776,
+      "highlight": true,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "into",
+      "start": 35.3888,
+      "end": 35.545,
+      "highlight": false,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "orbit",
+      "start": 35.5562,
+      "end": 35.8798,
+      "highlight": true,
+      "scene_id": "nasa_reveal"
+    },
+    {
+      "word": "Air",
+      "start": 36.528,
+      "end": 36.7624,
+      "highlight": true,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "stores",
+      "start": 36.7735,
+      "end": 37.0414,
+      "highlight": false,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "the",
+      "start": 37.0525,
+      "end": 37.1418,
+      "highlight": false,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "power",
+      "start": 37.153,
+      "end": 37.5771,
+      "highlight": true,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "Water",
+      "start": 37.8954,
+      "end": 38.2302,
+      "highlight": true,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "delivers",
+      "start": 38.2414,
+      "end": 38.565,
+      "highlight": false,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "the",
+      "start": 38.5762,
+      "end": 38.6543,
+      "highlight": false,
+      "scene_id": "outro_soar"
+    },
+    {
+      "word": "punch",
+      "start": 38.6655,
+      "end": 39.0896,
+      "highlight": true,
+      "scene_id": "outro_soar"
+    }
+  ]
+}

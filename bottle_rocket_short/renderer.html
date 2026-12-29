@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Cel-Shaded Bottle Rocket Explainer Renderer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+
+const INK = '#151B24';
+const FONT_FAMILY = '"Liberation Sans", "DejaVu Sans", "Noto Sans", Arial, sans-serif';
+
+let TIMELINE = null;
+let IMAGES = {};
+
+window.initRenderer = async function(timelineData, imageUrls) {
+  TIMELINE = timelineData;
+  const loads = Object.entries(imageUrls).map(([key, url]) => new Promise((resolve, reject) => {
+    const img = new Image();
+    img.onload = () => { IMAGES[key] = img; resolve(); };
+    img.onerror = (e) => reject(new Error('Failed to load ' + key + ': ' + url));
+    img.src = url;
+  }));
+  await Promise.all(loads);
+  return true;
+};
+
+// Easing helpers
+function clamp(v, a = 0, b = 1) { return Math.max(a, Math.min(b, v)); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function easeOutCubic(t) { t = clamp(t); return 1 - Math.pow(1 - t, 3); }
+function easeInOutCubic(t) { t = clamp(t); return t < 0.5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2; }
+function easeOutBack(t) {
+  t = clamp(t);
+  const c1 = 1.70158, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+}
+
+// =========================================================================
+// SIGNATURE BACKGROUNDS
+// =========================================================================
+function drawCuttingMat(tiltOffset = 0) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#276182');
+  g.addColorStop(0.55, '#337599');
+  g.addColorStop(1, '#3F86AC');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  // Perspective grid lines (crisp white + subtle secondary lines)
+  const vpX = W * 0.52;
+  const vpY = -520 + tiltOffset;
+
+  ctx.save();
+  // Vertical perspective lines
+  for (let i = -14; i <= 14; i++) {
+    const isMajor = (i % 3 === 0);
+    ctx.strokeStyle = isMajor ? 'rgba(255,255,255,0.52)' : 'rgba(255,255,255,0.22)';
+    ctx.lineWidth = isMajor ? 3.5 : 2;
+    const xBot = W * 0.5 + i * 165;
+    const xTop = vpX + (xBot - vpX) * 0.24;
+    ctx.beginPath();
+    ctx.moveTo(xTop, 0);
+    ctx.lineTo(xBot, H);
+    ctx.stroke();
+  }
+  // Horizontal perspective lines (increasing spacing downward)
+  for (let j = 0; j < 22; j++) {
+    const frac = j / 21;
+    const y = Math.pow(frac, 1.38) * (H + 200) - 40;
+    const isMajor = (j % 3 === 0);
+    ctx.strokeStyle = isMajor ? 'rgba(255,255,255,0.50)' : 'rgba(255,255,255,0.20)';
+    ctx.lineWidth = isMajor ? 3.5 : 2;
+    ctx.beginPath();
+    ctx.moveTo(0, y);
+    ctx.lineTo(W, y);
+    ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function drawCyanBackdrop(withBottomMat = false) {
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#0C6582');
+  g.addColorStop(0.55, '#2587A3');
+  g.addColorStop(1, '#4AA8BE');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  if (withBottomMat) {
+    const matY = 1610;
+    ctx.fillStyle = '#2E6C8E';
+    ctx.fillRect(0, matY, W, H - matY);
+    ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+    ctx.lineWidth = 3;
+    ctx.beginPath(); ctx.moveTo(0, matY); ctx.lineTo(W, matY); ctx.stroke();
+    for (let i = -10; i <= 10; i++) {
+      ctx.strokeStyle = 'rgba(255,255,255,0.24)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(W*0.5 + i*85, matY);
+      ctx.lineTo(W*0.5 + i*145, H);
+      ctx.stroke();
+    }
+    for (let r = 1; r <= 4; r++) {
+      const y = matY + r * 72;
+      ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke();
+    }
+  }
+}
+
+function drawWarmAmberBackdrop() {
+  const g = ctx.createRadialGradient(W * 0.5, H * 0.44, 80, W * 0.5, H * 0.48, 1080);
+  g.addColorStop(0, '#B5803D');
+  g.addColorStop(0.45, '#8A5A24');
+  g.addColorStop(1, '#3D230B');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  // Studio floor plane
+  const floorY = 1520;
+  const fg = ctx.createLinearGradient(0, floorY, 0, H);
+  fg.addColorStop(0, '#6B4218');
+  fg.addColorStop(1, '#3B2009');
+  ctx.fillStyle = fg;
+  ctx.fillRect(0, floorY, W, H - floorY);
+  ctx.strokeStyle = 'rgba(255,215,150,0.22)';
+  ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(0, floorY); ctx.lineTo(W, floorY); ctx.stroke();
+}
+
+function drawImageCover(img, zoom = 1.0, panX = 0, panY = 0) {
+  const ir = img.width / img.height;
+  const cr = W / H;
+  let dw, dh;
+  if (ir > cr) { dh = H * zoom; dw = dh * ir; }
+  else { dw = W * zoom; dh = dw / ir; }
+  const dx = (W - dw) / 2 + panX;
+  const dy = (H - dh) / 2 + panY;
+  ctx.drawImage(img, dx, dy, dw, dh);
+}
+
+// =========================================================================
+// SIGNATURE DIEGETIC OVERLAYS (ARROWS, PILL BADGES, WIND RIBBONS)
+// =========================================================================
+function drawFlowArrow(x, y, dir = 'down', color = '#29A8FA', scale = 1.0, alpha = 1.0) {
+  ctx.save();
+  ctx.globalAlpha = alpha;
+  ctx.translate(x, y);
+  if (dir === 'up') ctx.rotate(Math.PI);
+  else if (dir === 'left') ctx.rotate(Math.PI / 2);
+  else if (dir === 'right') ctx.rotate(-Math.PI / 2);
+  ctx.scale(scale, scale);
+
+  // Arrow shape pointing down
+  ctx.beginPath();
+  ctx.moveTo(-16, -34);
+  ctx.lineTo(16, -34);
+  ctx.lineTo(16, 4);
+  ctx.lineTo(34, 4);
+  ctx.lineTo(0, 42);
+  ctx.lineTo(-34, 4);
+  ctx.lineTo(-16, 4);
+  ctx.closePath();
+
+  // Outer dark outline
+  ctx.lineWidth = 10;
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Crisp inner white rim for blue/yellow arrows
+  if (color !== '#FFFFFF') {
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = '#FFFFFF';
+    ctx.stroke();
+  }
+  ctx.fillStyle = color;
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawCurvedArrow(cx, cy, radius, startAng, endAng, color = '#FFD83D', ccw = false) {
+  ctx.save();
+  ctx.beginPath();
+  ctx.arc(cx, cy, radius, startAng, endAng, ccw);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 22;
+  ctx.lineCap = 'round';
+  ctx.stroke();
+  ctx.strokeStyle = color;
+  ctx.lineWidth = 13;
+  ctx.stroke();
+
+  // Arrowhead at endAng
+  const ex = cx + Math.cos(endAng) * radius;
+  const ey = cy + Math.sin(endAng) * radius;
+  const tangent = endAng + (ccw ? -Math.PI / 2 : Math.PI / 2);
+  ctx.translate(ex, ey);
+  ctx.rotate(tangent);
+  ctx.beginPath();
+  ctx.moveTo(18, 0);
+  ctx.lineTo(-18, -18);
+  ctx.lineTo(-12, 0);
+  ctx.lineTo(-18, 18);
+  ctx.closePath();
+  ctx.lineWidth = 8;
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+  ctx.fillStyle = color;
+  ctx.fill();
+  ctx.restore();
+}
+
+function drawPillBadge(x, y, text, targetX = null, targetY = null, pop = 1.0, bg = '#FFFFFF', fg = '#151B24') {
+  const s = easeOutBack(clamp(pop));
+  if (s <= 0.01) return;
+  ctx.save();
+
+  // Pointer line
+  if (targetX !== null && targetY !== null) {
+    ctx.globalAlpha = clamp(pop * 1.4);
+    ctx.beginPath();
+    ctx.moveTo(x, y);
+    ctx.lineTo(targetX, targetY);
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 7;
+    ctx.stroke();
+    ctx.strokeStyle = '#FFFFFF';
+    ctx.lineWidth = 3.5;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(targetX, targetY, 9, 0, Math.PI * 2);
+    ctx.fillStyle = '#FFD83D';
+    ctx.fill();
+    ctx.lineWidth = 4;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  }
+
+  ctx.translate(x, y);
+  ctx.scale(s, s);
+  ctx.font = `900 38px ${FONT_FAMILY}`;
+  const tw = ctx.measureText(text).width;
+  const pw = tw + 52;
+  const ph = 66;
+  const r = ph / 2;
+
+  // Drop shadow
+  ctx.fillStyle = 'rgba(0,0,0,0.28)';
+  roundRectPath(-pw/2 + 4, -ph/2 + 6, pw, ph, r);
+  ctx.fill();
+
+  // Pill fill + ink stroke
+  ctx.fillStyle = bg;
+  roundRectPath(-pw/2, -ph/2, pw, ph, r);
+  ctx.fill();
+  ctx.lineWidth = 5;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  ctx.fillStyle = fg;
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(text, 0, 2);
+  ctx.restore();
+}
+
+function roundRectPath(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function drawWindRibbons(t, centerX, startY, endY) {
+  ctx.save();
+  const offsets = [-210, -145, 145, 210];
+  offsets.forEach((ox, idx) => {
+    const phase = (t * 2.8 + idx * 0.37) % 1;
+    const y0 = lerp(startY, endY, phase);
+    const len = 260;
+    const alpha = Math.sin(phase * Math.PI) * 0.55;
+    ctx.strokeStyle = `rgba(255,255,255,${alpha.toFixed(3)})`;
+    ctx.lineWidth = idx % 2 === 0 ? 10 : 6;
+    ctx.lineCap = 'round';
+    ctx.beginPath();
+    ctx.moveTo(centerX + ox, y0 - len);
+    ctx.bezierCurveTo(
+      centerX + ox + Math.sin(t * 6 + idx) * 28, y0 - len * 0.6,
+      centerX + ox - Math.sin(t * 6 + idx) * 28, y0 - len * 0.3,
+      centerX + ox, y0
+    );
+    ctx.stroke();
+  });
+  ctx.restore();
+}
+
+// =========================================================================
+// SIGNATURE CEL-SHADED 2-LITER BOTTLE ROCKET COMPONENT
+// =========================================================================
+function drawBottleRocket(opts) {
+  const {
+    cx, cy, scale = 1.0, rotation = 0,
+    waterLevel = 0.0, // 0..1 from bottom of current orientation
+    inverted = false, // true = neck pointing DOWN (launch orientation)
+    withFins = true,
+    withNose = true,
+    withCork = false,
+    corkPopOffset = 0,
+    wavePhase = 0,
+    pressureGlow = 0,
+    bubbles = 0,
+  } = opts;
+
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(rotation);
+  ctx.scale(scale, scale);
+
+  // Local coordinates: neck is at TOP (y = -320), base is at BOTTOM (y = +290)
+  // If inverted = true, we rotate 180 deg around center OR draw neck at bottom!
+  // Let's keep geometry consistent: neck at y = -310, base at y = +290; if inverted, rotate PI
+  if (inverted) ctx.rotate(Math.PI);
+
+  const bw = 132; // half-width of bottle body
+
+  function bottlePath() {
+    ctx.beginPath();
+    // Neck top
+    ctx.moveTo(-36, -310);
+    ctx.lineTo(36, -310);
+    ctx.lineTo(38, -268);
+    // Right shoulder
+    ctx.bezierCurveTo(38, -210, bw, -195, bw, -110);
+    // Right wall
+    ctx.lineTo(bw, 225);
+    // Base curve
+    ctx.bezierCurveTo(bw, 275, 90, 290, 52, 290);
+    ctx.quadraticCurveTo(0, 275, -52, 290);
+    ctx.bezierCurveTo(-90, 290, -bw, 275, -bw, 225);
+    // Left wall
+    ctx.lineTo(-bw, -110);
+    // Left shoulder
+    ctx.bezierCurveTo(-bw, -195, -38, -210, -38, -268);
+    ctx.closePath();
+  }
+
+  // Yellow nose cone (mounted on bottle base y = +290)
+  if (withNose) {
+    ctx.beginPath();
+    ctx.moveTo(-88, 278);
+    ctx.quadraticCurveTo(0, 425, 0, 425);
+    ctx.quadraticCurveTo(0, 425, 88, 278);
+    ctx.quadraticCurveTo(0, 296, -88, 278);
+    ctx.closePath();
+    ctx.fillStyle = '#F7C927';
+    ctx.fill();
+    // Shadow band on right side
+    ctx.save();
+    ctx.clip();
+    ctx.fillStyle = '#D99912';
+    ctx.fillRect(10, 270, 120, 170);
+    // Highlight stripe on left
+    ctx.fillStyle = '#FFF09E';
+    ctx.beginPath();
+    ctx.moveTo(-58, 286); ctx.lineTo(-34, 286); ctx.lineTo(-10, 395); ctx.lineTo(-22, 395);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+    ctx.lineWidth = 5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  }
+
+  // Back center fin (behind bottle slightly)
+  if (withFins) {
+    // Left & Right red fins attached near neck-shoulder side (tail in launch orientation!)
+    [-1, 1].forEach((side) => {
+      ctx.beginPath();
+      ctx.moveTo(side * (bw - 6), -125);
+      ctx.lineTo(side * (bw + 98), -225);
+      ctx.lineTo(side * (bw + 98), -295);
+      ctx.lineTo(side * (bw - 24), -215);
+      ctx.closePath();
+      ctx.fillStyle = side < 0 ? '#F04A3A' : '#CC2F24';
+      ctx.fill();
+      ctx.lineWidth = 5;
+      ctx.lineJoin = 'round';
+      ctx.strokeStyle = INK;
+      ctx.stroke();
+    });
+  }
+
+  // Bottle interior translucent fill
+  bottlePath();
+  ctx.fillStyle = 'rgba(205, 240, 255, 0.30)';
+  ctx.fill();
+
+  // Clip interior for water, pressure glow, bubbles, rim highlights
+  ctx.save();
+  bottlePath();
+  ctx.clip();
+
+  // Compressed air glow (in the chamber opposite water)
+  if (pressureGlow > 0.01) {
+    const airGrad = ctx.createRadialGradient(0, 110, 20, 0, 110, 220);
+    airGrad.addColorStop(0, `rgba(255, 245, 190, ${(0.45 * pressureGlow).toFixed(3)})`);
+    airGrad.addColorStop(1, 'rgba(255, 245, 190, 0)');
+    ctx.fillStyle = airGrad;
+    ctx.fillRect(-bw, -320, bw * 2, 620);
+  }
+
+  // Water fill!
+  if (waterLevel > 0.005) {
+    // In upright mode (inverted=false), water sits at bottom (+290 going up toward -310)
+    // In launch mode (inverted=true), gravity pulls water toward the neck (-310 going down toward +290)
+    const hTotal = 580;
+    const fillH = hTotal * clamp(waterLevel, 0, 0.92);
+    ctx.beginPath();
+    if (!inverted) {
+      const surfY = 290 - fillH;
+      ctx.moveTo(-bw - 10, 310);
+      ctx.lineTo(-bw - 10, surfY);
+      for (let x = -bw; x <= bw; x += 22) {
+        const wy = surfY + Math.sin(x * 0.04 + wavePhase) * 6;
+        ctx.lineTo(x, wy);
+      }
+      ctx.lineTo(bw + 10, 310);
+      ctx.closePath();
+      ctx.fillStyle = '#39AFF7';
+      ctx.fill();
+      // Right shadow band on water
+      ctx.fillStyle = '#1E83C9';
+      ctx.fillRect(bw * 0.32, surfY - 8, bw, fillH + 30);
+      // Meniscus bright ellipse
+      ctx.beginPath();
+      ctx.ellipse(0, surfY, bw - 4, 14, 0, 0, Math.PI * 2);
+      ctx.fillStyle = '#8CD8FF';
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#146199';
+      ctx.stroke();
+    } else {
+      // Water rests near neck (-310) up to surfY
+      const surfY = -285 + fillH;
+      ctx.moveTo(-bw - 10, -320);
+      ctx.lineTo(-bw - 10, surfY);
+      for (let x = -bw; x <= bw; x += 22) {
+        const wy = surfY + Math.sin(x * 0.04 + wavePhase) * 5;
+        ctx.lineTo(x, wy);
+      }
+      ctx.lineTo(bw + 10, -320);
+      ctx.closePath();
+      ctx.fillStyle = '#39AFF7';
+      ctx.fill();
+      // Shadow band (note: rotated 180, so -bw is screen-right!)
+      ctx.fillStyle = '#1E83C9';
+      ctx.fillRect(-bw - 10, -320, bw * 0.68, fillH + 40);
+      // Meniscus
+      ctx.beginPath();
+      ctx.ellipse(0, surfY, bw - 4, 13, 0, 0, Math.PI * 2);
+      ctx.fillStyle = '#8CD8FF';
+      ctx.fill();
+      ctx.lineWidth = 3;
+      ctx.strokeStyle = '#146199';
+      ctx.stroke();
+    }
+
+    // Rising air bubbles through water (when pumping!)
+    if (bubbles > 0) {
+      for (let b = 0; b < 14; b++) {
+        const p = (wavePhase * 0.45 + b * 0.19) % 1;
+        const bx = Math.sin(b * 2.3 + wavePhase * 1.5) * 34;
+        const by = inverted ? lerp(-265, -285 + fillH + 20, p) : lerp(270, 290 - fillH, p);
+        const br = 6 + (b % 3) * 3.5;
+        ctx.beginPath();
+        ctx.arc(bx, by, br, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        ctx.fill();
+        ctx.lineWidth = 2.5;
+        ctx.strokeStyle = '#1669A8';
+        ctx.stroke();
+      }
+    }
+  }
+
+  // Crisp left & right plastic rim specular bands
+  ctx.fillStyle = 'rgba(255,255,255,0.45)';
+  ctx.fillRect(-bw + 14, -150, 22, 390);
+  ctx.fillStyle = 'rgba(255,255,255,0.22)';
+  ctx.fillRect(bw - 32, -150, 14, 390);
+
+  // Molded horizontal bottle ribs
+  ctx.strokeStyle = 'rgba(20, 60, 90, 0.35)';
+  ctx.lineWidth = 3.5;
+  [-70, -35, 110, 155].forEach((ry) => {
+    ctx.beginPath();
+    ctx.moveTo(-bw + 6, ry);
+    ctx.quadraticCurveTo(0, ry + 12, bw - 6, ry);
+    ctx.stroke();
+  });
+
+  ctx.restore();
+
+  // Outer bottle ink silhouette
+  bottlePath();
+  ctx.lineWidth = 5.5;
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Green ribbed neck collar
+  roundRectPath(-44, -292, 88, 30, 8);
+  ctx.fillStyle = '#38A845';
+  ctx.fill();
+  ctx.fillStyle = '#22752C';
+  ctx.fillRect(8, -290, 34, 26);
+  roundRectPath(-44, -292, 88, 30, 8);
+  ctx.lineWidth = 4.5;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Center front fin
+  if (withFins) {
+    ctx.beginPath();
+    ctx.moveTo(-10, -135);
+    ctx.lineTo(10, -135);
+    ctx.lineTo(12, -255);
+    ctx.lineTo(-12, -255);
+    ctx.closePath();
+    ctx.fillStyle = '#E0392B';
+    ctx.fill();
+    ctx.lineWidth = 4.5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  }
+
+  // Rubber cork + brass valve inside/popping out of neck
+  if (withCork) {
+    const cyOff = -315 - corkPopOffset;
+    // Rubber stopper
+    ctx.beginPath();
+    ctx.moveTo(-34, cyOff + 26);
+    ctx.lineTo(34, cyOff + 26);
+    ctx.lineTo(42, cyOff - 28);
+    ctx.lineTo(-42, cyOff - 28);
+    ctx.closePath();
+    ctx.fillStyle = '#3D424A';
+    ctx.fill();
+    ctx.fillStyle = '#262A30';
+    ctx.beginPath();
+    ctx.moveTo(6, cyOff + 26); ctx.lineTo(34, cyOff + 26); ctx.lineTo(42, cyOff - 28); ctx.lineTo(8, cyOff - 28);
+    ctx.closePath();
+    ctx.fill();
+    ctx.lineWidth = 4.5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+
+    // Brass valve stem protruding
+    roundRectPath(-11, cyOff - 76, 22, 50, 4);
+    ctx.fillStyle = '#E8BE4A';
+    ctx.fill();
+    ctx.fillStyle = '#B88924';
+    ctx.fillRect(2, cyOff - 76, 9, 50);
+    roundRectPath(-11, cyOff - 76, 22, 50, 4);
+    ctx.lineWidth = 4;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  }
+
+  ctx.restore();
+}
+
+// =========================================================================
+// INDIVIDUAL SCENE RENDERERS (12 BEATS)
+// =========================================================================
+
+// Scene 1: Air Hop (AI hero frame + animated puff & "3 FEET" pill badge)
+function renderAirHop(u, t) {
+  const zoom = lerp(1.02, 1.09, easeOutCubic(u));
+  const hop = u > 0.45 ? Math.sin(clamp((u - 0.45) / 0.35) * Math.PI) * -18 : 0;
+  drawImageCover(IMAGES.air_hop, zoom, 0, hop);
+
+  // Subtle comic weak puff expansion
+  if (u > 0.42) {
+    const pu = clamp((u - 0.42) / 0.4);
+    ctx.save();
+    ctx.globalAlpha = (1 - pu) * 0.55;
+    ctx.beginPath();
+    ctx.arc(W * 0.5, 1340 + pu * 35, 24 + pu * 55, 0, Math.PI * 2);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.fill();
+    ctx.restore();
+  }
+
+  // Diegetic pill badge
+  if (u > 0.35) {
+    drawPillBadge(805, 650, 'ONLY 3 FT', 610, 740, (u - 0.35) * 3.2, '#FFFFFF', '#D93025');
+  }
+}
+
+// Scene 2: Water Blast (AI hero frame + launch shake + wind ribbons + "120 km/h" & "100+ FEET")
+function renderWaterBlast(u, t) {
+  const shakeX = u < 0.55 ? Math.sin(t * 68) * 11 * (1 - u / 0.55) : 0;
+  const shakeY = u < 0.55 ? Math.cos(t * 77) * 11 * (1 - u / 0.55) : 0;
+  const zoom = lerp(1.08, 1.01, easeOutCubic(u));
+  const panY = lerp(35, -35, easeOutCubic(u));
+  drawImageCover(IMAGES.water_blast, zoom, shakeX, panY + shakeY);
+
+  drawWindRibbons(t, W * 0.5, 180, 1450);
+
+  // Upward white thrust arrows on left side
+  for (let i = 0; i < 3; i++) {
+    const phase = (t * 2.2 + i * 0.33) % 1;
+    const ay = lerp(1280, 520, phase);
+    const alpha = Math.sin(phase * Math.PI);
+    drawFlowArrow(195, ay, 'up', '#FFFFFF', 1.15, alpha);
+  }
+
+  if (u > 0.20) {
+    drawPillBadge(825, 520, '120 km/h', 635, 610, (u - 0.20) * 3.5);
+  }
+  if (u > 0.45) {
+    drawPillBadge(820, 760, '100+ FEET', 645, 820, (u - 0.45) * 3.5, '#FFD83D', INK);
+  }
+}
+
+// Scene 3: Drill the Cork (Procedural cel-shaded cutting-mat macro animation!)
+function renderDrillCork(u, t) {
+  drawCuttingMat(lerp(0, 40, u));
+
+  const cx = W * 0.5, corkY = 1130;
+  const plunge = easeInOutCubic(clamp((u - 0.12) / 0.72));
+
+  // Single-sun cast shadow on cutting mat
+  ctx.save();
+  ctx.fillStyle = 'rgba(10, 35, 58, 0.38)';
+  ctx.beginPath();
+  ctx.ellipse(cx + 150, corkY + 60, 185, 82, -0.25, 0, Math.PI * 2);
+  ctx.fill();
+  ctx.restore();
+
+  // Rubber stopper cork (cylindrical tapered 3/4 view)
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(cx - 145, corkY - 110);
+  ctx.lineTo(cx - 118, corkY + 135);
+  ctx.ellipse(cx, corkY + 135, 118, 44, 0, Math.PI, 0, true);
+  ctx.lineTo(cx + 145, corkY - 110);
+  ctx.closePath();
+  ctx.fillStyle = '#404650';
+  ctx.fill();
+  // Hard 2-band cel shadow on right half of cork
+  ctx.save();
+  ctx.clip();
+  ctx.fillStyle = '#262A31';
+  ctx.fillRect(cx + 18, corkY - 120, 160, 320);
+  ctx.restore();
+  ctx.lineWidth = 6;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Cork top ellipse
+  ctx.beginPath();
+  ctx.ellipse(cx, corkY - 110, 145, 54, 0, 0, Math.PI * 2);
+  ctx.fillStyle = '#555C68';
+  ctx.fill();
+  ctx.lineWidth = 6;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Drilled center hole
+  ctx.beginPath();
+  ctx.ellipse(cx, corkY - 110, 34, 14, 0, 0, Math.PI * 2);
+  ctx.fillStyle = '#15191F';
+  ctx.fill();
+  ctx.restore();
+
+  // Spinning steel spiral drill bit plunging into hole!
+  const drillTopY = lerp(240, 440, plunge);
+  const bitBottomY = lerp(corkY - 155, corkY - 98, plunge);
+  const spinOffset = (t * 280) % 48;
+
+  ctx.save();
+  // Bit body
+  ctx.fillStyle = '#C9D6E2';
+  ctx.fillRect(cx - 26, drillTopY + 160, 52, bitBottomY - (drillTopY + 160));
+  ctx.fillStyle = '#8FA0B0';
+  ctx.fillRect(cx + 4, drillTopY + 160, 22, bitBottomY - (drillTopY + 160));
+  // Spiral flutes
+  ctx.save();
+  ctx.beginPath();
+  ctx.rect(cx - 26, drillTopY + 160, 52, bitBottomY - (drillTopY + 160));
+  ctx.clip();
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
+  for (let fy = drillTopY + 120 + spinOffset; fy < bitBottomY + 40; fy += 48) {
+    ctx.beginPath();
+    ctx.moveTo(cx - 32, fy);
+    ctx.lineTo(cx + 32, fy + 26);
+    ctx.stroke();
+  }
+  ctx.restore();
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
+  ctx.strokeRect(cx - 26, drillTopY + 160, 52, bitBottomY - (drillTopY + 160));
+
+  // Drill chuck (dark charcoal with orange accent ring)
+  ctx.beginPath();
+  ctx.moveTo(cx - 95, drillTopY - 180);
+  ctx.lineTo(cx + 95, drillTopY - 180);
+  ctx.lineTo(cx + 72, drillTopY + 120);
+  ctx.lineTo(cx + 42, drillTopY + 165);
+  ctx.lineTo(cx - 42, drillTopY + 165);
+  ctx.lineTo(cx - 72, drillTopY + 120);
+  ctx.closePath();
+  ctx.fillStyle = '#333A45';
+  ctx.fill();
+  ctx.fillStyle = '#20252D';
+  ctx.beginPath();
+  ctx.moveTo(cx + 18, drillTopY - 180); ctx.lineTo(cx + 95, drillTopY - 180);
+  ctx.lineTo(cx + 72, drillTopY + 120); ctx.lineTo(cx + 42, drillTopY + 165);
+  ctx.lineTo(cx + 10, drillTopY + 165);
+  ctx.closePath();
+  ctx.fill();
+  // Orange collar band
+  ctx.fillStyle = '#F25C2A';
+  ctx.fillRect(cx - 74, drillTopY + 65, 148, 36);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
+  ctx.strokeRect(cx - 74, drillTopY + 65, 148, 36);
+  // Outer chuck outline
+  ctx.beginPath();
+  ctx.moveTo(cx - 95, drillTopY - 180);
+  ctx.lineTo(cx + 95, drillTopY - 180);
+  ctx.lineTo(cx + 72, drillTopY + 120);
+  ctx.lineTo(cx + 42, drillTopY + 165);
+  ctx.lineTo(cx - 42, drillTopY + 165);
+  ctx.lineTo(cx - 72, drillTopY + 120);
+  ctx.closePath();
+  ctx.stroke();
+  ctx.restore();
+
+  // Animated flying rubber shavings!
+  if (plunge > 0.25) {
+    for (let i = 0; i < 8; i++) {
+      const sp = (t * 2.5 + i * 0.27) % 1;
+      const dir = i % 2 === 0 ? 1 : -1;
+      const sx = cx + dir * (30 + sp * (90 + (i % 3) * 35));
+      const sy = corkY - 110 - Math.sin(sp * Math.PI) * 75 + sp * 45;
+      ctx.save();
+      ctx.translate(sx, sy);
+      ctx.rotate(sp * 8 * dir);
+      ctx.fillStyle = '#2B3038';
+      ctx.strokeStyle = INK;
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, 12, 6, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+    }
+  }
+
+  // Curved yellow rotation arrow around drill bit
+  drawCurvedArrow(cx, drillTopY + 250, 95, -0.5, 2.2, '#FFD83D', false);
+  drawPillBadge(815, 580, 'TIGHT FIT', cx + 38, corkY - 110, (u - 0.25) * 3.5);
+}
+
+// Scene 4: Insert Brass Valve (AI hero frame + animated yellow downward push arrow!)
+function renderInsertValve(u, t) {
+  const zoom = lerp(1.01, 1.08, easeOutCubic(u));
+  const pushY = lerp(-24, 18, easeInOutCubic(u));
+  drawImageCover(IMAGES.insert_valve, zoom, 0, pushY);
+
+  // Marching yellow downward push arrows beside the brass valve
+  const bounce = Math.sin(t * 9) * 14;
+  drawFlowArrow(240, 740 + bounce, 'down', '#FFD83D', 1.35, 1.0);
+  drawFlowArrow(240, 880 + bounce, 'down', '#FFD83D', 1.35, 0.85);
+
+  if (u > 0.25) {
+    drawPillBadge(810, 560, 'BIKE VALVE', 565, 650, (u - 0.25) * 3.5);
+  }
+}
+
+// Scene 5: Glue the Fins (Procedural cel-shaded cutting-mat macro with orange-nozzle glue bottle!)
+function renderGlueFins(u, t) {
+  drawCuttingMat(lerp(30, -10, u));
+
+  const cx = W * 0.52, cy = 1040;
+  // Cast shadow on cutting mat
+  ctx.save();
+  ctx.fillStyle = 'rgba(10, 35, 58, 0.34)';
+  ctx.beginPath();
+  ctx.roundRect(cx - 190, cy - 290, 420, 620, 95);
+  ctx.fill();
+  ctx.restore();
+
+  // Horizontal/angled clear bottle lying on mat (zoomed in on tail & red fin)
+  ctx.save();
+  ctx.translate(cx, cy);
+  ctx.rotate(-0.18);
+
+  // Bottle body
+  roundRectPath(-165, -340, 330, 680, 120);
+  ctx.fillStyle = 'rgba(210, 242, 255, 0.38)';
+  ctx.fill();
+  // Specular strips
+  ctx.fillStyle = 'rgba(255,255,255,0.48)';
+  ctx.fillRect(-135, -240, 36, 480);
+  ctx.lineWidth = 6;
+  ctx.strokeStyle = INK;
+  roundRectPath(-165, -340, 330, 680, 120);
+  ctx.stroke();
+
+  // Red foam fin attached to left side of bottle
+  ctx.beginPath();
+  ctx.moveTo(-160, -170);
+  ctx.lineTo(-360, 80);
+  ctx.lineTo(-360, 230);
+  ctx.lineTo(-160, 160);
+  ctx.closePath();
+  ctx.fillStyle = '#EF473A';
+  ctx.fill();
+  ctx.lineWidth = 6;
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Right fin
+  ctx.beginPath();
+  ctx.moveTo(160, -170);
+  ctx.lineTo(340, 80);
+  ctx.lineTo(340, 230);
+  ctx.lineTo(160, 160);
+  ctx.closePath();
+  ctx.fillStyle = '#C92C20';
+  ctx.fill();
+  ctx.stroke();
+
+  // Animated white glue bead laid down along seam (-160, -155 -> +145)
+  const glueProg = easeInOutCubic(clamp((u - 0.1) / 0.72));
+  const seamStart = -150, seamEnd = 150;
+  const glueCur = lerp(seamStart, seamEnd, glueProg);
+
+  ctx.beginPath();
+  ctx.moveTo(-162, seamStart);
+  ctx.lineTo(-162, glueCur);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 24;
+  ctx.lineCap = 'round';
+  ctx.stroke();
+  ctx.strokeStyle = '#FFFFFF';
+  ctx.lineWidth = 15;
+  ctx.stroke();
+
+  // Orange-nozzle glue bottle (matching frame_1_2s.png & frame_13_0s.png!)
+  ctx.save();
+  ctx.translate(-162, glueCur);
+  ctx.rotate(-0.68);
+  // Nozzle tip
+  ctx.beginPath();
+  ctx.moveTo(0, 0);
+  ctx.lineTo(-125, -36);
+  ctx.lineTo(-125, 36);
+  ctx.closePath();
+  ctx.fillStyle = '#F24D22';
+  ctx.fill();
+  ctx.lineWidth = 5.5;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+  // Cream bottle collar
+  roundRectPath(-245, -72, 125, 144, 24);
+  ctx.fillStyle = '#F6EDD9';
+  ctx.fill();
+  ctx.stroke();
+  // Teal bottle body
+  roundRectPath(-520, -96, 285, 192, 34);
+  ctx.fillStyle = '#1F808F';
+  ctx.fill();
+  ctx.fillStyle = '#155D69';
+  ctx.fillRect(-520, 12, 285, 84);
+  roundRectPath(-520, -96, 285, 192, 34);
+  ctx.stroke();
+  ctx.restore();
+
+  ctx.restore();
+
+  if (u > 0.28) {
+    drawPillBadge(815, 510, '3 STIFF FINS', 650, 620, (u - 0.28) * 3.5);
+  }
+}
+
+// Scene 6: Pour Water 1/3 (Clean cyan-teal backdrop, pouring water stream rising to 1/3!)
+function renderPourWater(u, t) {
+  drawCyanBackdrop(false);
+
+  const fillProg = easeInOutCubic(clamp((u - 0.12) / 0.72));
+  const waterLevel = lerp(0.03, 0.36, fillProg);
+  const bx = W * 0.5, by = 1040;
+
+  // Clear pouring stream from pitcher top-left into neck
+  if (u < 0.90) {
+    const streamAlpha = u > 0.80 ? (0.90 - u) / 0.10 : 1.0;
+    ctx.save();
+    ctx.globalAlpha = streamAlpha;
+    ctx.beginPath();
+    ctx.moveTo(bx - 135, 360);
+    ctx.quadraticCurveTo(bx - 18, 370, bx - 10, 740);
+    ctx.lineTo(bx + 12, 740);
+    ctx.quadraticCurveTo(bx + 12, 355, bx - 115, 330);
+    ctx.closePath();
+    ctx.fillStyle = '#47BDFF';
+    ctx.fill();
+    ctx.lineWidth = 4.5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+
+    // Stylized clear pitcher spout top-left
+    ctx.save();
+    ctx.translate(bx - 195, 305);
+    ctx.rotate(0.55);
+    roundRectPath(-160, -110, 210, 220, 26);
+    ctx.fillStyle = 'rgba(215, 245, 255, 0.45)';
+    ctx.fill();
+    ctx.lineWidth = 5.5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+    ctx.restore();
+    ctx.restore();
+  }
+
+  // Upright bottle (neck UP, water filling bottom 1/3)
+  drawBottleRocket({
+    cx: bx, cy: by, scale: 1.06,
+    waterLevel, inverted: false,
+    withFins: true, withNose: false, withCork: false,
+    wavePhase: t * 9,
+  });
+
+  // 1/3 dashed measurement line
+  const markY = by + 290 * 1.06 - 580 * 1.06 * 0.36;
+  ctx.save();
+  ctx.setLineDash([14, 12]);
+  ctx.strokeStyle = '#FFD83D';
+  ctx.lineWidth = 5;
+  ctx.beginPath();
+  ctx.moveTo(bx - 210, markY);
+  ctx.lineTo(bx + 210, markY);
+  ctx.stroke();
+  ctx.restore();
+
+  // Blue downward fill arrows
+  for (let i = 0; i < 2; i++) {
+    const ph = (t * 2.0 + i * 0.5) % 1;
+    drawFlowArrow(bx - 220, lerp(780, 1140, ph), 'down', '#29A8FA', 1.1, Math.sin(ph * Math.PI));
+  }
+
+  if (u > 0.25) {
+    drawPillBadge(830, markY - 120, '1/3 WATER', bx + 150, markY, (u - 0.25) * 3.5, '#FFD83D', INK);
+  }
+}
+
+// Scene 7: Plug Cork & Flip Upside Down!
+function renderPlugFlip(u, t) {
+  drawCyanBackdrop(false);
+
+  const bx = W * 0.5, by = 920;
+  // Phase 1 (0..0.40): cork jams down into neck
+  // Phase 2 (0.45..0.90): smooth 180-degree flip!
+  const jamProg = easeOutCubic(clamp(u / 0.35));
+  const corkOff = lerp(110, 0, jamProg);
+  const flipProg = easeInOutCubic(clamp((u - 0.44) / 0.44));
+  const angle = flipProg * Math.PI;
+
+  drawBottleRocket({
+    cx: bx, cy: by, scale: 1.02,
+    rotation: angle,
+    waterLevel: 0.36,
+    inverted: false,
+    withFins: true, withNose: true, withCork: true,
+    corkPopOffset: corkOff,
+    wavePhase: t * 8,
+  });
+
+  if (u < 0.42) {
+    drawFlowArrow(bx, 430 + jamProg * 50, 'down', '#FFD83D', 1.25, 1.0);
+    drawPillBadge(815, 520, 'AIRTIGHT', bx + 55, 610, u * 3.8);
+  } else {
+    // Curved yellow flip arrow!
+    drawCurvedArrow(bx, by, 305, -0.7, 1.1, '#FFD83D', false);
+    drawPillBadge(825, 520, 'FLIP IT', bx + 220, by - 120, (u - 0.44) * 4.0, '#FFD83D', INK);
+  }
+}
+
+// Scene 8: Pump Air to 80 PSI!
+function renderPumpAir(u, t) {
+  drawCyanBackdrop(true);
+
+  const bx = W * 0.46, by = 820;
+  const psi = Math.round(lerp(5, 80, easeInOutCubic(clamp(u / 0.88))));
+
+  // Orange bicycle pump on right side!
+  const pumpCycle = (t * 2.4) % 1;
+  const handleY = 1140 + Math.sin(pumpCycle * Math.PI * 2) * 85;
+  const px = 835;
+
+  // Flexible black hose from pump base to bottle valve
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(px - 22, 1590);
+  ctx.bezierCurveTo(px - 140, 1690, bx + 40, 1460, bx, by + 390);
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 22;
+  ctx.lineCap = 'round';
+  ctx.stroke();
+  ctx.strokeStyle = '#363D47';
+  ctx.lineWidth = 11;
+  ctx.stroke();
+
+  // Pump shaft
+  ctx.fillStyle = '#D7E2EC';
+  ctx.fillRect(px - 10, handleY, 20, 1340 - handleY);
+  ctx.lineWidth = 4.5;
+  ctx.strokeStyle = INK;
+  ctx.strokeRect(px - 10, handleY, 20, 1340 - handleY);
+
+  // Pump T-handle
+  roundRectPath(px - 75, handleY - 22, 150, 34, 14);
+  ctx.fillStyle = '#2B3038';
+  ctx.fill();
+  ctx.stroke();
+
+  // Orange pump barrel
+  roundRectPath(px - 28, 1280, 56, 330, 10);
+  ctx.fillStyle = '#F25C2A';
+  ctx.fill();
+  ctx.fillStyle = '#C93E14';
+  ctx.fillRect(px + 2, 1282, 24, 326);
+  roundRectPath(px - 28, 1280, 56, 330, 10);
+  ctx.stroke();
+
+  // Pump base foot
+  roundRectPath(px - 72, 1600, 144, 28, 8);
+  ctx.fillStyle = '#2B3038';
+  ctx.fill();
+  ctx.stroke();
+  ctx.restore();
+
+  // Inverted bottle filling with bubbles & building pressure glow
+  drawBottleRocket({
+    cx: bx, cy: by, scale: 1.0,
+    waterLevel: 0.36, inverted: true,
+    withFins: true, withNose: true, withCork: true,
+    wavePhase: t * 11,
+    pressureGlow: u,
+    bubbles: 1,
+  });
+
+  // Upward white air arrows along bottle
+  for (let i = 0; i < 3; i++) {
+    const ph = (t * 2.1 + i * 0.33) % 1;
+    drawFlowArrow(bx - 210, lerp(1120, 560, ph), 'up', '#FFFFFF', 1.15, Math.sin(ph * Math.PI));
+  }
+
+  drawPillBadge(810, 590, `${psi} PSI`, bx + 115, 670, 1.0, psi >= 75 ? '#FFD83D' : '#FFFFFF', INK);
+}
+
+// Scene 9: Compressed Air Spring Slams Water Downward!
+function renderAirSpring(u, t) {
+  drawCyanBackdrop(true);
+
+  const bx = W * 0.5, by = 820;
+  const popTriggered = u > 0.65;
+  const popProg = popTriggered ? clamp((u - 0.65) / 0.35) : 0;
+  const corkPop = popProg * 280;
+  const waterLevel = lerp(0.36, 0.22, popProg);
+
+  // Subtle vibration right before pop
+  const vibX = !popTriggered && u > 0.35 ? Math.sin(t * 75) * 6 : 0;
+
+  drawBottleRocket({
+    cx: bx + vibX, cy: by - popProg * 55, scale: 1.08,
+    waterLevel, inverted: true,
+    withFins: true, withNose: true, withCork: true,
+    corkPopOffset: corkPop,
+    wavePhase: t * 14,
+    pressureGlow: 1.0,
+  });
+
+  // Animated coiled pressure rings inside upper air chamber
+  ctx.save();
+  const pulse = 0.5 + 0.5 * Math.sin(t * 14);
+  for (let r = 0; r < 3; r++) {
+    const ry = 600 + r * 72 + pulse * 14;
+    ctx.strokeStyle = `rgba(255, 224, 92, ${(0.85 - r * 0.15).toFixed(2)})`;
+    ctx.lineWidth = 8;
+    ctx.beginPath();
+    ctx.ellipse(bx + vibX, ry, 92, 22, 0, 0, Math.PI * 2);
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  // Chunky WHITE downward air-pressure arrows pushing on water
+  for (let i = 0; i < 3; i++) {
+    const ph = (t * 2.4 + i * 0.33) % 1;
+    drawFlowArrow(bx - 215, lerp(540, 880, ph), 'down', '#FFFFFF', 1.15, Math.sin(ph * Math.PI));
+  }
+
+  // Chunky BLUE downward water-rush arrows at nozzle
+  for (let i = 0; i < 3; i++) {
+    const ph = (t * 2.8 + i * 0.33) % 1;
+    drawFlowArrow(bx + 215, lerp(920, 1340, ph), 'down', '#29A8FA', 1.2, Math.sin(ph * Math.PI));
+  }
+
+  // Pop flash burst when cork blows!
+  if (popTriggered && popProg < 0.45) {
+    const fa = 1 - popProg / 0.45;
+    ctx.save();
+    ctx.globalAlpha = fa;
+    ctx.translate(bx, by + 350);
+    ctx.fillStyle = '#FFD83D';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    for (let k = 0; k < 16; k++) {
+      const ang = (k / 16) * Math.PI * 2;
+      const rad = k % 2 === 0 ? 115 * (0.6 + popProg) : 50;
+      const px = Math.cos(ang) * rad, py = Math.sin(ang) * rad;
+      if (k === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py);
+    }
+    ctx.closePath();
+    ctx.fill(); ctx.stroke();
+    ctx.restore();
+  }
+
+  drawPillBadge(815, 515, 'AIR SPRING', bx + 110, 620, clamp(u * 3.5), '#FFD83D', INK);
+}
+
+// Scene 10: Newton's 3rd Law — 800x Heavier Water Jet Down -> Thrust Up!
+function renderNewtonThrust(u, t) {
+  drawCyanBackdrop(false);
+
+  const shakeX = Math.sin(t * 62) * 7;
+  const bx = W * 0.5 + shakeX;
+  const by = lerp(900, 690, easeOutCubic(u));
+  const waterLevel = lerp(0.32, 0.06, clamp(u * 0.95));
+
+  // Powerful roaring cel-shaded blue water jet streaming DOWN from nozzle!
+  const nozzleY = by + 315;
+  ctx.save();
+  ctx.beginPath();
+  ctx.moveTo(bx - 36, nozzleY);
+  ctx.lineTo(bx + 36, nozzleY);
+  ctx.lineTo(bx + 110 + Math.sin(t * 25) * 14, H);
+  ctx.lineTo(bx - 110 - Math.sin(t * 25) * 14, H);
+  ctx.closePath();
+  ctx.fillStyle = '#39AFF7';
+  ctx.fill();
+  // White core stream
+  ctx.beginPath();
+  ctx.moveTo(bx - 18, nozzleY);
+  ctx.lineTo(bx + 18, nozzleY);
+  ctx.lineTo(bx + 42, H);
+  ctx.lineTo(bx - 42, H);
+  ctx.closePath();
+  ctx.fillStyle = '#D6F3FF';
+  ctx.fill();
+  // Ink jet edges
+  ctx.strokeStyle = INK;
+  ctx.lineWidth = 6;
+  ctx.beginPath();
+  ctx.moveTo(bx - 36, nozzleY); ctx.lineTo(bx - 110 - Math.sin(t * 25) * 14, H);
+  ctx.moveTo(bx + 36, nozzleY); ctx.lineTo(bx + 110 + Math.sin(t * 25) * 14, H);
+  ctx.stroke();
+
+  // Animated splash droplets flying downward
+  for (let d = 0; d < 12; d++) {
+    const dp = (t * 3.2 + d * 0.21) % 1;
+    const side = d % 2 === 0 ? 1 : -1;
+    const dx = bx + side * (55 + dp * (120 + (d % 3) * 35));
+    const dy = lerp(nozzleY + 40, H - 100, dp);
+    ctx.beginPath();
+    ctx.ellipse(dx, dy, 9, 20, side * -0.15, 0, Math.PI * 2);
+    ctx.fillStyle = '#9BE0FF';
+    ctx.fill();
+    ctx.lineWidth = 3.5;
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  }
+  ctx.restore();
+
+  drawBottleRocket({
+    cx: bx, cy: by, scale: 1.04,
+    waterLevel, inverted: true,
+    withFins: true, withNose: true, withCork: false,
+    wavePhase: t * 18,
+    pressureGlow: 1 - u * 0.5,
+  });
+
+  // Opposing Newton's 3rd Law arrows!
+  // LEFT: Blue downward arrows (ACTION: 800x MASS)
+  for (let i = 0; i < 4; i++) {
+    const ph = (t * 2.6 + i * 0.25) % 1;
+    drawFlowArrow(205, lerp(860, 1460, ph), 'down', '#29A8FA', 1.25, Math.sin(ph * Math.PI));
+  }
+  // RIGHT: White upward arrows (REACTION: THRUST)
+  for (let i = 0; i < 4; i++) {
+    const ph = (t * 2.6 + i * 0.25) % 1;
+    drawFlowArrow(875, lerp(1180, 420, ph), 'up', '#FFFFFF', 1.25, Math.sin(ph * Math.PI));
+  }
+
+  drawPillBadge(250, 720, '800x MASS', 205, 860, clamp(u * 3.5), '#29A8FA', '#FFFFFF');
+  drawPillBadge(815, 360, 'THRUST UP', 875, 460, clamp((u - 0.18) * 3.5), '#FFD83D', INK);
+}
+
+// Scene 11: Warm Amber Historical / NASA Orbital Rocket Reveal (Matches frame_23_2s.png!)
+function renderNasaReveal(u, t) {
+  drawWarmAmberBackdrop();
+
+  const cx = W * 0.5;
+  const lift = easeInOutCubic(clamp((u - 0.22) / 0.78)) * 210;
+  const shakeX = Math.sin(t * 58) * 5;
+  const rx = cx + shakeX;
+  const baseY = 1260 - lift;
+
+  // Launch pedestal on studio floor
+  ctx.save();
+  roundRectPath(cx - 190, 1420, 380, 105, 16);
+  ctx.fillStyle = '#52341A';
+  ctx.fill();
+  ctx.fillStyle = '#3A220E';
+  ctx.fillRect(cx + 25, 1422, 162, 101);
+  roundRectPath(cx - 190, 1420, 380, 105, 16);
+  ctx.lineWidth = 5.5;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+  ctx.restore();
+
+  // Cel-shaded glowing exhaust plume!
+  const flicker = Math.sin(t * 42) * 18;
+  ctx.save();
+  // Outer orange flame
+  ctx.beginPath();
+  ctx.moveTo(rx - 68, baseY);
+  ctx.quadraticCurveTo(rx - 105, baseY + 140, rx, baseY + 260 + lift * 0.55 + flicker);
+  ctx.quadraticCurveTo(rx + 105, baseY + 140, rx + 68, baseY);
+  ctx.closePath();
+  ctx.fillStyle = '#F26B1D';
+  ctx.fill();
+  ctx.lineWidth = 5.5;
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+  // Inner yellow-white core
+  ctx.beginPath();
+  ctx.moveTo(rx - 38, baseY);
+  ctx.quadraticCurveTo(rx - 52, baseY + 95, rx, baseY + 175 + lift * 0.35 + flicker * 0.6);
+  ctx.quadraticCurveTo(rx + 52, baseY + 95, rx + 38, baseY);
+  ctx.closePath();
+  ctx.fillStyle = '#FFE46B';
+  ctx.fill();
+  ctx.restore();
+
+  // Stylized Saturn V / Classic Orbital Rocket (warm cream/charcoal/terracotta cel-shaded)
+  ctx.save();
+  ctx.translate(rx, baseY);
+
+  // Side fins
+  [-1, 1].forEach((s) => {
+    ctx.beginPath();
+    ctx.moveTo(s * 74, -140);
+    ctx.lineTo(s * 145, -18);
+    ctx.lineTo(s * 145, 8);
+    ctx.lineTo(s * 68, -28);
+    ctx.closePath();
+    ctx.fillStyle = s < 0 ? '#C94726' : '#8F2D15';
+    ctx.fill();
+    ctx.lineWidth = 5.5;
+    ctx.lineJoin = 'round';
+    ctx.strokeStyle = INK;
+    ctx.stroke();
+  });
+
+  // Main rocket body
+  ctx.beginPath();
+  ctx.moveTo(-76, -15);
+  ctx.lineTo(-76, -520);
+  ctx.lineTo(-56, -650);
+  ctx.lineTo(-24, -760);
+  ctx.lineTo(0, -830);
+  ctx.lineTo(24, -760);
+  ctx.lineTo(56, -650);
+  ctx.lineTo(76, -520);
+  ctx.lineTo(76, -15);
+  ctx.closePath();
+  ctx.fillStyle = '#F2E5CF';
+  ctx.fill();
+
+  // Hard 2-band warm shadow on right side + Saturn V black/terracotta stripes
+  ctx.save();
+  ctx.clip();
+  // Classic roll-pattern black/terracotta bands
+  ctx.fillStyle = '#2B241E';
+  ctx.fillRect(-85, -195, 170, 95);
+  ctx.fillRect(-85, -495, 170, 55);
+  ctx.fillStyle = '#D95D2B';
+  ctx.fillRect(-85, -340, 170, 38);
+  // Warm right shadow band
+  ctx.fillStyle = 'rgba(72, 38, 12, 0.42)';
+  ctx.fillRect(14, -840, 80, 860);
+  ctx.restore();
+
+  // Crisp ink outline
+  ctx.lineWidth = 6;
+  ctx.lineJoin = 'round';
+  ctx.strokeStyle = INK;
+  ctx.stroke();
+
+  // Engine bells
+  [-44, 0, 44].forEach((ex) => {
+    ctx.beginPath();
+    ctx.moveTo(ex - 20, -15);
+    ctx.lineTo(ex + 20, -15);
+    ctx.lineTo(ex + 28, 16);
+    ctx.lineTo(ex - 28, 16);
+    ctx.closePath();
+    ctx.fillStyle = '#4A433D';
+    ctx.fill();
+    ctx.stroke();
+  });
+  ctx.restore();
+
+  // Subtle upward white thrust arrows
+  for (let i = 0; i < 3; i++) {
+    const ph = (t * 2.0 + i * 0.33) % 1;
+    drawFlowArrow(200, lerp(1150, 520, ph), 'up', '#FFFFFF', 1.1, Math.sin(ph * Math.PI) * 0.9);
+  }
+
+  if (u > 0.18) {
+    drawPillBadge(775, 430, "NEWTON'S 3RD LAW", rx + 40, baseY - 580, (u - 0.18) * 3.5, '#FFD83D', INK);
+  }
+}
+
+// Scene 12: Outro Soar (Hero sky payoff with clouds, wind ribbons, gleaming bottle rocket!)
+function renderOutroSoar(u, t) {
+  // Bright cel-shaded sky gradient
+  const g = ctx.createLinearGradient(0, 0, 0, H);
+  g.addColorStop(0, '#1B82D1');
+  g.addColorStop(0.55, '#4DB3F7');
+  g.addColorStop(1, '#A3DFFF');
+  ctx.fillStyle = g;
+  ctx.fillRect(0, 0, W, H);
+
+  // Drifting flat-shaded cel clouds moving downward as rocket soars upward!
+  const cloudDrift = u * 420;
+  function drawCloud(x, y, s) {
+    ctx.save();
+    ctx.translate(x, y + cloudDrift * s);
+    ctx.scale(s, s);
+    ctx.fillStyle = '#FFFFFF';
+    ctx.strokeStyle = INK;
+    ctx.lineWidth = 5;
+    ctx.beginPath();
+    ctx.arc(-85, 10, 55, Math.PI * 0.5, Math.PI * 1.5);
+    ctx.arc(-20, -25, 68, Math.PI * 1.0, Math.PI * 1.85);
+    ctx.arc(65, -10, 58, Math.PI * 1.15, Math.PI * 0.5);
+    ctx.closePath();
+    ctx.fill();
+    ctx.stroke();
+    ctx.restore();
+  }
+  drawCloud(190, 420, 0.85);
+  drawCloud(890, 740, 1.05);
+  drawCloud(240, 1180, 1.15);
+  drawCloud(860, 1460, 0.9);
+
+  drawWindRibbons(t, W * 0.5, 120, 1650);
+
+  // Hero soaring bottle rocket!
+  const ry = lerp(960, 780, easeOutCubic(u)) + Math.sin(t * 7) * 10;
+  // Sparkling blue mist trail
+  ctx.save();
+  for (let m = 0; m < 10; m++) {
+    const mp = (t * 2.5 + m * 0.14) % 1;
+    const mx = W * 0.5 + Math.sin(m * 3.1 + t * 5) * (20 + mp * 45);
+    const my = ry + 320 + mp * 520;
+    ctx.globalAlpha = (1 - mp) * 0.7;
+    ctx.beginPath();
+    ctx.arc(mx, my, 16 + mp * 28, 0, Math.PI * 2);
+    ctx.fillStyle = m % 2 === 0 ? '#FFFFFF' : '#8AD9FF';
+    ctx.fill();
+  }
+  ctx.restore();
+
+  drawBottleRocket({
+    cx: W * 0.5, cy: ry, scale: 1.08,
+    waterLevel: 0.04, inverted: true,
+    withFins: true, withNose: true, withCork: false,
+    wavePhase: t * 12,
+  });
+
+  if (u > 0.15) {
+    drawPillBadge(815, 490, '100+ FEET!', W * 0.5 + 80, ry - 180, (u - 0.15) * 3.5, '#FFD83D', INK);
+  }
+}
+
+// =========================================================================
+// KINETIC WORD-BY-WORD CAPTIONS (1-3 WORDS PER POP, SAFE ZONE)
+// =========================================================================
+function drawCaptions(t) {
+  if (!TIMELINE) return;
+  const words = TIMELINE.words;
+  // Find active word index
+  let activeIdx = -1;
+  for (let i = 0; i < words.length; i++) {
+    if (t >= words[i].start - 0.03 && t <= words[i].end + 0.18) {
+      activeIdx = i;
+    }
+  }
+  if (activeIdx === -1) return;
+
+  // Group words into crisp 2-word chunks (or 1 word if long > 7 chars) within the same scene
+  const activeWord = words[activeIdx];
+  const sceneWords = words.filter(w => w.scene_id === activeWord.scene_id);
+  const chunks = [];
+  let i = 0;
+  while (i < sceneWords.length) {
+    const w1 = sceneWords[i];
+    if (w1.word.length >= 8 || i + 1 >= sceneWords.length) {
+      chunks.push([w1]);
+      i += 1;
+    } else {
+      const w2 = sceneWords[i + 1];
+      if (w1.word.length + w2.word.length <= 13) {
+        chunks.push([w1, w2]);
+        i += 2;
+      } else {
+        chunks.push([w1]);
+        i += 1;
+      }
+    }
+  }
+
+  let activeChunk = chunks[0];
+  for (const ch of chunks) {
+    if (ch.includes(activeWord)) { activeChunk = ch; break; }
+  }
+
+  const chunkStart = activeChunk[0].start;
+  const popAge = clamp((t - chunkStart) / 0.10);
+  const popScale = lerp(0.86, 1.0, easeOutBack(popAge));
+
+  const y = 1485; // Center-lower safe zone (clear of Shorts buttons/handle)
+  ctx.save();
+  ctx.translate(W * 0.5, y);
+  ctx.scale(popScale, popScale);
+  ctx.font = `900 84px ${FONT_FAMILY}`;
+  ctx.textBaseline = 'middle';
+  ctx.textAlign = 'left';
+
+  const gap = 22;
+  const widths = activeChunk.map(w => ctx.measureText(w.word).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (activeChunk.length - 1);
+  let x = -totalW / 2;
+
+  activeChunk.forEach((w, idx) => {
+    const isCurrent = (w === activeWord);
+    const isYellow = isCurrent && w.highlight;
+    const fill = isYellow ? '#FFD83D' : '#FFFFFF';
+    const wScale = isCurrent ? 1.06 : 1.0;
+
+    ctx.save();
+    ctx.translate(x + widths[idx] / 2, 0);
+    ctx.scale(wScale, wScale);
+    ctx.textAlign = 'center';
+
+    // Thick drop shadow
+    ctx.lineJoin = 'round';
+    ctx.lineWidth = 22;
+    ctx.strokeStyle = 'rgba(0,0,0,0.45)';
+    ctx.strokeText(w.word, 0, 7);
+
+    // Crisp thick black ink outline
+    ctx.lineWidth = 18;
+    ctx.strokeStyle = '#0D1117';
+    ctx.strokeText(w.word, 0, 0);
+
+    // Fill
+    ctx.fillStyle = fill;
+    ctx.fillText(w.word, 0, 0);
+    ctx.restore();
+
+    x += widths[idx] + gap;
+  });
+
+  ctx.restore();
+}
+
+// =========================================================================
+// MAIN FRAME ROUTER
+// =========================================================================
+const SCENE_FN = {
+  air_hop: renderAirHop,
+  water_blast: renderWaterBlast,
+  drill_cork: renderDrillCork,
+  insert_valve: renderInsertValve,
+  glue_fins: renderGlueFins,
+  pour_water: renderPourWater,
+  plug_flip: renderPlugFlip,
+  pump_air: renderPumpAir,
+  air_spring: renderAirSpring,
+  newton_thrust: renderNewtonThrust,
+  nasa_reveal: renderNasaReveal,
+  outro_soar: renderOutroSoar,
+};
+
+window.renderFrame = function(t) {
+  ctx.clearRect(0, 0, W, H);
+
+  // Find current scene
+  let sc = TIMELINE.scenes[TIMELINE.scenes.length - 1];
+  for (const s of TIMELINE.scenes) {
+    if (t >= s.start && t < s.end) { sc = s; break; }
+  }
+  const u = clamp((t - sc.start) / Math.max(0.001, sc.duration));
+
+  // Crisp micro whip-slide on first 0.10s of a new scene (except scene 0)
+  ctx.save();
+  if (sc.index > 0 && (t - sc.start) < 0.10) {
+    const p = (t - sc.start) / 0.10;
+    const dx = lerp(90, 0, easeOutCubic(p));
+    ctx.translate(dx, 0);
+  }
+  const fn = SCENE_FN[sc.id];
+  if (fn) fn(u, t);
+  ctx.restore();
+
+  // Subtle top progress bar (clean modern Shorts polish)
+  const prog = clamp(t / TIMELINE.total_duration);
+  ctx.fillStyle = 'rgba(0,0,0,0.22)';
+  ctx.fillRect(0, 0, W, 10);
+  ctx.fillStyle = '#FFD83D';
+  ctx.fillRect(0, 0, W * prog, 10);
+
+  // Kinetic word-synced captions
+  drawCaptions(t);
+};
+</script>
+</body>
+</html>
