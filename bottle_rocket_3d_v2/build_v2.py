@@ -643,35 +643,98 @@ def build_turbulent_water_jet(z_start, height, radius_bot, n_frames, parent=None
     return jet_root
 
 
-def add_steam_smoke_clouds(origin, n_frames, count=18, radius_range=(0.45, 1.05), spread_xy=2.8, rise_z=1.2, color_hex="#FFFFFF", shadow_hex="#D2E4F2"):
-    """Billowing cel-shaded 3D steam/smoke puffs expanding outward from launch pad!"""
-    mat = make_toon_mat(f"Mat_Steam_{color_hex}", color_hex, shadow_hex)
+def make_smoke_toon_mat(name, base_hex, shadow_hex):
+    if name in bpy.data.materials:
+        return bpy.data.materials[name]
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nt = mat.node_tree
+    nt.nodes.clear()
+
+    out = nt.nodes.new("ShaderNodeOutputMaterial")
+    diff = nt.nodes.new("ShaderNodeBsdfDiffuse")
+    diff.inputs["Color"].default_value = (1.0, 1.0, 1.0, 1.0)
+    s2r = nt.nodes.new("ShaderNodeShaderToRGB")
+    ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ramp.color_ramp.interpolation = "CONSTANT"
+    ramp.color_ramp.elements[0].position = 0.0
+    ramp.color_ramp.elements[0].color = hex_to_rgba(shadow_hex)
+    ramp.color_ramp.elements[1].position = 0.36
+    ramp.color_ramp.elements[1].color = hex_to_rgba(base_hex)
+
+    # Crisp cel-shaded dark ink outer silhouette via Layer Weight (Facing)
+    lw = nt.nodes.new("ShaderNodeLayerWeight")
+    lw.inputs["Blend"].default_value = 0.32
+    ink_ramp = nt.nodes.new("ShaderNodeValToRGB")
+    ink_ramp.color_ramp.interpolation = "CONSTANT"
+    ink_ramp.color_ramp.elements[0].position = 0.0
+    ink_ramp.color_ramp.elements[0].color = (0.0, 0.0, 0.0, 1.0)
+    ink_ramp.color_ramp.elements[1].position = 0.78
+    ink_ramp.color_ramp.elements[1].color = (1.0, 1.0, 1.0, 1.0)
+
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.inputs["B"].default_value = hex_to_rgba("#1A2029")
+
+    em = nt.nodes.new("ShaderNodeEmission")
+    em.inputs["Strength"].default_value = 1.0
+
+    nt.links.new(diff.outputs["BSDF"], s2r.inputs["Shader"])
+    nt.links.new(s2r.outputs["Color"], ramp.inputs["Fac"])
+    nt.links.new(lw.outputs["Facing"], ink_ramp.inputs["Fac"])
+    nt.links.new(ink_ramp.outputs["Color"], mix.inputs["Factor"])
+    nt.links.new(ramp.outputs["Color"], mix.inputs["A"])
+    nt.links.new(mix.outputs["Result"], em.inputs["Color"])
+    nt.links.new(em.outputs["Emission"], out.inputs["Surface"])
+    return mat
+
+
+def add_steam_smoke_clouds(origin, n_frames, count=22, radius_range=(0.45, 0.95), spread_xy=2.8, rise_z=1.2, color_hex="#FFFFFF", shadow_hex="#C8DDF0"):
+    """
+    Seamlessly fused organic billowing cel-shaded 3D smoke/steam plume using Blender Metaballs!
+    Puffs organically merge, billow, and split off as one continuous cloud instead of separate circles.
+    """
+    mat = make_smoke_toon_mat(f"Mat_SmokeMB_{color_hex}", color_hex, shadow_hex)
     rng = random.Random(99)
+    family_prefix = f"SmokeCloud{abs(hash((origin, color_hex))) % 9999}"
     objs = []
+
     for i in range(count):
-        ang = (i / count) * math.tau + rng.uniform(-0.2, 0.2)
-        ph = rng.uniform(0.0, 0.75)
+        ang = (i / count) * math.tau + rng.uniform(-0.25, 0.25)
+        ph = rng.uniform(0.0, 0.85)
         r_base = rng.uniform(*radius_range)
-        dist = rng.uniform(spread_xy * 0.5, spread_xy)
-        bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, radius=r_base, location=origin)
-        puf = bpy.context.active_object
-        puf.name = f"SteamPuff_{i:02d}"
-        shade_smooth(puf)
-        puf.data.materials.append(mat)
-        add_outline(puf, 0.022)
+        dist = rng.uniform(spread_xy * 0.35, spread_xy)
+
+        mb_data = bpy.data.metaballs.new(f"{family_prefix}_{i:02d}")
+        mb_data.resolution = 0.16
+        mb_data.render_resolution = 0.11
+        mb_data.threshold = 0.62
+        el = mb_data.elements.new(type="BALL")
+        el.radius = r_base
+
+        # Shared base name prefix before "." makes Blender automatically fuse all metaballs into ONE organic cloud!
+        obj_name = family_prefix if i == 0 else f"{family_prefix}.{i:03d}"
+        mobj = bpy.data.objects.new(obj_name, mb_data)
+        bpy.context.collection.objects.link(mobj)
+        mobj.location = origin
+        if i == 0:
+            mobj.data.materials.append(mat)
 
         for f in range(1, n_frames + 1, 2):
-            u = ((f - 1) / max(1, n_frames - 1)) * 1.8 + ph
+            u = ((f - 1) / max(1, n_frames - 1)) * 1.9 + ph
             p = u % 1.0
-            px = origin[0] + math.cos(ang) * dist * (p ** 0.75)
-            py = origin[1] + math.sin(ang) * dist * (p ** 0.75)
-            pz = origin[2] + rise_z * p + math.sin(p * math.pi) * 0.35
-            s = math.sin(p * math.pi) ** 0.45 * (0.4 + 0.9 * p)
-            puf.location = (px, py, pz)
-            puf.scale = (s, s, s)
-            puf.keyframe_insert("location", frame=f)
-            puf.keyframe_insert("scale", frame=f)
-        objs.append(puf)
+            # Swirling organic billowing trajectory
+            swirl = ang + p * 0.55
+            px = origin[0] + math.cos(swirl) * dist * (p ** 0.72)
+            py = origin[1] + math.sin(swirl) * dist * (p ** 0.72)
+            pz = origin[2] + rise_z * p + math.sin(p * math.pi) * 0.42
+            # Non-uniform organic stretch so puffs look like wispy billowing plumes
+            s = (math.sin(p * math.pi) ** 0.42) * (0.45 + 0.95 * p)
+            mobj.location = (px, py, pz)
+            mobj.scale = (s * 1.25, s * 1.10, s * 0.82)
+            mobj.keyframe_insert("location", frame=f)
+            mobj.keyframe_insert("scale", frame=f)
+        objs.append(mobj)
     return objs
 
 
@@ -1345,9 +1408,9 @@ def setup_scene(scene_idx, n_frames):
         # Billowing warm cel-shaded exhaust smoke clouds rolling across the launch pad!
         add_steam_smoke_clouds((0, 0, -2.05), n_frames, count=22, radius_range=(0.55, 1.15), spread_xy=3.8, rise_z=1.35, color_hex="#FFE7C2", shadow_hex="#B87A40")
 
-        sat_root.location = (0, 0, -1.55)
+        sat_root.location = (0, 0, -0.85)
         sat_root.keyframe_insert("location", frame=1)
-        sat_root.location = (0, 0, 0.85)
+        sat_root.location = (0, 0, 1.35)
         sat_root.keyframe_insert("location", frame=n_frames)
 
         # Hero low-angle 3/4 tracking shot with engine rumble camera shake!
