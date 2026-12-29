@@ -10,3 +10,8 @@ bottle_rocket_3d_v2/test_frames/
 bottle_rocket_3d_v2/preview_v2/
 bottle_rocket_3d_v2/test_concat.txt
 bottle_rocket_3d_v2/final_qa_v2/
+train_wheels_3d/frames_3d/
+train_wheels_3d/preview_3d/
+train_wheels_3d/final_qa/
+train_wheels_3d/vo_clips/
+train_wheels_3d/*.wav

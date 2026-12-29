@@ -1,0 +1,1888 @@
+{
+  "total_duration": 39.426,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "index": 0,
+      "id": "hook_train",
+      "text": "Have you ever wondered why train wheels never fall off?",
+      "start": 0.0,
+      "end": 2.692,
+      "duration": 2.692,
+      "words": [
+        {
+          "word": "Have",
+          "start": 0.1,
+          "end": 0.2898,
+          "highlight": false,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "you",
+          "start": 0.3009,
+          "end": 0.3678,
+          "highlight": false,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "ever",
+          "start": 0.379,
+          "end": 0.5241,
+          "highlight": false,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "wondered",
+          "start": 0.5353,
+          "end": 0.7473,
+          "highlight": true,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "why",
+          "start": 0.7585,
+          "end": 0.8924,
+          "highlight": false,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "train",
+          "start": 0.9036,
+          "end": 1.1937,
+          "highlight": true,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "wheels",
+          "start": 1.2049,
+          "end": 1.4281,
+          "highlight": true,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "never",
+          "start": 1.4393,
+          "end": 1.6179,
+          "highlight": true,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "fall",
+          "start": 1.629,
+          "end": 1.8634,
+          "highlight": true,
+          "scene_id": "hook_train"
+        },
+        {
+          "word": "off",
+          "start": 1.8745,
+          "end": 2.1535,
+          "highlight": false,
+          "scene_id": "hook_train"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "stable_wheels",
+      "text": "They have no steering wheel, and they don't even use rubber tires.",
+      "start": 2.692,
+      "end": 6.16,
+      "duration": 3.468,
+      "words": [
+        {
+          "word": "They",
+          "start": 2.792,
+          "end": 2.9483,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "have",
+          "start": 2.9594,
+          "end": 3.1045,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "no",
+          "start": 3.1157,
+          "end": 3.2831,
+          "highlight": true,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "steering",
+          "start": 3.2942,
+          "end": 3.6625,
+          "highlight": true,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "wheel",
+          "start": 3.6737,
+          "end": 3.8969,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "and",
+          "start": 4.1425,
+          "end": 4.1871,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "they",
+          "start": 4.1982,
+          "end": 4.2875,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "don't",
+          "start": 4.2987,
+          "end": 4.4996,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "even",
+          "start": 4.5107,
+          "end": 4.7228,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "use",
+          "start": 4.734,
+          "end": 4.946,
+          "highlight": false,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "rubber",
+          "start": 4.9572,
+          "end": 5.1692,
+          "highlight": true,
+          "scene_id": "stable_wheels"
+        },
+        {
+          "word": "tires",
+          "start": 5.1804,
+          "end": 5.6491,
+          "highlight": true,
+          "scene_id": "stable_wheels"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "flange_myth",
+      "text": "Most people think these inner metal rims keep the train on track.",
+      "start": 6.16,
+      "end": 9.44,
+      "duration": 3.28,
+      "words": [
+        {
+          "word": "Most",
+          "start": 6.26,
+          "end": 6.539,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "people",
+          "start": 6.5502,
+          "end": 6.8069,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "think",
+          "start": 6.818,
+          "end": 7.0189,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "these",
+          "start": 7.0301,
+          "end": 7.1863,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "inner",
+          "start": 7.1975,
+          "end": 7.3426,
+          "highlight": true,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "metal",
+          "start": 7.3537,
+          "end": 7.6105,
+          "highlight": true,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "rims",
+          "start": 7.6216,
+          "end": 7.8337,
+          "highlight": true,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "keep",
+          "start": 7.8448,
+          "end": 8.068,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "the",
+          "start": 8.0792,
+          "end": 8.135,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "train",
+          "start": 8.1462,
+          "end": 8.4363,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "on",
+          "start": 8.4475,
+          "end": 8.548,
+          "highlight": false,
+          "scene_id": "flange_myth"
+        },
+        {
+          "word": "track",
+          "start": 8.5591,
+          "end": 8.9609,
+          "highlight": true,
+          "scene_id": "flange_myth"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "flange_grind",
+      "text": "But if those rims rubbed every curve, they'd grind down in sparks and snap.",
+      "start": 9.44,
+      "end": 13.552,
+      "duration": 4.112,
+      "words": [
+        {
+          "word": "But",
+          "start": 9.54,
+          "end": 9.6962,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "if",
+          "start": 9.7074,
+          "end": 9.7744,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "those",
+          "start": 9.7855,
+          "end": 9.9976,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "rims",
+          "start": 10.0087,
+          "end": 10.2543,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "rubbed",
+          "start": 10.2655,
+          "end": 10.4887,
+          "highlight": true,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "every",
+          "start": 10.4998,
+          "end": 10.723,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "curve",
+          "start": 10.7342,
+          "end": 11.136,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "they'd",
+          "start": 11.348,
+          "end": 11.4931,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "grind",
+          "start": 11.5043,
+          "end": 11.7833,
+          "highlight": true,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "down",
+          "start": 11.7945,
+          "end": 11.973,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "in",
+          "start": 11.9842,
+          "end": 12.0623,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "sparks",
+          "start": 12.0735,
+          "end": 12.5199,
+          "highlight": true,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "and",
+          "start": 12.5311,
+          "end": 12.6092,
+          "highlight": false,
+          "scene_id": "flange_grind"
+        },
+        {
+          "word": "snap",
+          "start": 12.6204,
+          "end": 13.0333,
+          "highlight": true,
+          "scene_id": "flange_grind"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "flat_fail",
+      "text": "And if the wheels were flat cylinders, they'd just slide straight off the rails.",
+      "start": 13.552,
+      "end": 17.568,
+      "duration": 4.016,
+      "words": [
+        {
+          "word": "And",
+          "start": 13.652,
+          "end": 13.8082,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "if",
+          "start": 13.8194,
+          "end": 13.8864,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "the",
+          "start": 13.8975,
+          "end": 13.9645,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "wheels",
+          "start": 13.9757,
+          "end": 14.2435,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "were",
+          "start": 14.2547,
+          "end": 14.3551,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "flat",
+          "start": 14.3663,
+          "end": 14.6453,
+          "highlight": true,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "cylinders",
+          "start": 14.6565,
+          "end": 15.2145,
+          "highlight": true,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "they'd",
+          "start": 15.3596,
+          "end": 15.4935,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "just",
+          "start": 15.5047,
+          "end": 15.6944,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "slide",
+          "start": 15.7056,
+          "end": 16.085,
+          "highlight": true,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "straight",
+          "start": 16.0962,
+          "end": 16.3641,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "off",
+          "start": 16.3752,
+          "end": 16.4757,
+          "highlight": true,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "the",
+          "start": 16.4868,
+          "end": 16.565,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        },
+        {
+          "word": "rails",
+          "start": 16.5761,
+          "end": 17.0337,
+          "highlight": false,
+          "scene_id": "flat_fail"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "cone_reveal",
+      "text": "So engineers gave every train wheel a hidden cone shape.",
+      "start": 17.568,
+      "end": 20.724,
+      "duration": 3.156,
+      "words": [
+        {
+          "word": "So",
+          "start": 17.668,
+          "end": 17.9135,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "engineers",
+          "start": 17.9247,
+          "end": 18.2818,
+          "highlight": true,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "gave",
+          "start": 18.293,
+          "end": 18.505,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "every",
+          "start": 18.6278,
+          "end": 18.8287,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "train",
+          "start": 18.8399,
+          "end": 19.1747,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "wheel",
+          "start": 19.1859,
+          "end": 19.3086,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "a",
+          "start": 19.3198,
+          "end": 19.3421,
+          "highlight": false,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "hidden",
+          "start": 19.3532,
+          "end": 19.61,
+          "highlight": true,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "cone",
+          "start": 19.6211,
+          "end": 19.8332,
+          "highlight": true,
+          "scene_id": "cone_reveal"
+        },
+        {
+          "word": "shape",
+          "start": 19.8443,
+          "end": 20.2238,
+          "highlight": true,
+          "scene_id": "cone_reveal"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "axle_locked",
+      "text": "Both wheels are locked to one solid steel axle, so they spin at the exact same speed.",
+      "start": 20.724,
+      "end": 25.56,
+      "duration": 4.836,
+      "words": [
+        {
+          "word": "Both",
+          "start": 20.824,
+          "end": 21.1365,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "wheels",
+          "start": 21.1477,
+          "end": 21.4602,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "are",
+          "start": 21.4713,
+          "end": 21.5495,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "locked",
+          "start": 21.5606,
+          "end": 21.7838,
+          "highlight": true,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "to",
+          "start": 21.795,
+          "end": 21.8731,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "one",
+          "start": 21.8842,
+          "end": 22.0628,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "solid",
+          "start": 22.074,
+          "end": 22.4311,
+          "highlight": true,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "steel",
+          "start": 22.4423,
+          "end": 22.7325,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "axle",
+          "start": 22.7436,
+          "end": 23.0785,
+          "highlight": true,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "so",
+          "start": 23.3017,
+          "end": 23.391,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "they",
+          "start": 23.4021,
+          "end": 23.5026,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "spin",
+          "start": 23.5137,
+          "end": 23.8039,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "at",
+          "start": 23.8151,
+          "end": 23.882,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "the",
+          "start": 23.8932,
+          "end": 23.9602,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "exact",
+          "start": 23.9713,
+          "end": 24.3955,
+          "highlight": false,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "same",
+          "start": 24.4066,
+          "end": 24.641,
+          "highlight": true,
+          "scene_id": "axle_locked"
+        },
+        {
+          "word": "speed",
+          "start": 24.6521,
+          "end": 25.0427,
+          "highlight": true,
+          "scene_id": "axle_locked"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "curve_magic",
+      "text": "When the track curves, the wheelset shifts sideways, putting the wider side on the outer rail.",
+      "start": 25.56,
+      "end": 30.372,
+      "duration": 4.812,
+      "words": [
+        {
+          "word": "When",
+          "start": 25.66,
+          "end": 25.8162,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "the",
+          "start": 25.8274,
+          "end": 25.8832,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "track",
+          "start": 25.8944,
+          "end": 26.1734,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "curves",
+          "start": 26.1845,
+          "end": 26.6087,
+          "highlight": true,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "the",
+          "start": 26.7202,
+          "end": 26.7984,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "wheelset",
+          "start": 26.8095,
+          "end": 27.1109,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "shifts",
+          "start": 27.122,
+          "end": 27.4122,
+          "highlight": true,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "sideways",
+          "start": 27.4234,
+          "end": 28.0484,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "putting",
+          "start": 28.1712,
+          "end": 28.3832,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "the",
+          "start": 28.3944,
+          "end": 28.4725,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "wider",
+          "start": 28.4837,
+          "end": 28.852,
+          "highlight": true,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "side",
+          "start": 28.8631,
+          "end": 29.1533,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "on",
+          "start": 29.1645,
+          "end": 29.2202,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "the",
+          "start": 29.2314,
+          "end": 29.3095,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "outer",
+          "start": 29.3207,
+          "end": 29.5997,
+          "highlight": true,
+          "scene_id": "curve_magic"
+        },
+        {
+          "word": "rail",
+          "start": 29.6109,
+          "end": 29.8676,
+          "highlight": false,
+          "scene_id": "curve_magic"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "self_steer",
+      "text": "Now the outer wheel covers more ground per spin, automatically steering around the bend.",
+      "start": 30.372,
+      "end": 34.984,
+      "duration": 4.612,
+      "words": [
+        {
+          "word": "Now",
+          "start": 30.472,
+          "end": 30.6729,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "the",
+          "start": 30.684,
+          "end": 30.7733,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "outer",
+          "start": 30.7845,
+          "end": 31.0412,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "wheel",
+          "start": 31.0524,
+          "end": 31.1751,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "covers",
+          "start": 31.1863,
+          "end": 31.4765,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "more",
+          "start": 31.4876,
+          "end": 31.6997,
+          "highlight": true,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "ground",
+          "start": 31.7108,
+          "end": 31.9675,
+          "highlight": true,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "per",
+          "start": 31.9787,
+          "end": 32.0903,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "spin",
+          "start": 32.1015,
+          "end": 32.4363,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "automatically",
+          "start": 32.8269,
+          "end": 33.3515,
+          "highlight": true,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "steering",
+          "start": 33.3626,
+          "end": 33.7644,
+          "highlight": true,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "around",
+          "start": 33.7756,
+          "end": 34.0435,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "the",
+          "start": 34.0546,
+          "end": 34.1104,
+          "highlight": false,
+          "scene_id": "self_steer"
+        },
+        {
+          "word": "bend",
+          "start": 34.1215,
+          "end": 34.434,
+          "highlight": false,
+          "scene_id": "self_steer"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "outro_hero",
+      "text": "No computers. No steering wheel. Just pure geometry.",
+      "start": 34.984,
+      "end": 39.426,
+      "duration": 4.442,
+      "words": [
+        {
+          "word": "No",
+          "start": 35.084,
+          "end": 35.3184,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "computers",
+          "start": 35.3295,
+          "end": 35.9099,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "No",
+          "start": 36.2282,
+          "end": 36.4514,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "steering",
+          "start": 36.4626,
+          "end": 36.8309,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "wheel",
+          "start": 36.842,
+          "end": 37.0876,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "Just",
+          "start": 37.4112,
+          "end": 37.668,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "pure",
+          "start": 37.6791,
+          "end": 37.8465,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "geometry",
+          "start": 37.8577,
+          "end": 38.4492,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.1,
+      "end": 0.2898,
+      "highlight": false,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "you",
+      "start": 0.3009,
+      "end": 0.3678,
+      "highlight": false,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "ever",
+      "start": 0.379,
+      "end": 0.5241,
+      "highlight": false,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "wondered",
+      "start": 0.5353,
+      "end": 0.7473,
+      "highlight": true,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "why",
+      "start": 0.7585,
+      "end": 0.8924,
+      "highlight": false,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "train",
+      "start": 0.9036,
+      "end": 1.1937,
+      "highlight": true,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "wheels",
+      "start": 1.2049,
+      "end": 1.4281,
+      "highlight": true,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "never",
+      "start": 1.4393,
+      "end": 1.6179,
+      "highlight": true,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "fall",
+      "start": 1.629,
+      "end": 1.8634,
+      "highlight": true,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "off",
+      "start": 1.8745,
+      "end": 2.1535,
+      "highlight": false,
+      "scene_id": "hook_train"
+    },
+    {
+      "word": "They",
+      "start": 2.792,
+      "end": 2.9483,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "have",
+      "start": 2.9594,
+      "end": 3.1045,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "no",
+      "start": 3.1157,
+      "end": 3.2831,
+      "highlight": true,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "steering",
+      "start": 3.2942,
+      "end": 3.6625,
+      "highlight": true,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "wheel",
+      "start": 3.6737,
+      "end": 3.8969,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "and",
+      "start": 4.1425,
+      "end": 4.1871,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "they",
+      "start": 4.1982,
+      "end": 4.2875,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "don't",
+      "start": 4.2987,
+      "end": 4.4996,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "even",
+      "start": 4.5107,
+      "end": 4.7228,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "use",
+      "start": 4.734,
+      "end": 4.946,
+      "highlight": false,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "rubber",
+      "start": 4.9572,
+      "end": 5.1692,
+      "highlight": true,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "tires",
+      "start": 5.1804,
+      "end": 5.6491,
+      "highlight": true,
+      "scene_id": "stable_wheels"
+    },
+    {
+      "word": "Most",
+      "start": 6.26,
+      "end": 6.539,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "people",
+      "start": 6.5502,
+      "end": 6.8069,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "think",
+      "start": 6.818,
+      "end": 7.0189,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "these",
+      "start": 7.0301,
+      "end": 7.1863,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "inner",
+      "start": 7.1975,
+      "end": 7.3426,
+      "highlight": true,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "metal",
+      "start": 7.3537,
+      "end": 7.6105,
+      "highlight": true,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "rims",
+      "start": 7.6216,
+      "end": 7.8337,
+      "highlight": true,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "keep",
+      "start": 7.8448,
+      "end": 8.068,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "the",
+      "start": 8.0792,
+      "end": 8.135,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "train",
+      "start": 8.1462,
+      "end": 8.4363,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "on",
+      "start": 8.4475,
+      "end": 8.548,
+      "highlight": false,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "track",
+      "start": 8.5591,
+      "end": 8.9609,
+      "highlight": true,
+      "scene_id": "flange_myth"
+    },
+    {
+      "word": "But",
+      "start": 9.54,
+      "end": 9.6962,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "if",
+      "start": 9.7074,
+      "end": 9.7744,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "those",
+      "start": 9.7855,
+      "end": 9.9976,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "rims",
+      "start": 10.0087,
+      "end": 10.2543,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "rubbed",
+      "start": 10.2655,
+      "end": 10.4887,
+      "highlight": true,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "every",
+      "start": 10.4998,
+      "end": 10.723,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "curve",
+      "start": 10.7342,
+      "end": 11.136,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "they'd",
+      "start": 11.348,
+      "end": 11.4931,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "grind",
+      "start": 11.5043,
+      "end": 11.7833,
+      "highlight": true,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "down",
+      "start": 11.7945,
+      "end": 11.973,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "in",
+      "start": 11.9842,
+      "end": 12.0623,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "sparks",
+      "start": 12.0735,
+      "end": 12.5199,
+      "highlight": true,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "and",
+      "start": 12.5311,
+      "end": 12.6092,
+      "highlight": false,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "snap",
+      "start": 12.6204,
+      "end": 13.0333,
+      "highlight": true,
+      "scene_id": "flange_grind"
+    },
+    {
+      "word": "And",
+      "start": 13.652,
+      "end": 13.8082,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "if",
+      "start": 13.8194,
+      "end": 13.8864,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "the",
+      "start": 13.8975,
+      "end": 13.9645,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "wheels",
+      "start": 13.9757,
+      "end": 14.2435,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "were",
+      "start": 14.2547,
+      "end": 14.3551,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "flat",
+      "start": 14.3663,
+      "end": 14.6453,
+      "highlight": true,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "cylinders",
+      "start": 14.6565,
+      "end": 15.2145,
+      "highlight": true,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "they'd",
+      "start": 15.3596,
+      "end": 15.4935,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "just",
+      "start": 15.5047,
+      "end": 15.6944,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "slide",
+      "start": 15.7056,
+      "end": 16.085,
+      "highlight": true,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "straight",
+      "start": 16.0962,
+      "end": 16.3641,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "off",
+      "start": 16.3752,
+      "end": 16.4757,
+      "highlight": true,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "the",
+      "start": 16.4868,
+      "end": 16.565,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "rails",
+      "start": 16.5761,
+      "end": 17.0337,
+      "highlight": false,
+      "scene_id": "flat_fail"
+    },
+    {
+      "word": "So",
+      "start": 17.668,
+      "end": 17.9135,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "engineers",
+      "start": 17.9247,
+      "end": 18.2818,
+      "highlight": true,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "gave",
+      "start": 18.293,
+      "end": 18.505,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "every",
+      "start": 18.6278,
+      "end": 18.8287,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "train",
+      "start": 18.8399,
+      "end": 19.1747,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "wheel",
+      "start": 19.1859,
+      "end": 19.3086,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "a",
+      "start": 19.3198,
+      "end": 19.3421,
+      "highlight": false,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "hidden",
+      "start": 19.3532,
+      "end": 19.61,
+      "highlight": true,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "cone",
+      "start": 19.6211,
+      "end": 19.8332,
+      "highlight": true,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "shape",
+      "start": 19.8443,
+      "end": 20.2238,
+      "highlight": true,
+      "scene_id": "cone_reveal"
+    },
+    {
+      "word": "Both",
+      "start": 20.824,
+      "end": 21.1365,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "wheels",
+      "start": 21.1477,
+      "end": 21.4602,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "are",
+      "start": 21.4713,
+      "end": 21.5495,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "locked",
+      "start": 21.5606,
+      "end": 21.7838,
+      "highlight": true,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "to",
+      "start": 21.795,
+      "end": 21.8731,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "one",
+      "start": 21.8842,
+      "end": 22.0628,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "solid",
+      "start": 22.074,
+      "end": 22.4311,
+      "highlight": true,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "steel",
+      "start": 22.4423,
+      "end": 22.7325,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "axle",
+      "start": 22.7436,
+      "end": 23.0785,
+      "highlight": true,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "so",
+      "start": 23.3017,
+      "end": 23.391,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "they",
+      "start": 23.4021,
+      "end": 23.5026,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "spin",
+      "start": 23.5137,
+      "end": 23.8039,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "at",
+      "start": 23.8151,
+      "end": 23.882,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "the",
+      "start": 23.8932,
+      "end": 23.9602,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "exact",
+      "start": 23.9713,
+      "end": 24.3955,
+      "highlight": false,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "same",
+      "start": 24.4066,
+      "end": 24.641,
+      "highlight": true,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "speed",
+      "start": 24.6521,
+      "end": 25.0427,
+      "highlight": true,
+      "scene_id": "axle_locked"
+    },
+    {
+      "word": "When",
+      "start": 25.66,
+      "end": 25.8162,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "the",
+      "start": 25.8274,
+      "end": 25.8832,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "track",
+      "start": 25.8944,
+      "end": 26.1734,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "curves",
+      "start": 26.1845,
+      "end": 26.6087,
+      "highlight": true,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "the",
+      "start": 26.7202,
+      "end": 26.7984,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "wheelset",
+      "start": 26.8095,
+      "end": 27.1109,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "shifts",
+      "start": 27.122,
+      "end": 27.4122,
+      "highlight": true,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "sideways",
+      "start": 27.4234,
+      "end": 28.0484,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "putting",
+      "start": 28.1712,
+      "end": 28.3832,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "the",
+      "start": 28.3944,
+      "end": 28.4725,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "wider",
+      "start": 28.4837,
+      "end": 28.852,
+      "highlight": true,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "side",
+      "start": 28.8631,
+      "end": 29.1533,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "on",
+      "start": 29.1645,
+      "end": 29.2202,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "the",
+      "start": 29.2314,
+      "end": 29.3095,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "outer",
+      "start": 29.3207,
+      "end": 29.5997,
+      "highlight": true,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "rail",
+      "start": 29.6109,
+      "end": 29.8676,
+      "highlight": false,
+      "scene_id": "curve_magic"
+    },
+    {
+      "word": "Now",
+      "start": 30.472,
+      "end": 30.6729,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "the",
+      "start": 30.684,
+      "end": 30.7733,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "outer",
+      "start": 30.7845,
+      "end": 31.0412,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "wheel",
+      "start": 31.0524,
+      "end": 31.1751,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "covers",
+      "start": 31.1863,
+      "end": 31.4765,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "more",
+      "start": 31.4876,
+      "end": 31.6997,
+      "highlight": true,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "ground",
+      "start": 31.7108,
+      "end": 31.9675,
+      "highlight": true,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "per",
+      "start": 31.9787,
+      "end": 32.0903,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "spin",
+      "start": 32.1015,
+      "end": 32.4363,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "automatically",
+      "start": 32.8269,
+      "end": 33.3515,
+      "highlight": true,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "steering",
+      "start": 33.3626,
+      "end": 33.7644,
+      "highlight": true,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "around",
+      "start": 33.7756,
+      "end": 34.0435,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "the",
+      "start": 34.0546,
+      "end": 34.1104,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "bend",
+      "start": 34.1215,
+      "end": 34.434,
+      "highlight": false,
+      "scene_id": "self_steer"
+    },
+    {
+      "word": "No",
+      "start": 35.084,
+      "end": 35.3184,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "computers",
+      "start": 35.3295,
+      "end": 35.9099,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "No",
+      "start": 36.2282,
+      "end": 36.4514,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "steering",
+      "start": 36.4626,
+      "end": 36.8309,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "wheel",
+      "start": 36.842,
+      "end": 37.0876,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "Just",
+      "start": 37.4112,
+      "end": 37.668,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "pure",
+      "start": 37.6791,
+      "end": 37.8465,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "geometry",
+      "start": 37.8577,
+      "end": 38.4492,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    }
+  ]
+}
