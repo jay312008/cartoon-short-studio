@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  canvas { display: block; width: 1080px; height: 1920px; }
+</style>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const W = 1080, H = 1920;
+const canvas = document.getElementById('c');
+const ctx = canvas.getContext('2d');
+const INK = '#12171F';
+const FONT_FAMILY = '"Liberation Sans", "DejaVu Sans", "Noto Sans", Arial, sans-serif';
+
+let TIMELINE = null;
+window.initOverlay = function(tl) { TIMELINE = tl; return true; };
+
+function clamp(v, a = 0, b = 1) { return Math.max(a, Math.min(b, v)); }
+function lerp(a, b, t) { return a + (b - a) * t; }
+function easeOutBack(t) { t = clamp(t); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2); }
+
+function roundRectPath(x, y, w, h, r) {
+  ctx.beginPath();
+  ctx.moveTo(x + r, y); ctx.lineTo(x + w - r, y); ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r); ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h); ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r); ctx.quadraticCurveTo(x, y, x + r, y); ctx.closePath();
+}
+
+function drawFlowArrow(x, y, dir = 'down', color = '#29A8FA', scale = 1.0, alpha = 1.0) {
+  ctx.save(); ctx.globalAlpha = alpha; ctx.translate(x, y);
+  if (dir === 'up') ctx.rotate(Math.PI);
+  else if (dir === 'left') ctx.rotate(Math.PI / 2);
+  else if (dir === 'right') ctx.rotate(-Math.PI / 2);
+  ctx.scale(scale, scale);
+  ctx.beginPath();
+  ctx.moveTo(-16, -34); ctx.lineTo(16, -34); ctx.lineTo(16, 4);
+  ctx.lineTo(34, 4); ctx.lineTo(0, 42); ctx.lineTo(-34, 4); ctx.lineTo(-16, 4); ctx.closePath();
+  ctx.lineWidth = 10; ctx.lineJoin = 'round'; ctx.strokeStyle = INK; ctx.stroke();
+  if (color !== '#FFFFFF') { ctx.lineWidth = 5; ctx.strokeStyle = '#FFFFFF'; ctx.stroke(); }
+  ctx.fillStyle = color; ctx.fill(); ctx.restore();
+}
+
+function drawPillBadge(x, y, text, targetX = null, targetY = null, pop = 1.0, bg = '#FFFFFF', fg = INK) {
+  const s = easeOutBack(clamp(pop));
+  if (s <= 0.01) return;
+  ctx.save();
+  if (targetX !== null && targetY !== null) {
+    ctx.globalAlpha = clamp(pop * 1.4);
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(targetX, targetY);
+    ctx.strokeStyle = INK; ctx.lineWidth = 7; ctx.stroke();
+    ctx.strokeStyle = '#FFFFFF'; ctx.lineWidth = 3.5; ctx.stroke();
+    ctx.beginPath(); ctx.arc(targetX, targetY, 9, 0, Math.PI * 2);
+    ctx.fillStyle = '#FFD83D'; ctx.fill(); ctx.lineWidth = 4; ctx.strokeStyle = INK; ctx.stroke();
+  }
+  ctx.translate(x, y); ctx.scale(s, s);
+  ctx.font = `900 38px ${FONT_FAMILY}`;
+  const tw = ctx.measureText(text).width;
+  const pw = tw + 52, ph = 66, r = ph / 2;
+  ctx.fillStyle = 'rgba(0,0,0,0.28)'; roundRectPath(-pw/2 + 4, -ph/2 + 6, pw, ph, r); ctx.fill();
+  ctx.fillStyle = bg; roundRectPath(-pw/2, -ph/2, pw, ph, r); ctx.fill();
+  ctx.lineWidth = 5; ctx.strokeStyle = INK; ctx.stroke();
+  ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, 0, 2);
+  ctx.restore();
+}
+
+function drawSceneOverlay(sid, u, t) {
+  if (sid === 'hook_bathroom') {
+    if (u > 0.25) drawPillBadge(770, 500, 'ZERO ELECTRICITY', 540, 820, (u - 0.25) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'handle_press') {
+    const b = Math.sin(t * 8) * 12;
+    drawFlowArrow(240, 820 + b, 'down', '#FFD83D', 1.25, 1.0);
+    if (u > 0.20) drawPillBadge(790, 520, 'NO MOTOR', 560, 880, (u - 0.20) * 3.5);
+  } else if (sid === 'flapper_lift') {
+    for (let i = 0; i < 3; i++) {
+      const ph = (t * 2.4 + i * 0.33) % 1;
+      drawFlowArrow(240, lerp(720, 1220, ph), 'down', '#29A8FA', 1.15, Math.sin(ph * Math.PI));
+    }
+    if (u > 0.22) drawPillBadge(790, 520, 'FLAPPER VALVE', 560, 960, (u - 0.22) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'secret_strap') {
+    if (u > 0.20) drawPillBadge(790, 520, 'S-TRAP PIPE', 600, 900, (u - 0.20) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'resting_seal') {
+    if (u > 0.20) drawPillBadge(280, 560, 'WATER SEAL', 440, 1080, (u - 0.20) * 3.5, '#29A8FA', '#FFFFFF');
+    if (u > 0.42) drawPillBadge(790, 560, 'BLOCKS GAS', 720, 1140, (u - 0.42) * 3.5, '#FFFFFF', '#4D7C0F');
+  } else if (sid === 'water_crest') {
+    for (let i = 0; i < 3; i++) {
+      const ph = (t * 2.2 + i * 0.33) % 1;
+      drawFlowArrow(lerp(420, 740, ph), 780 - Math.sin(ph * Math.PI) * 90, 'right', '#29A8FA', 1.1, Math.sin(ph * Math.PI));
+    }
+    if (u > 0.22) drawPillBadge(770, 500, 'OVER THE CREST', 600, 840, (u - 0.22) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'siphon_pull') {
+    for (let i = 0; i < 4; i++) {
+      const ph = (t * 2.8 + i * 0.25) % 1;
+      drawFlowArrow(830, lerp(780, 1340, ph), 'down', '#29A8FA', 1.25, Math.sin(ph * Math.PI));
+    }
+    if (u > 0.18) drawPillBadge(760, 480, 'GRAVITY SIPHON!', 650, 860, (u - 0.18) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'air_break') {
+    for (let i = 0; i < 2; i++) {
+      const ph = (t * 2.2 + i * 0.5) % 1;
+      drawFlowArrow(240, lerp(1120, 760, ph), 'up', '#FFFFFF', 1.2, Math.sin(ph * Math.PI));
+    }
+    if (u > 0.20) drawPillBadge(780, 520, 'SIPHON BREAKS!', 560, 940, (u - 0.20) * 3.5, '#FFFFFF', '#D93025');
+  } else if (sid === 'float_refill') {
+    const b = Math.sin(t * 7) * 12;
+    drawFlowArrow(840, 880 - b, 'up', '#FFD83D', 1.2, 1.0);
+    if (u > 0.22) drawPillBadge(790, 500, 'AUTO REFILL', 600, 860, (u - 0.22) * 3.5, '#FFD83D', INK);
+  } else if (sid === 'roman_outro') {
+    if (u > 0.20) drawPillBadge(770, 500, '100% GRAVITY', 540, 820, (u - 0.20) * 3.5, '#FFD83D', INK);
+  }
+}
+
+function drawCaptions(t) {
+  if (!TIMELINE) return;
+  const words = TIMELINE.words;
+  let activeIdx = -1;
+  for (let i = 0; i < words.length; i++) {
+    if (t >= words[i].start - 0.03 && t <= words[i].end + 0.18) activeIdx = i;
+  }
+  if (activeIdx === -1) return;
+  const activeWord = words[activeIdx];
+  const sceneWords = words.filter(w => w.scene_id === activeWord.scene_id);
+  const chunks = [];
+  let i = 0;
+  while (i < sceneWords.length) {
+    const w1 = sceneWords[i];
+    if (w1.word.length >= 8 || i + 1 >= sceneWords.length) { chunks.push([w1]); i += 1; }
+    else {
+      const w2 = sceneWords[i + 1];
+      if (w1.word.length + w2.word.length <= 13) { chunks.push([w1, w2]); i += 2; }
+      else { chunks.push([w1]); i += 1; }
+    }
+  }
+  let activeChunk = chunks[0];
+  for (const ch of chunks) { if (ch.includes(activeWord)) { activeChunk = ch; break; } }
+
+  const popScale = lerp(0.86, 1.0, easeOutBack(clamp((t - activeChunk[0].start) / 0.10)));
+  ctx.save(); ctx.translate(W * 0.5, 1485); ctx.scale(popScale, popScale);
+  ctx.font = `900 84px ${FONT_FAMILY}`; ctx.textBaseline = 'middle';
+  const gap = 22;
+  const widths = activeChunk.map(w => ctx.measureText(w.word).width);
+  const totalW = widths.reduce((a, b) => a + b, 0) + gap * (activeChunk.length - 1);
+  let x = -totalW / 2;
+  activeChunk.forEach((w, idx) => {
+    const isCurrent = (w === activeWord);
+    const fill = (isCurrent && w.highlight) ? '#FFD83D' : '#FFFFFF';
+    ctx.save(); ctx.translate(x + widths[idx] / 2, 0);
+    ctx.scale(isCurrent ? 1.06 : 1.0, isCurrent ? 1.06 : 1.0);
+    ctx.textAlign = 'center'; ctx.lineJoin = 'round';
+    ctx.lineWidth = 22; ctx.strokeStyle = 'rgba(0,0,0,0.45)'; ctx.strokeText(w.word, 0, 7);
+    ctx.lineWidth = 18; ctx.strokeStyle = '#0D1117'; ctx.strokeText(w.word, 0, 0);
+    ctx.fillStyle = fill; ctx.fillText(w.word, 0, 0);
+    ctx.restore();
+    x += widths[idx] + gap;
+  });
+  ctx.restore();
+}
+
+window.compositeFrame = async function(frameUrl, sid, u, t) {
+  const img = await new Promise((resolve, reject) => {
+    const im = new Image(); im.onload = () => resolve(im); im.onerror = reject; im.src = frameUrl;
+  });
+  ctx.clearRect(0, 0, W, H);
+  ctx.drawImage(img, 0, 0, W, H);
+  drawSceneOverlay(sid, u, t);
+  const prog = clamp(t / TIMELINE.total_duration);
+  ctx.fillStyle = 'rgba(0,0,0,0.22)'; ctx.fillRect(0, 0, W, 10);
+  ctx.fillStyle = '#FFD83D'; ctx.fillRect(0, 0, W * prog, 10);
+  drawCaptions(t);
+};
+</script>
+</body>
+</html>

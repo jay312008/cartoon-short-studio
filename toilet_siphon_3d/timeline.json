@@ -1,0 +1,2000 @@
+{
+  "total_duration": 44.766,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "index": 0,
+      "id": "hook_bathroom",
+      "text": "Have you ever wondered how a toilet flushes with zero electricity?",
+      "start": 0.0,
+      "end": 3.176,
+      "duration": 3.176,
+      "words": [
+        {
+          "word": "Have",
+          "start": 0.1,
+          "end": 0.2786,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "you",
+          "start": 0.2898,
+          "end": 0.3567,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "ever",
+          "start": 0.3679,
+          "end": 0.5353,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "wondered",
+          "start": 0.5464,
+          "end": 0.7808,
+          "highlight": true,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "how",
+          "start": 0.792,
+          "end": 0.9259,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "a",
+          "start": 0.937,
+          "end": 0.9928,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "toilet",
+          "start": 1.004,
+          "end": 1.3277,
+          "highlight": true,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "flushes",
+          "start": 1.3388,
+          "end": 1.6848,
+          "highlight": true,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "with",
+          "start": 1.696,
+          "end": 1.7965,
+          "highlight": false,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "zero",
+          "start": 1.8076,
+          "end": 2.0755,
+          "highlight": true,
+          "scene_id": "hook_bathroom"
+        },
+        {
+          "word": "electricity",
+          "start": 2.0866,
+          "end": 2.6558,
+          "highlight": true,
+          "scene_id": "hook_bathroom"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "handle_press",
+      "text": "There's no motor, no pump, and no wires\u2014just one lever and gravity.",
+      "start": 3.176,
+      "end": 7.7,
+      "duration": 4.524,
+      "words": [
+        {
+          "word": "There's",
+          "start": 3.276,
+          "end": 3.5215,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "no",
+          "start": 3.5327,
+          "end": 3.6666,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "motor",
+          "start": 3.6778,
+          "end": 4.0015,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "no",
+          "start": 4.3362,
+          "end": 4.4479,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "pump",
+          "start": 4.459,
+          "end": 4.7492,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "and",
+          "start": 5.0617,
+          "end": 5.1398,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "no",
+          "start": 5.151,
+          "end": 5.2961,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "wires",
+          "start": 5.3072,
+          "end": 5.7314,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "just",
+          "start": 5.9322,
+          "end": 6.122,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "one",
+          "start": 6.1331,
+          "end": 6.267,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "lever",
+          "start": 6.2782,
+          "end": 6.5796,
+          "highlight": true,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "and",
+          "start": 6.68,
+          "end": 6.7358,
+          "highlight": false,
+          "scene_id": "handle_press"
+        },
+        {
+          "word": "gravity",
+          "start": 6.747,
+          "end": 7.2046,
+          "highlight": true,
+          "scene_id": "handle_press"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "flapper_lift",
+      "text": "Pressing the handle lifts this rubber flapper, dumping the whole tank into the bowl.",
+      "start": 7.7,
+      "end": 11.84,
+      "duration": 4.14,
+      "words": [
+        {
+          "word": "Pressing",
+          "start": 7.8,
+          "end": 8.146,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "the",
+          "start": 8.1571,
+          "end": 8.2129,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "handle",
+          "start": 8.2241,
+          "end": 8.5701,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "lifts",
+          "start": 8.5813,
+          "end": 8.8045,
+          "highlight": true,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "this",
+          "start": 8.8156,
+          "end": 8.983,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "rubber",
+          "start": 8.9942,
+          "end": 9.2397,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "flapper",
+          "start": 9.2509,
+          "end": 9.6527,
+          "highlight": true,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "dumping",
+          "start": 9.9429,
+          "end": 10.1661,
+          "highlight": true,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "the",
+          "start": 10.1773,
+          "end": 10.233,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "whole",
+          "start": 10.2442,
+          "end": 10.5344,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "tank",
+          "start": 10.5455,
+          "end": 10.7799,
+          "highlight": true,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "into",
+          "start": 10.7911,
+          "end": 10.9362,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "the",
+          "start": 10.9473,
+          "end": 11.0255,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        },
+        {
+          "word": "bowl",
+          "start": 11.0366,
+          "end": 11.3268,
+          "highlight": false,
+          "scene_id": "flapper_lift"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "secret_strap",
+      "text": "Now look behind the bowl\u2014there's a hidden S-shaped pipe called a trapway.",
+      "start": 11.84,
+      "end": 15.62,
+      "duration": 3.78,
+      "words": [
+        {
+          "word": "Now",
+          "start": 11.94,
+          "end": 12.1855,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "look",
+          "start": 12.1967,
+          "end": 12.3306,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "behind",
+          "start": 12.3418,
+          "end": 12.6655,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "the",
+          "start": 12.6766,
+          "end": 12.7324,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "bowl",
+          "start": 12.7436,
+          "end": 13.0226,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "there's",
+          "start": 13.2681,
+          "end": 13.4244,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "a",
+          "start": 13.4355,
+          "end": 13.4579,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "hidden",
+          "start": 13.469,
+          "end": 13.7257,
+          "highlight": true,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "S-shaped",
+          "start": 13.7369,
+          "end": 14.0829,
+          "highlight": true,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "pipe",
+          "start": 14.094,
+          "end": 14.306,
+          "highlight": true,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "called",
+          "start": 14.3172,
+          "end": 14.5293,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "a",
+          "start": 14.5405,
+          "end": 14.574,
+          "highlight": false,
+          "scene_id": "secret_strap"
+        },
+        {
+          "word": "trapway",
+          "start": 14.5851,
+          "end": 15.1208,
+          "highlight": true,
+          "scene_id": "secret_strap"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "resting_seal",
+      "text": "Normally, water sits in the bottom curve, sealing out smelly sewer gas.",
+      "start": 15.62,
+      "end": 20.048,
+      "duration": 4.428,
+      "words": [
+        {
+          "word": "Normally",
+          "start": 15.72,
+          "end": 16.1999,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "water",
+          "start": 16.412,
+          "end": 16.6352,
+          "highlight": true,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "sits",
+          "start": 16.6463,
+          "end": 16.8807,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "in",
+          "start": 16.8919,
+          "end": 16.9365,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "the",
+          "start": 16.9477,
+          "end": 17.0258,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "bottom",
+          "start": 17.037,
+          "end": 17.3495,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "curve",
+          "start": 17.3606,
+          "end": 17.6731,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "sealing",
+          "start": 17.9745,
+          "end": 18.2535,
+          "highlight": true,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "out",
+          "start": 18.2646,
+          "end": 18.3874,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "smelly",
+          "start": 18.3986,
+          "end": 18.8227,
+          "highlight": false,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "sewer",
+          "start": 18.8338,
+          "end": 19.1575,
+          "highlight": true,
+          "scene_id": "resting_seal"
+        },
+        {
+          "word": "gas",
+          "start": 19.1687,
+          "end": 19.5481,
+          "highlight": true,
+          "scene_id": "resting_seal"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "water_crest",
+      "text": "When the tank dumps water in, the bowl level rises right over that top bend.",
+      "start": 20.048,
+      "end": 24.092,
+      "duration": 4.044,
+      "words": [
+        {
+          "word": "When",
+          "start": 20.148,
+          "end": 20.3154,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "the",
+          "start": 20.3266,
+          "end": 20.3935,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "tank",
+          "start": 20.4047,
+          "end": 20.6279,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "dumps",
+          "start": 20.6391,
+          "end": 20.8511,
+          "highlight": true,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "water",
+          "start": 20.8623,
+          "end": 21.1413,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "in",
+          "start": 21.1525,
+          "end": 21.3533,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "the",
+          "start": 21.4873,
+          "end": 21.5654,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "bowl",
+          "start": 21.5766,
+          "end": 21.8221,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "level",
+          "start": 21.8332,
+          "end": 22.0453,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "rises",
+          "start": 22.0565,
+          "end": 22.4248,
+          "highlight": true,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "right",
+          "start": 22.436,
+          "end": 22.6592,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "over",
+          "start": 22.6703,
+          "end": 22.8824,
+          "highlight": true,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "that",
+          "start": 22.8935,
+          "end": 22.994,
+          "highlight": false,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "top",
+          "start": 23.0051,
+          "end": 23.273,
+          "highlight": true,
+          "scene_id": "water_crest"
+        },
+        {
+          "word": "bend",
+          "start": 23.2842,
+          "end": 23.5743,
+          "highlight": true,
+          "scene_id": "water_crest"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "siphon_pull",
+      "text": "Once that downward pipe fills completely, falling water creates a vacuum siphon that sucks the whole bowl empty.",
+      "start": 24.092,
+      "end": 30.2,
+      "duration": 6.108,
+      "words": [
+        {
+          "word": "Once",
+          "start": 24.192,
+          "end": 24.4599,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "that",
+          "start": 24.471,
+          "end": 24.5826,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "downward",
+          "start": 24.5938,
+          "end": 24.9844,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "pipe",
+          "start": 24.9956,
+          "end": 25.2523,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "fills",
+          "start": 25.2634,
+          "end": 25.5313,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "completely",
+          "start": 25.5425,
+          "end": 26.1005,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "falling",
+          "start": 26.48,
+          "end": 26.7925,
+          "highlight": true,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "water",
+          "start": 26.8036,
+          "end": 27.105,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "creates",
+          "start": 27.1161,
+          "end": 27.4621,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "a",
+          "start": 27.4733,
+          "end": 27.529,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "vacuum",
+          "start": 27.5402,
+          "end": 27.9085,
+          "highlight": true,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "siphon",
+          "start": 27.9197,
+          "end": 28.288,
+          "highlight": true,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "that",
+          "start": 28.2991,
+          "end": 28.4108,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "sucks",
+          "start": 28.4219,
+          "end": 28.7121,
+          "highlight": true,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "the",
+          "start": 28.7233,
+          "end": 28.7902,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "whole",
+          "start": 28.8014,
+          "end": 29.0692,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "bowl",
+          "start": 29.0804,
+          "end": 29.3483,
+          "highlight": false,
+          "scene_id": "siphon_pull"
+        },
+        {
+          "word": "empty",
+          "start": 29.3594,
+          "end": 29.6942,
+          "highlight": true,
+          "scene_id": "siphon_pull"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "air_break",
+      "text": "The second air sneaks into the pipe, the siphon snaps\u2014making that classic gurgle.",
+      "start": 30.2,
+      "end": 34.82,
+      "duration": 4.62,
+      "words": [
+        {
+          "word": "The",
+          "start": 30.3,
+          "end": 30.4674,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "second",
+          "start": 30.4786,
+          "end": 30.8134,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "air",
+          "start": 30.8245,
+          "end": 30.925,
+          "highlight": true,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "sneaks",
+          "start": 30.9362,
+          "end": 31.2822,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "into",
+          "start": 31.2933,
+          "end": 31.4495,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "the",
+          "start": 31.4607,
+          "end": 31.55,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "pipe",
+          "start": 31.5612,
+          "end": 31.8848,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "the",
+          "start": 32.1415,
+          "end": 32.2196,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "siphon",
+          "start": 32.2308,
+          "end": 32.5991,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "snaps",
+          "start": 32.6103,
+          "end": 33.1013,
+          "highlight": true,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "making",
+          "start": 33.146,
+          "end": 33.425,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "that",
+          "start": 33.4362,
+          "end": 33.5366,
+          "highlight": false,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "classic",
+          "start": 33.5478,
+          "end": 33.916,
+          "highlight": true,
+          "scene_id": "air_break"
+        },
+        {
+          "word": "gurgle",
+          "start": 33.9273,
+          "end": 34.3067,
+          "highlight": true,
+          "scene_id": "air_break"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "float_refill",
+      "text": "Meanwhile, a floating ball rises with the water, shutting off the refill valve automatically.",
+      "start": 34.82,
+      "end": 40.084,
+      "duration": 5.264,
+      "words": [
+        {
+          "word": "Meanwhile",
+          "start": 34.92,
+          "end": 35.4892,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "a",
+          "start": 35.7347,
+          "end": 35.7571,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "floating",
+          "start": 35.7682,
+          "end": 36.103,
+          "highlight": true,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "ball",
+          "start": 36.1142,
+          "end": 36.3932,
+          "highlight": true,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "rises",
+          "start": 36.4044,
+          "end": 36.7615,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "with",
+          "start": 36.7727,
+          "end": 36.8843,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "the",
+          "start": 36.8955,
+          "end": 36.9624,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "water",
+          "start": 36.9736,
+          "end": 37.353,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "shutting",
+          "start": 37.6432,
+          "end": 37.8887,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "off",
+          "start": 37.8999,
+          "end": 38.0562,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "the",
+          "start": 38.0673,
+          "end": 38.1455,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "refill",
+          "start": 38.1566,
+          "end": 38.5808,
+          "highlight": true,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "valve",
+          "start": 38.5919,
+          "end": 38.9155,
+          "highlight": false,
+          "scene_id": "float_refill"
+        },
+        {
+          "word": "automatically",
+          "start": 38.949,
+          "end": 39.5628,
+          "highlight": true,
+          "scene_id": "float_refill"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "roman_outro",
+      "text": "No motor. No power. Just pure gravity doing all the work.",
+      "start": 40.084,
+      "end": 44.766,
+      "duration": 4.682,
+      "words": [
+        {
+          "word": "No",
+          "start": 40.184,
+          "end": 40.4295,
+          "highlight": true,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "motor",
+          "start": 40.4407,
+          "end": 40.7978,
+          "highlight": true,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "No",
+          "start": 41.1161,
+          "end": 41.3393,
+          "highlight": true,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "power",
+          "start": 41.3505,
+          "end": 41.7635,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "Just",
+          "start": 42.0871,
+          "end": 42.3438,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "pure",
+          "start": 42.355,
+          "end": 42.5224,
+          "highlight": true,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "gravity",
+          "start": 42.5335,
+          "end": 42.8907,
+          "highlight": true,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "doing",
+          "start": 42.9019,
+          "end": 43.1586,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "all",
+          "start": 43.1697,
+          "end": 43.3148,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "the",
+          "start": 43.326,
+          "end": 43.4152,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        },
+        {
+          "word": "work",
+          "start": 43.4264,
+          "end": 43.7724,
+          "highlight": false,
+          "scene_id": "roman_outro"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.1,
+      "end": 0.2786,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "you",
+      "start": 0.2898,
+      "end": 0.3567,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "ever",
+      "start": 0.3679,
+      "end": 0.5353,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "wondered",
+      "start": 0.5464,
+      "end": 0.7808,
+      "highlight": true,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "how",
+      "start": 0.792,
+      "end": 0.9259,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "a",
+      "start": 0.937,
+      "end": 0.9928,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "toilet",
+      "start": 1.004,
+      "end": 1.3277,
+      "highlight": true,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "flushes",
+      "start": 1.3388,
+      "end": 1.6848,
+      "highlight": true,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "with",
+      "start": 1.696,
+      "end": 1.7965,
+      "highlight": false,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "zero",
+      "start": 1.8076,
+      "end": 2.0755,
+      "highlight": true,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "electricity",
+      "start": 2.0866,
+      "end": 2.6558,
+      "highlight": true,
+      "scene_id": "hook_bathroom"
+    },
+    {
+      "word": "There's",
+      "start": 3.276,
+      "end": 3.5215,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "no",
+      "start": 3.5327,
+      "end": 3.6666,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "motor",
+      "start": 3.6778,
+      "end": 4.0015,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "no",
+      "start": 4.3362,
+      "end": 4.4479,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "pump",
+      "start": 4.459,
+      "end": 4.7492,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "and",
+      "start": 5.0617,
+      "end": 5.1398,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "no",
+      "start": 5.151,
+      "end": 5.2961,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "wires",
+      "start": 5.3072,
+      "end": 5.7314,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "just",
+      "start": 5.9322,
+      "end": 6.122,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "one",
+      "start": 6.1331,
+      "end": 6.267,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "lever",
+      "start": 6.2782,
+      "end": 6.5796,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "and",
+      "start": 6.68,
+      "end": 6.7358,
+      "highlight": false,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "gravity",
+      "start": 6.747,
+      "end": 7.2046,
+      "highlight": true,
+      "scene_id": "handle_press"
+    },
+    {
+      "word": "Pressing",
+      "start": 7.8,
+      "end": 8.146,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "the",
+      "start": 8.1571,
+      "end": 8.2129,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "handle",
+      "start": 8.2241,
+      "end": 8.5701,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "lifts",
+      "start": 8.5813,
+      "end": 8.8045,
+      "highlight": true,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "this",
+      "start": 8.8156,
+      "end": 8.983,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "rubber",
+      "start": 8.9942,
+      "end": 9.2397,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "flapper",
+      "start": 9.2509,
+      "end": 9.6527,
+      "highlight": true,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "dumping",
+      "start": 9.9429,
+      "end": 10.1661,
+      "highlight": true,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "the",
+      "start": 10.1773,
+      "end": 10.233,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "whole",
+      "start": 10.2442,
+      "end": 10.5344,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "tank",
+      "start": 10.5455,
+      "end": 10.7799,
+      "highlight": true,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "into",
+      "start": 10.7911,
+      "end": 10.9362,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "the",
+      "start": 10.9473,
+      "end": 11.0255,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "bowl",
+      "start": 11.0366,
+      "end": 11.3268,
+      "highlight": false,
+      "scene_id": "flapper_lift"
+    },
+    {
+      "word": "Now",
+      "start": 11.94,
+      "end": 12.1855,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "look",
+      "start": 12.1967,
+      "end": 12.3306,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "behind",
+      "start": 12.3418,
+      "end": 12.6655,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "the",
+      "start": 12.6766,
+      "end": 12.7324,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "bowl",
+      "start": 12.7436,
+      "end": 13.0226,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "there's",
+      "start": 13.2681,
+      "end": 13.4244,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "a",
+      "start": 13.4355,
+      "end": 13.4579,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "hidden",
+      "start": 13.469,
+      "end": 13.7257,
+      "highlight": true,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "S-shaped",
+      "start": 13.7369,
+      "end": 14.0829,
+      "highlight": true,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "pipe",
+      "start": 14.094,
+      "end": 14.306,
+      "highlight": true,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "called",
+      "start": 14.3172,
+      "end": 14.5293,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "a",
+      "start": 14.5405,
+      "end": 14.574,
+      "highlight": false,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "trapway",
+      "start": 14.5851,
+      "end": 15.1208,
+      "highlight": true,
+      "scene_id": "secret_strap"
+    },
+    {
+      "word": "Normally",
+      "start": 15.72,
+      "end": 16.1999,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "water",
+      "start": 16.412,
+      "end": 16.6352,
+      "highlight": true,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "sits",
+      "start": 16.6463,
+      "end": 16.8807,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "in",
+      "start": 16.8919,
+      "end": 16.9365,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "the",
+      "start": 16.9477,
+      "end": 17.0258,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "bottom",
+      "start": 17.037,
+      "end": 17.3495,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "curve",
+      "start": 17.3606,
+      "end": 17.6731,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "sealing",
+      "start": 17.9745,
+      "end": 18.2535,
+      "highlight": true,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "out",
+      "start": 18.2646,
+      "end": 18.3874,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "smelly",
+      "start": 18.3986,
+      "end": 18.8227,
+      "highlight": false,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "sewer",
+      "start": 18.8338,
+      "end": 19.1575,
+      "highlight": true,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "gas",
+      "start": 19.1687,
+      "end": 19.5481,
+      "highlight": true,
+      "scene_id": "resting_seal"
+    },
+    {
+      "word": "When",
+      "start": 20.148,
+      "end": 20.3154,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "the",
+      "start": 20.3266,
+      "end": 20.3935,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "tank",
+      "start": 20.4047,
+      "end": 20.6279,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "dumps",
+      "start": 20.6391,
+      "end": 20.8511,
+      "highlight": true,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "water",
+      "start": 20.8623,
+      "end": 21.1413,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "in",
+      "start": 21.1525,
+      "end": 21.3533,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "the",
+      "start": 21.4873,
+      "end": 21.5654,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "bowl",
+      "start": 21.5766,
+      "end": 21.8221,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "level",
+      "start": 21.8332,
+      "end": 22.0453,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "rises",
+      "start": 22.0565,
+      "end": 22.4248,
+      "highlight": true,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "right",
+      "start": 22.436,
+      "end": 22.6592,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "over",
+      "start": 22.6703,
+      "end": 22.8824,
+      "highlight": true,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "that",
+      "start": 22.8935,
+      "end": 22.994,
+      "highlight": false,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "top",
+      "start": 23.0051,
+      "end": 23.273,
+      "highlight": true,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "bend",
+      "start": 23.2842,
+      "end": 23.5743,
+      "highlight": true,
+      "scene_id": "water_crest"
+    },
+    {
+      "word": "Once",
+      "start": 24.192,
+      "end": 24.4599,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "that",
+      "start": 24.471,
+      "end": 24.5826,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "downward",
+      "start": 24.5938,
+      "end": 24.9844,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "pipe",
+      "start": 24.9956,
+      "end": 25.2523,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "fills",
+      "start": 25.2634,
+      "end": 25.5313,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "completely",
+      "start": 25.5425,
+      "end": 26.1005,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "falling",
+      "start": 26.48,
+      "end": 26.7925,
+      "highlight": true,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "water",
+      "start": 26.8036,
+      "end": 27.105,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "creates",
+      "start": 27.1161,
+      "end": 27.4621,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "a",
+      "start": 27.4733,
+      "end": 27.529,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "vacuum",
+      "start": 27.5402,
+      "end": 27.9085,
+      "highlight": true,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "siphon",
+      "start": 27.9197,
+      "end": 28.288,
+      "highlight": true,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "that",
+      "start": 28.2991,
+      "end": 28.4108,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "sucks",
+      "start": 28.4219,
+      "end": 28.7121,
+      "highlight": true,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "the",
+      "start": 28.7233,
+      "end": 28.7902,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "whole",
+      "start": 28.8014,
+      "end": 29.0692,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "bowl",
+      "start": 29.0804,
+      "end": 29.3483,
+      "highlight": false,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "empty",
+      "start": 29.3594,
+      "end": 29.6942,
+      "highlight": true,
+      "scene_id": "siphon_pull"
+    },
+    {
+      "word": "The",
+      "start": 30.3,
+      "end": 30.4674,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "second",
+      "start": 30.4786,
+      "end": 30.8134,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "air",
+      "start": 30.8245,
+      "end": 30.925,
+      "highlight": true,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "sneaks",
+      "start": 30.9362,
+      "end": 31.2822,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "into",
+      "start": 31.2933,
+      "end": 31.4495,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "the",
+      "start": 31.4607,
+      "end": 31.55,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "pipe",
+      "start": 31.5612,
+      "end": 31.8848,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "the",
+      "start": 32.1415,
+      "end": 32.2196,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "siphon",
+      "start": 32.2308,
+      "end": 32.5991,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "snaps",
+      "start": 32.6103,
+      "end": 33.1013,
+      "highlight": true,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "making",
+      "start": 33.146,
+      "end": 33.425,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "that",
+      "start": 33.4362,
+      "end": 33.5366,
+      "highlight": false,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "classic",
+      "start": 33.5478,
+      "end": 33.916,
+      "highlight": true,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "gurgle",
+      "start": 33.9273,
+      "end": 34.3067,
+      "highlight": true,
+      "scene_id": "air_break"
+    },
+    {
+      "word": "Meanwhile",
+      "start": 34.92,
+      "end": 35.4892,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "a",
+      "start": 35.7347,
+      "end": 35.7571,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "floating",
+      "start": 35.7682,
+      "end": 36.103,
+      "highlight": true,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "ball",
+      "start": 36.1142,
+      "end": 36.3932,
+      "highlight": true,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "rises",
+      "start": 36.4044,
+      "end": 36.7615,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "with",
+      "start": 36.7727,
+      "end": 36.8843,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "the",
+      "start": 36.8955,
+      "end": 36.9624,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "water",
+      "start": 36.9736,
+      "end": 37.353,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "shutting",
+      "start": 37.6432,
+      "end": 37.8887,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "off",
+      "start": 37.8999,
+      "end": 38.0562,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "the",
+      "start": 38.0673,
+      "end": 38.1455,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "refill",
+      "start": 38.1566,
+      "end": 38.5808,
+      "highlight": true,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "valve",
+      "start": 38.5919,
+      "end": 38.9155,
+      "highlight": false,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "automatically",
+      "start": 38.949,
+      "end": 39.5628,
+      "highlight": true,
+      "scene_id": "float_refill"
+    },
+    {
+      "word": "No",
+      "start": 40.184,
+      "end": 40.4295,
+      "highlight": true,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "motor",
+      "start": 40.4407,
+      "end": 40.7978,
+      "highlight": true,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "No",
+      "start": 41.1161,
+      "end": 41.3393,
+      "highlight": true,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "power",
+      "start": 41.3505,
+      "end": 41.7635,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "Just",
+      "start": 42.0871,
+      "end": 42.3438,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "pure",
+      "start": 42.355,
+      "end": 42.5224,
+      "highlight": true,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "gravity",
+      "start": 42.5335,
+      "end": 42.8907,
+      "highlight": true,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "doing",
+      "start": 42.9019,
+      "end": 43.1586,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "all",
+      "start": 43.1697,
+      "end": 43.3148,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "the",
+      "start": 43.326,
+      "end": 43.4152,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    },
+    {
+      "word": "work",
+      "start": 43.4264,
+      "end": 43.7724,
+      "highlight": false,
+      "scene_id": "roman_outro"
+    }
+  ]
+}

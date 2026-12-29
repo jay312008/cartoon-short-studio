@@ -15,3 +15,8 @@ train_wheels_3d/preview_3d/
 train_wheels_3d/final_qa/
 train_wheels_3d/vo_clips/
 train_wheels_3d/*.wav
+toilet_siphon_3d/frames_3d/
+toilet_siphon_3d/preview_3d/
+toilet_siphon_3d/final_qa/
+toilet_siphon_3d/vo_clips/
+toilet_siphon_3d/*.wav
