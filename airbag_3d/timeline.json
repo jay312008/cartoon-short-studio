@@ -1,0 +1,2112 @@
+{
+  "total_duration": 45.778,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "index": 0,
+      "id": "hook_car",
+      "text": "Have you ever wondered how a car airbag inflates in point-zero-three seconds?",
+      "start": 0.0,
+      "end": 3.8,
+      "duration": 3.8,
+      "words": [
+        {
+          "word": "Have",
+          "start": 0.1,
+          "end": 0.2786,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "you",
+          "start": 0.2898,
+          "end": 0.3679,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "ever",
+          "start": 0.379,
+          "end": 0.5241,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "wondered",
+          "start": 0.5353,
+          "end": 0.7473,
+          "highlight": true,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "how",
+          "start": 0.7585,
+          "end": 0.8701,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "a",
+          "start": 0.8812,
+          "end": 0.9259,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "car",
+          "start": 0.937,
+          "end": 1.1937,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "airbag",
+          "start": 1.2049,
+          "end": 1.5397,
+          "highlight": true,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "inflates",
+          "start": 1.5509,
+          "end": 1.9192,
+          "highlight": true,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "in",
+          "start": 1.9304,
+          "end": 2.0197,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "point-zero-three",
+          "start": 2.0308,
+          "end": 2.7785,
+          "highlight": false,
+          "scene_id": "hook_car"
+        },
+        {
+          "word": "seconds",
+          "start": 2.7898,
+          "end": 3.2808,
+          "highlight": true,
+          "scene_id": "hook_car"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "interior_wheel",
+      "text": "That's faster than the blink of an eye\u2014way too fast for any air pump.",
+      "start": 3.8,
+      "end": 7.532,
+      "duration": 3.732,
+      "words": [
+        {
+          "word": "That's",
+          "start": 3.9,
+          "end": 4.1232,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "faster",
+          "start": 4.1344,
+          "end": 4.4915,
+          "highlight": true,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "than",
+          "start": 4.5027,
+          "end": 4.592,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "the",
+          "start": 4.6031,
+          "end": 4.6924,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "blink",
+          "start": 4.7036,
+          "end": 4.9491,
+          "highlight": true,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "of",
+          "start": 4.9603,
+          "end": 5.0272,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "an",
+          "start": 5.0384,
+          "end": 5.1165,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "eye",
+          "start": 5.1277,
+          "end": 5.3509,
+          "highlight": true,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "way",
+          "start": 5.5071,
+          "end": 5.641,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "too",
+          "start": 5.6522,
+          "end": 5.8643,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "fast",
+          "start": 5.8755,
+          "end": 6.2437,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "for",
+          "start": 6.2549,
+          "end": 6.3777,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "any",
+          "start": 6.3888,
+          "end": 6.5562,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "air",
+          "start": 6.5674,
+          "end": 6.7013,
+          "highlight": false,
+          "scene_id": "interior_wheel"
+        },
+        {
+          "word": "pump",
+          "start": 6.7125,
+          "end": 7.0138,
+          "highlight": true,
+          "scene_id": "interior_wheel"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "crash_impact",
+      "text": "The moment a car hits something hard, deceleration sensors wake up instantly.",
+      "start": 7.532,
+      "end": 11.84,
+      "duration": 4.308,
+      "words": [
+        {
+          "word": "The",
+          "start": 7.632,
+          "end": 7.7771,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "moment",
+          "start": 7.7882,
+          "end": 8.0672,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "a",
+          "start": 8.0784,
+          "end": 8.1119,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "car",
+          "start": 8.1231,
+          "end": 8.391,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "hits",
+          "start": 8.4021,
+          "end": 8.5918,
+          "highlight": true,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "something",
+          "start": 8.603,
+          "end": 8.882,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "hard",
+          "start": 8.8932,
+          "end": 9.2615,
+          "highlight": true,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "deceleration",
+          "start": 9.5628,
+          "end": 10.1878,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "sensors",
+          "start": 10.199,
+          "end": 10.5784,
+          "highlight": true,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "wake",
+          "start": 10.5896,
+          "end": 10.7905,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "up",
+          "start": 10.8016,
+          "end": 10.9021,
+          "highlight": false,
+          "scene_id": "crash_impact"
+        },
+        {
+          "word": "instantly",
+          "start": 10.9132,
+          "end": 11.3262,
+          "highlight": true,
+          "scene_id": "crash_impact"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "sensor_ball",
+      "text": "Inside the dashboard, a tiny steel ball breaks free from its spring and slams into an electrical contact.",
+      "start": 11.84,
+      "end": 17.564,
+      "duration": 5.724,
+      "words": [
+        {
+          "word": "Inside",
+          "start": 11.94,
+          "end": 12.3418,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "the",
+          "start": 12.353,
+          "end": 12.4199,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "dashboard",
+          "start": 12.4311,
+          "end": 12.911,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "a",
+          "start": 13.2012,
+          "end": 13.2347,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "tiny",
+          "start": 13.2458,
+          "end": 13.536,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "steel",
+          "start": 13.5471,
+          "end": 13.8261,
+          "highlight": true,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "ball",
+          "start": 13.8373,
+          "end": 14.0605,
+          "highlight": true,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "breaks",
+          "start": 14.0717,
+          "end": 14.3507,
+          "highlight": true,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "free",
+          "start": 14.3619,
+          "end": 14.5851,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "from",
+          "start": 14.5962,
+          "end": 14.7413,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "its",
+          "start": 14.7525,
+          "end": 14.8641,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "spring",
+          "start": 14.8752,
+          "end": 15.2435,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "and",
+          "start": 15.2547,
+          "end": 15.3329,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "slams",
+          "start": 15.344,
+          "end": 15.7681,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "into",
+          "start": 15.7793,
+          "end": 15.9467,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "an",
+          "start": 15.9579,
+          "end": 16.036,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "electrical",
+          "start": 16.0471,
+          "end": 16.4824,
+          "highlight": false,
+          "scene_id": "sensor_ball"
+        },
+        {
+          "word": "contact",
+          "start": 16.4936,
+          "end": 17.0516,
+          "highlight": true,
+          "scene_id": "sensor_ball"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "spark_igniter",
+      "text": "That sends an electric spark straight into a tiny chemical capsule hidden in your steering wheel.",
+      "start": 17.564,
+      "end": 22.112,
+      "duration": 4.548,
+      "words": [
+        {
+          "word": "That",
+          "start": 17.664,
+          "end": 17.876,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "sends",
+          "start": 17.8872,
+          "end": 18.0992,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "an",
+          "start": 18.1104,
+          "end": 18.1774,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "electric",
+          "start": 18.1885,
+          "end": 18.568,
+          "highlight": true,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "spark",
+          "start": 18.5792,
+          "end": 18.8917,
+          "highlight": true,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "straight",
+          "start": 18.9028,
+          "end": 19.2265,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "into",
+          "start": 19.2377,
+          "end": 19.4162,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "a",
+          "start": 19.4274,
+          "end": 19.4943,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "tiny",
+          "start": 19.5055,
+          "end": 19.818,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "chemical",
+          "start": 19.8292,
+          "end": 20.1528,
+          "highlight": true,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "capsule",
+          "start": 20.164,
+          "end": 20.5323,
+          "highlight": true,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "hidden",
+          "start": 20.5435,
+          "end": 20.789,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "in",
+          "start": 20.8002,
+          "end": 20.8783,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "your",
+          "start": 20.8895,
+          "end": 20.9676,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "steering",
+          "start": 20.9788,
+          "end": 21.3248,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        },
+        {
+          "word": "wheel",
+          "start": 21.3359,
+          "end": 21.5926,
+          "highlight": false,
+          "scene_id": "spark_igniter"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "chemical_blast",
+      "text": "Instead of pumping air, it triggers a controlled micro-explosion that creates harmless nitrogen gas.",
+      "start": 22.112,
+      "end": 27.476,
+      "duration": 5.364,
+      "words": [
+        {
+          "word": "Instead",
+          "start": 22.212,
+          "end": 22.6138,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "of",
+          "start": 22.625,
+          "end": 22.6919,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "pumping",
+          "start": 22.7031,
+          "end": 23.0044,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "air",
+          "start": 23.0156,
+          "end": 23.2611,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "it",
+          "start": 23.3727,
+          "end": 23.4285,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "triggers",
+          "start": 23.4397,
+          "end": 23.808,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "a",
+          "start": 23.8191,
+          "end": 23.8749,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "controlled",
+          "start": 23.8861,
+          "end": 24.3103,
+          "highlight": true,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "micro-explosion",
+          "start": 24.3214,
+          "end": 25.1473,
+          "highlight": true,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "that",
+          "start": 25.1584,
+          "end": 25.27,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "creates",
+          "start": 25.2812,
+          "end": 25.6272,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "harmless",
+          "start": 25.6383,
+          "end": 26.0847,
+          "highlight": false,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "nitrogen",
+          "start": 26.0959,
+          "end": 26.5312,
+          "highlight": true,
+          "scene_id": "chemical_blast"
+        },
+        {
+          "word": "gas",
+          "start": 26.5424,
+          "end": 26.9776,
+          "highlight": true,
+          "scene_id": "chemical_blast"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "bag_burst",
+      "text": "The expanding gas blasts the airbag open at over three hundred kilometers per hour.",
+      "start": 27.476,
+      "end": 32.072,
+      "duration": 4.596,
+      "words": [
+        {
+          "word": "The",
+          "start": 27.576,
+          "end": 27.7323,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "expanding",
+          "start": 27.7434,
+          "end": 28.201,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "gas",
+          "start": 28.2122,
+          "end": 28.5023,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "blasts",
+          "start": 28.5135,
+          "end": 28.9153,
+          "highlight": true,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "the",
+          "start": 28.9265,
+          "end": 29.0046,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "airbag",
+          "start": 29.0158,
+          "end": 29.451,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "open",
+          "start": 29.4622,
+          "end": 29.6965,
+          "highlight": true,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "at",
+          "start": 29.7077,
+          "end": 29.7858,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "over",
+          "start": 29.797,
+          "end": 29.9868,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "three",
+          "start": 29.9979,
+          "end": 30.288,
+          "highlight": true,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "hundred",
+          "start": 30.2992,
+          "end": 30.5782,
+          "highlight": true,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "kilometers",
+          "start": 30.5894,
+          "end": 31.0916,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "per",
+          "start": 31.1028,
+          "end": 31.2702,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        },
+        {
+          "word": "hour",
+          "start": 31.2814,
+          "end": 31.5715,
+          "highlight": false,
+          "scene_id": "bag_burst"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "cushion_catch",
+      "text": "It finishes inflating right before your head even reaches the steering wheel.",
+      "start": 32.072,
+      "end": 35.948,
+      "duration": 3.876,
+      "words": [
+        {
+          "word": "It",
+          "start": 32.172,
+          "end": 32.3283,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "finishes",
+          "start": 32.3394,
+          "end": 32.7189,
+          "highlight": true,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "inflating",
+          "start": 32.73,
+          "end": 33.1542,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "right",
+          "start": 33.1653,
+          "end": 33.3773,
+          "highlight": true,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "before",
+          "start": 33.3885,
+          "end": 33.6675,
+          "highlight": true,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "your",
+          "start": 33.6787,
+          "end": 33.8015,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "head",
+          "start": 33.8126,
+          "end": 34.1028,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "even",
+          "start": 34.1698,
+          "end": 34.4265,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "reaches",
+          "start": 34.4376,
+          "end": 34.7501,
+          "highlight": true,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "the",
+          "start": 34.7613,
+          "end": 34.8282,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "steering",
+          "start": 34.8394,
+          "end": 35.1854,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        },
+        {
+          "word": "wheel",
+          "start": 35.1965,
+          "end": 35.4421,
+          "highlight": false,
+          "scene_id": "cushion_catch"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "back_vents",
+      "text": "And hidden vents on the back immediately let gas escape, so it cushions you instead of feeling like concrete.",
+      "start": 35.948,
+      "end": 41.552,
+      "duration": 5.604,
+      "words": [
+        {
+          "word": "And",
+          "start": 36.048,
+          "end": 36.2043,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "hidden",
+          "start": 36.2154,
+          "end": 36.4498,
+          "highlight": true,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "vents",
+          "start": 36.461,
+          "end": 36.7177,
+          "highlight": true,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "on",
+          "start": 36.7288,
+          "end": 36.7957,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "the",
+          "start": 36.8069,
+          "end": 36.885,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "back",
+          "start": 36.8962,
+          "end": 37.1752,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "immediately",
+          "start": 37.2645,
+          "end": 37.789,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "let",
+          "start": 37.8002,
+          "end": 38.0123,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "gas",
+          "start": 38.0235,
+          "end": 38.2578,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "escape",
+          "start": 38.269,
+          "end": 38.6596,
+          "highlight": true,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "so",
+          "start": 38.9944,
+          "end": 39.0837,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "it",
+          "start": 39.0949,
+          "end": 39.173,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "cushions",
+          "start": 39.1842,
+          "end": 39.519,
+          "highlight": true,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "you",
+          "start": 39.5301,
+          "end": 39.6194,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "instead",
+          "start": 39.6306,
+          "end": 39.9542,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "of",
+          "start": 39.9654,
+          "end": 40.0435,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "feeling",
+          "start": 40.0547,
+          "end": 40.356,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "like",
+          "start": 40.3672,
+          "end": 40.49,
+          "highlight": false,
+          "scene_id": "back_vents"
+        },
+        {
+          "word": "concrete",
+          "start": 40.5011,
+          "end": 41.048,
+          "highlight": false,
+          "scene_id": "back_vents"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "outro_hero",
+      "text": "A tiny controlled bomb\u2014designed to save your life in milliseconds.",
+      "start": 41.552,
+      "end": 45.778,
+      "duration": 4.226,
+      "words": [
+        {
+          "word": "A",
+          "start": 41.652,
+          "end": 41.8083,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "tiny",
+          "start": 41.8194,
+          "end": 42.0873,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "controlled",
+          "start": 42.0984,
+          "end": 42.489,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "bomb",
+          "start": 42.5002,
+          "end": 42.8127,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "designed",
+          "start": 42.9132,
+          "end": 43.2926,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "to",
+          "start": 43.3038,
+          "end": 43.3484,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "save",
+          "start": 43.3596,
+          "end": 43.6275,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "your",
+          "start": 43.6386,
+          "end": 43.7391,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "life",
+          "start": 43.7502,
+          "end": 44.0292,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "in",
+          "start": 44.0404,
+          "end": 44.0962,
+          "highlight": false,
+          "scene_id": "outro_hero"
+        },
+        {
+          "word": "milliseconds",
+          "start": 44.1074,
+          "end": 44.7993,
+          "highlight": true,
+          "scene_id": "outro_hero"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.1,
+      "end": 0.2786,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "you",
+      "start": 0.2898,
+      "end": 0.3679,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "ever",
+      "start": 0.379,
+      "end": 0.5241,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "wondered",
+      "start": 0.5353,
+      "end": 0.7473,
+      "highlight": true,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "how",
+      "start": 0.7585,
+      "end": 0.8701,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "a",
+      "start": 0.8812,
+      "end": 0.9259,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "car",
+      "start": 0.937,
+      "end": 1.1937,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "airbag",
+      "start": 1.2049,
+      "end": 1.5397,
+      "highlight": true,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "inflates",
+      "start": 1.5509,
+      "end": 1.9192,
+      "highlight": true,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "in",
+      "start": 1.9304,
+      "end": 2.0197,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "point-zero-three",
+      "start": 2.0308,
+      "end": 2.7785,
+      "highlight": false,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "seconds",
+      "start": 2.7898,
+      "end": 3.2808,
+      "highlight": true,
+      "scene_id": "hook_car"
+    },
+    {
+      "word": "That's",
+      "start": 3.9,
+      "end": 4.1232,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "faster",
+      "start": 4.1344,
+      "end": 4.4915,
+      "highlight": true,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "than",
+      "start": 4.5027,
+      "end": 4.592,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "the",
+      "start": 4.6031,
+      "end": 4.6924,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "blink",
+      "start": 4.7036,
+      "end": 4.9491,
+      "highlight": true,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "of",
+      "start": 4.9603,
+      "end": 5.0272,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "an",
+      "start": 5.0384,
+      "end": 5.1165,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "eye",
+      "start": 5.1277,
+      "end": 5.3509,
+      "highlight": true,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "way",
+      "start": 5.5071,
+      "end": 5.641,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "too",
+      "start": 5.6522,
+      "end": 5.8643,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "fast",
+      "start": 5.8755,
+      "end": 6.2437,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "for",
+      "start": 6.2549,
+      "end": 6.3777,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "any",
+      "start": 6.3888,
+      "end": 6.5562,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "air",
+      "start": 6.5674,
+      "end": 6.7013,
+      "highlight": false,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "pump",
+      "start": 6.7125,
+      "end": 7.0138,
+      "highlight": true,
+      "scene_id": "interior_wheel"
+    },
+    {
+      "word": "The",
+      "start": 7.632,
+      "end": 7.7771,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "moment",
+      "start": 7.7882,
+      "end": 8.0672,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "a",
+      "start": 8.0784,
+      "end": 8.1119,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "car",
+      "start": 8.1231,
+      "end": 8.391,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "hits",
+      "start": 8.4021,
+      "end": 8.5918,
+      "highlight": true,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "something",
+      "start": 8.603,
+      "end": 8.882,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "hard",
+      "start": 8.8932,
+      "end": 9.2615,
+      "highlight": true,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "deceleration",
+      "start": 9.5628,
+      "end": 10.1878,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "sensors",
+      "start": 10.199,
+      "end": 10.5784,
+      "highlight": true,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "wake",
+      "start": 10.5896,
+      "end": 10.7905,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "up",
+      "start": 10.8016,
+      "end": 10.9021,
+      "highlight": false,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "instantly",
+      "start": 10.9132,
+      "end": 11.3262,
+      "highlight": true,
+      "scene_id": "crash_impact"
+    },
+    {
+      "word": "Inside",
+      "start": 11.94,
+      "end": 12.3418,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "the",
+      "start": 12.353,
+      "end": 12.4199,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "dashboard",
+      "start": 12.4311,
+      "end": 12.911,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "a",
+      "start": 13.2012,
+      "end": 13.2347,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "tiny",
+      "start": 13.2458,
+      "end": 13.536,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "steel",
+      "start": 13.5471,
+      "end": 13.8261,
+      "highlight": true,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "ball",
+      "start": 13.8373,
+      "end": 14.0605,
+      "highlight": true,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "breaks",
+      "start": 14.0717,
+      "end": 14.3507,
+      "highlight": true,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "free",
+      "start": 14.3619,
+      "end": 14.5851,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "from",
+      "start": 14.5962,
+      "end": 14.7413,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "its",
+      "start": 14.7525,
+      "end": 14.8641,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "spring",
+      "start": 14.8752,
+      "end": 15.2435,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "and",
+      "start": 15.2547,
+      "end": 15.3329,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "slams",
+      "start": 15.344,
+      "end": 15.7681,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "into",
+      "start": 15.7793,
+      "end": 15.9467,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "an",
+      "start": 15.9579,
+      "end": 16.036,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "electrical",
+      "start": 16.0471,
+      "end": 16.4824,
+      "highlight": false,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "contact",
+      "start": 16.4936,
+      "end": 17.0516,
+      "highlight": true,
+      "scene_id": "sensor_ball"
+    },
+    {
+      "word": "That",
+      "start": 17.664,
+      "end": 17.876,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "sends",
+      "start": 17.8872,
+      "end": 18.0992,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "an",
+      "start": 18.1104,
+      "end": 18.1774,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "electric",
+      "start": 18.1885,
+      "end": 18.568,
+      "highlight": true,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "spark",
+      "start": 18.5792,
+      "end": 18.8917,
+      "highlight": true,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "straight",
+      "start": 18.9028,
+      "end": 19.2265,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "into",
+      "start": 19.2377,
+      "end": 19.4162,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "a",
+      "start": 19.4274,
+      "end": 19.4943,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "tiny",
+      "start": 19.5055,
+      "end": 19.818,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "chemical",
+      "start": 19.8292,
+      "end": 20.1528,
+      "highlight": true,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "capsule",
+      "start": 20.164,
+      "end": 20.5323,
+      "highlight": true,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "hidden",
+      "start": 20.5435,
+      "end": 20.789,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "in",
+      "start": 20.8002,
+      "end": 20.8783,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "your",
+      "start": 20.8895,
+      "end": 20.9676,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "steering",
+      "start": 20.9788,
+      "end": 21.3248,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "wheel",
+      "start": 21.3359,
+      "end": 21.5926,
+      "highlight": false,
+      "scene_id": "spark_igniter"
+    },
+    {
+      "word": "Instead",
+      "start": 22.212,
+      "end": 22.6138,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "of",
+      "start": 22.625,
+      "end": 22.6919,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "pumping",
+      "start": 22.7031,
+      "end": 23.0044,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "air",
+      "start": 23.0156,
+      "end": 23.2611,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "it",
+      "start": 23.3727,
+      "end": 23.4285,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "triggers",
+      "start": 23.4397,
+      "end": 23.808,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "a",
+      "start": 23.8191,
+      "end": 23.8749,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "controlled",
+      "start": 23.8861,
+      "end": 24.3103,
+      "highlight": true,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "micro-explosion",
+      "start": 24.3214,
+      "end": 25.1473,
+      "highlight": true,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "that",
+      "start": 25.1584,
+      "end": 25.27,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "creates",
+      "start": 25.2812,
+      "end": 25.6272,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "harmless",
+      "start": 25.6383,
+      "end": 26.0847,
+      "highlight": false,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "nitrogen",
+      "start": 26.0959,
+      "end": 26.5312,
+      "highlight": true,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "gas",
+      "start": 26.5424,
+      "end": 26.9776,
+      "highlight": true,
+      "scene_id": "chemical_blast"
+    },
+    {
+      "word": "The",
+      "start": 27.576,
+      "end": 27.7323,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "expanding",
+      "start": 27.7434,
+      "end": 28.201,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "gas",
+      "start": 28.2122,
+      "end": 28.5023,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "blasts",
+      "start": 28.5135,
+      "end": 28.9153,
+      "highlight": true,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "the",
+      "start": 28.9265,
+      "end": 29.0046,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "airbag",
+      "start": 29.0158,
+      "end": 29.451,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "open",
+      "start": 29.4622,
+      "end": 29.6965,
+      "highlight": true,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "at",
+      "start": 29.7077,
+      "end": 29.7858,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "over",
+      "start": 29.797,
+      "end": 29.9868,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "three",
+      "start": 29.9979,
+      "end": 30.288,
+      "highlight": true,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "hundred",
+      "start": 30.2992,
+      "end": 30.5782,
+      "highlight": true,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "kilometers",
+      "start": 30.5894,
+      "end": 31.0916,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "per",
+      "start": 31.1028,
+      "end": 31.2702,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "hour",
+      "start": 31.2814,
+      "end": 31.5715,
+      "highlight": false,
+      "scene_id": "bag_burst"
+    },
+    {
+      "word": "It",
+      "start": 32.172,
+      "end": 32.3283,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "finishes",
+      "start": 32.3394,
+      "end": 32.7189,
+      "highlight": true,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "inflating",
+      "start": 32.73,
+      "end": 33.1542,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "right",
+      "start": 33.1653,
+      "end": 33.3773,
+      "highlight": true,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "before",
+      "start": 33.3885,
+      "end": 33.6675,
+      "highlight": true,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "your",
+      "start": 33.6787,
+      "end": 33.8015,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "head",
+      "start": 33.8126,
+      "end": 34.1028,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "even",
+      "start": 34.1698,
+      "end": 34.4265,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "reaches",
+      "start": 34.4376,
+      "end": 34.7501,
+      "highlight": true,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "the",
+      "start": 34.7613,
+      "end": 34.8282,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "steering",
+      "start": 34.8394,
+      "end": 35.1854,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "wheel",
+      "start": 35.1965,
+      "end": 35.4421,
+      "highlight": false,
+      "scene_id": "cushion_catch"
+    },
+    {
+      "word": "And",
+      "start": 36.048,
+      "end": 36.2043,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "hidden",
+      "start": 36.2154,
+      "end": 36.4498,
+      "highlight": true,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "vents",
+      "start": 36.461,
+      "end": 36.7177,
+      "highlight": true,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "on",
+      "start": 36.7288,
+      "end": 36.7957,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "the",
+      "start": 36.8069,
+      "end": 36.885,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "back",
+      "start": 36.8962,
+      "end": 37.1752,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "immediately",
+      "start": 37.2645,
+      "end": 37.789,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "let",
+      "start": 37.8002,
+      "end": 38.0123,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "gas",
+      "start": 38.0235,
+      "end": 38.2578,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "escape",
+      "start": 38.269,
+      "end": 38.6596,
+      "highlight": true,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "so",
+      "start": 38.9944,
+      "end": 39.0837,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "it",
+      "start": 39.0949,
+      "end": 39.173,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "cushions",
+      "start": 39.1842,
+      "end": 39.519,
+      "highlight": true,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "you",
+      "start": 39.5301,
+      "end": 39.6194,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "instead",
+      "start": 39.6306,
+      "end": 39.9542,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "of",
+      "start": 39.9654,
+      "end": 40.0435,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "feeling",
+      "start": 40.0547,
+      "end": 40.356,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "like",
+      "start": 40.3672,
+      "end": 40.49,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "concrete",
+      "start": 40.5011,
+      "end": 41.048,
+      "highlight": false,
+      "scene_id": "back_vents"
+    },
+    {
+      "word": "A",
+      "start": 41.652,
+      "end": 41.8083,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "tiny",
+      "start": 41.8194,
+      "end": 42.0873,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "controlled",
+      "start": 42.0984,
+      "end": 42.489,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "bomb",
+      "start": 42.5002,
+      "end": 42.8127,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "designed",
+      "start": 42.9132,
+      "end": 43.2926,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "to",
+      "start": 43.3038,
+      "end": 43.3484,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "save",
+      "start": 43.3596,
+      "end": 43.6275,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "your",
+      "start": 43.6386,
+      "end": 43.7391,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "life",
+      "start": 43.7502,
+      "end": 44.0292,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "in",
+      "start": 44.0404,
+      "end": 44.0962,
+      "highlight": false,
+      "scene_id": "outro_hero"
+    },
+    {
+      "word": "milliseconds",
+      "start": 44.1074,
+      "end": 44.7993,
+      "highlight": true,
+      "scene_id": "outro_hero"
+    }
+  ]
+}

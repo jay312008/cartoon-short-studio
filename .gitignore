@@ -20,3 +20,8 @@ toilet_siphon_3d/preview_3d/
 toilet_siphon_3d/final_qa/
 toilet_siphon_3d/vo_clips/
 toilet_siphon_3d/*.wav
+airbag_3d/frames_3d/
+airbag_3d/preview_3d/
+airbag_3d/final_qa/
+airbag_3d/vo_clips/
+airbag_3d/*.wav
