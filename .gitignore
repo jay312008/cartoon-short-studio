@@ -30,3 +30,6 @@ airplane_window_3d/preview_3d/
 airplane_window_3d/final_qa/
 airplane_window_3d/vo_clips/
 airplane_window_3d/*.wav
+
+airplane_window_3d_v2/frames_v2/
+airplane_window_3d_v2/preview_v2/
