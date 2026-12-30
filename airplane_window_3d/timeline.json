@@ -1,0 +1,2018 @@
+{
+  "total_duration": 40.054,
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "index": 0,
+      "id": "hook_window",
+      "text": "Have you ever wondered why airplane windows have this tiny hole at the bottom?",
+      "start": 0.0,
+      "end": 3.44,
+      "duration": 3.44,
+      "words": [
+        {
+          "word": "Have",
+          "start": 0.1,
+          "end": 0.2674,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "you",
+          "start": 0.2786,
+          "end": 0.3455,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "ever",
+          "start": 0.3567,
+          "end": 0.4906,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "wondered",
+          "start": 0.5018,
+          "end": 0.725,
+          "highlight": true,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "why",
+          "start": 0.7362,
+          "end": 0.9147,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "airplane",
+          "start": 0.937,
+          "end": 1.3165,
+          "highlight": true,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "windows",
+          "start": 1.3277,
+          "end": 1.6625,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "have",
+          "start": 1.6737,
+          "end": 1.8076,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "this",
+          "start": 1.8188,
+          "end": 1.9527,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "tiny",
+          "start": 1.9638,
+          "end": 2.2205,
+          "highlight": true,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "hole",
+          "start": 2.2317,
+          "end": 2.4326,
+          "highlight": true,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "at",
+          "start": 2.4438,
+          "end": 2.4995,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "the",
+          "start": 2.5107,
+          "end": 2.5777,
+          "highlight": false,
+          "scene_id": "hook_window"
+        },
+        {
+          "word": "bottom",
+          "start": 2.5888,
+          "end": 2.9125,
+          "highlight": false,
+          "scene_id": "hook_window"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "cabin_pressure",
+      "text": "At thirty-five thousand feet, the air outside is freezing and way too thin to breathe.",
+      "start": 3.44,
+      "end": 8.204,
+      "duration": 4.764,
+      "words": [
+        {
+          "word": "At",
+          "start": 3.54,
+          "end": 3.7298,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "thirty-five",
+          "start": 3.7409,
+          "end": 4.2877,
+          "highlight": true,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "thousand",
+          "start": 4.2989,
+          "end": 4.6449,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "feet",
+          "start": 4.6561,
+          "end": 4.9128,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "the",
+          "start": 5.203,
+          "end": 5.2811,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "air",
+          "start": 5.2923,
+          "end": 5.4931,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "outside",
+          "start": 5.5043,
+          "end": 5.9395,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "is",
+          "start": 5.9507,
+          "end": 6.0512,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "freezing",
+          "start": 6.0623,
+          "end": 6.5199,
+          "highlight": true,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "and",
+          "start": 6.5534,
+          "end": 6.6427,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "way",
+          "start": 6.6538,
+          "end": 6.7877,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "too",
+          "start": 6.7989,
+          "end": 7.011,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "thin",
+          "start": 7.0221,
+          "end": 7.223,
+          "highlight": true,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "to",
+          "start": 7.2342,
+          "end": 7.3012,
+          "highlight": false,
+          "scene_id": "cabin_pressure"
+        },
+        {
+          "word": "breathe",
+          "start": 7.3123,
+          "end": 7.6918,
+          "highlight": true,
+          "scene_id": "cabin_pressure"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "three_panes",
+      "text": "To keep you alive, the cabin is pressurized\u2014and that window is actually three separate layers.",
+      "start": 8.204,
+      "end": 13.352,
+      "duration": 5.148,
+      "words": [
+        {
+          "word": "To",
+          "start": 8.304,
+          "end": 8.4491,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "keep",
+          "start": 8.4603,
+          "end": 8.6053,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "you",
+          "start": 8.6165,
+          "end": 8.7058,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "alive",
+          "start": 8.717,
+          "end": 9.1187,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "the",
+          "start": 9.2527,
+          "end": 9.342,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "cabin",
+          "start": 9.3531,
+          "end": 9.6545,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "is",
+          "start": 9.6656,
+          "end": 9.7773,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "pressurized",
+          "start": 9.7884,
+          "end": 10.4357,
+          "highlight": true,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "and",
+          "start": 10.6143,
+          "end": 10.7147,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "that",
+          "start": 10.7259,
+          "end": 10.8375,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "window",
+          "start": 10.8486,
+          "end": 11.1723,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "is",
+          "start": 11.1835,
+          "end": 11.3174,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "actually",
+          "start": 11.3397,
+          "end": 11.7638,
+          "highlight": false,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "three",
+          "start": 11.775,
+          "end": 12.0429,
+          "highlight": true,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "separate",
+          "start": 12.054,
+          "end": 12.4,
+          "highlight": true,
+          "scene_id": "three_panes"
+        },
+        {
+          "word": "layers",
+          "start": 12.4111,
+          "end": 12.8353,
+          "highlight": true,
+          "scene_id": "three_panes"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "scratch_pane",
+      "text": "The inner pane you touch is just thin plastic to stop passengers from scratching the real glass.",
+      "start": 13.352,
+      "end": 18.164,
+      "duration": 4.812,
+      "words": [
+        {
+          "word": "The",
+          "start": 13.452,
+          "end": 13.6194,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "inner",
+          "start": 13.6306,
+          "end": 13.8203,
+          "highlight": true,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "pane",
+          "start": 13.8315,
+          "end": 13.9989,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "you",
+          "start": 14.01,
+          "end": 14.0882,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "touch",
+          "start": 14.0993,
+          "end": 14.4007,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "is",
+          "start": 14.4118,
+          "end": 14.49,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "just",
+          "start": 14.5011,
+          "end": 14.7243,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "thin",
+          "start": 14.7355,
+          "end": 14.8918,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "plastic",
+          "start": 14.9029,
+          "end": 15.3158,
+          "highlight": true,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "to",
+          "start": 15.327,
+          "end": 15.394,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "stop",
+          "start": 15.4051,
+          "end": 15.6953,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "passengers",
+          "start": 15.7065,
+          "end": 16.2757,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "from",
+          "start": 16.2868,
+          "end": 16.4319,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "scratching",
+          "start": 16.4431,
+          "end": 16.856,
+          "highlight": true,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "the",
+          "start": 16.8672,
+          "end": 16.9453,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "real",
+          "start": 16.9565,
+          "end": 17.1685,
+          "highlight": true,
+          "scene_id": "scratch_pane"
+        },
+        {
+          "word": "glass",
+          "start": 17.1797,
+          "end": 17.6484,
+          "highlight": false,
+          "scene_id": "scratch_pane"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "bleed_hole",
+      "text": "The tiny hole is drilled through the middle pane\u2014it's called a bleed hole.",
+      "start": 18.164,
+      "end": 21.92,
+      "duration": 3.756,
+      "words": [
+        {
+          "word": "The",
+          "start": 18.264,
+          "end": 18.4091,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "tiny",
+          "start": 18.4203,
+          "end": 18.6881,
+          "highlight": true,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "hole",
+          "start": 18.6993,
+          "end": 18.9671,
+          "highlight": true,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "is",
+          "start": 18.9783,
+          "end": 19.0676,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "drilled",
+          "start": 19.0788,
+          "end": 19.3913,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "through",
+          "start": 19.4024,
+          "end": 19.4917,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "the",
+          "start": 19.5028,
+          "end": 19.5698,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "middle",
+          "start": 19.581,
+          "end": 19.8042,
+          "highlight": true,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "pane",
+          "start": 19.8153,
+          "end": 20.1502,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "it's",
+          "start": 20.4515,
+          "end": 20.5408,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "called",
+          "start": 20.552,
+          "end": 20.7863,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "a",
+          "start": 20.7975,
+          "end": 20.831,
+          "highlight": false,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "bleed",
+          "start": 20.8421,
+          "end": 21.0877,
+          "highlight": true,
+          "scene_id": "bleed_hole"
+        },
+        {
+          "word": "hole",
+          "start": 21.0988,
+          "end": 21.4225,
+          "highlight": true,
+          "scene_id": "bleed_hole"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "pressure_route",
+      "text": "It lets cabin air pass into the gap, forcing the thick outer pane to take all the pressure.",
+      "start": 21.92,
+      "end": 26.468,
+      "duration": 4.548,
+      "words": [
+        {
+          "word": "It",
+          "start": 22.02,
+          "end": 22.1986,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "lets",
+          "start": 22.2098,
+          "end": 22.3548,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "cabin",
+          "start": 22.366,
+          "end": 22.6562,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "air",
+          "start": 22.6673,
+          "end": 22.7901,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "pass",
+          "start": 22.8013,
+          "end": 23.0803,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "into",
+          "start": 23.0914,
+          "end": 23.2142,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "the",
+          "start": 23.2254,
+          "end": 23.3147,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "gap",
+          "start": 23.3258,
+          "end": 23.6271,
+          "highlight": true,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "forcing",
+          "start": 23.895,
+          "end": 24.2187,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "the",
+          "start": 24.2298,
+          "end": 24.308,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "thick",
+          "start": 24.3191,
+          "end": 24.587,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "outer",
+          "start": 24.5981,
+          "end": 24.8213,
+          "highlight": true,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "pane",
+          "start": 24.8325,
+          "end": 25.0669,
+          "highlight": true,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "to",
+          "start": 25.078,
+          "end": 25.1338,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "take",
+          "start": 25.145,
+          "end": 25.357,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "all",
+          "start": 25.3682,
+          "end": 25.4687,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "the",
+          "start": 25.4798,
+          "end": 25.5468,
+          "highlight": false,
+          "scene_id": "pressure_route"
+        },
+        {
+          "word": "pressure",
+          "start": 25.558,
+          "end": 25.9709,
+          "highlight": true,
+          "scene_id": "pressure_route"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "failsafe_crack",
+      "text": "That way, if the outer pane ever cracks, the untouched middle pane acts as a backup.",
+      "start": 26.468,
+      "end": 31.064,
+      "duration": 4.596,
+      "words": [
+        {
+          "word": "That",
+          "start": 26.568,
+          "end": 26.7912,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "way",
+          "start": 26.8024,
+          "end": 27.0479,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "if",
+          "start": 27.126,
+          "end": 27.2153,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "the",
+          "start": 27.2265,
+          "end": 27.3158,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "outer",
+          "start": 27.3269,
+          "end": 27.5948,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "pane",
+          "start": 27.606,
+          "end": 27.8403,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "ever",
+          "start": 27.8515,
+          "end": 27.9966,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "cracks",
+          "start": 28.0078,
+          "end": 28.4877,
+          "highlight": true,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "the",
+          "start": 28.6774,
+          "end": 28.7555,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "untouched",
+          "start": 28.7667,
+          "end": 29.1908,
+          "highlight": true,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "middle",
+          "start": 29.2019,
+          "end": 29.4363,
+          "highlight": true,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "pane",
+          "start": 29.4475,
+          "end": 29.7376,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "acts",
+          "start": 29.7488,
+          "end": 29.972,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "as",
+          "start": 29.9832,
+          "end": 30.0725,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "a",
+          "start": 30.0836,
+          "end": 30.1171,
+          "highlight": false,
+          "scene_id": "failsafe_crack"
+        },
+        {
+          "word": "backup",
+          "start": 30.1283,
+          "end": 30.5635,
+          "highlight": true,
+          "scene_id": "failsafe_crack"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "no_fog",
+      "text": "And it also lets trapped moisture escape, so the window never fogs up or freezes over.",
+      "start": 31.064,
+      "end": 35.996,
+      "duration": 4.932,
+      "words": [
+        {
+          "word": "And",
+          "start": 31.164,
+          "end": 31.3091,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "it",
+          "start": 31.3203,
+          "end": 31.3872,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "also",
+          "start": 31.3984,
+          "end": 31.6663,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "lets",
+          "start": 31.6774,
+          "end": 31.8894,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "trapped",
+          "start": 31.9006,
+          "end": 32.1908,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "moisture",
+          "start": 32.202,
+          "end": 32.5702,
+          "highlight": true,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "escape",
+          "start": 32.5814,
+          "end": 32.9609,
+          "highlight": true,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "so",
+          "start": 33.251,
+          "end": 33.3292,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "the",
+          "start": 33.3403,
+          "end": 33.4185,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "window",
+          "start": 33.4296,
+          "end": 33.7086,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "never",
+          "start": 33.7198,
+          "end": 33.9653,
+          "highlight": true,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "fogs",
+          "start": 33.9765,
+          "end": 34.3895,
+          "highlight": true,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "up",
+          "start": 34.4006,
+          "end": 34.568,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "or",
+          "start": 34.702,
+          "end": 34.7577,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "freezes",
+          "start": 34.7689,
+          "end": 35.1819,
+          "highlight": false,
+          "scene_id": "no_fog"
+        },
+        {
+          "word": "over",
+          "start": 35.193,
+          "end": 35.4943,
+          "highlight": false,
+          "scene_id": "no_fog"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "sunset_outro",
+      "text": "One tiny hole\u2014keeping you safe and your view crystal clear.",
+      "start": 35.996,
+      "end": 40.054,
+      "duration": 4.058,
+      "words": [
+        {
+          "word": "One",
+          "start": 36.096,
+          "end": 36.3192,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "tiny",
+          "start": 36.3304,
+          "end": 36.5871,
+          "highlight": true,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "hole",
+          "start": 36.5983,
+          "end": 36.8884,
+          "highlight": true,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "keeping",
+          "start": 37.067,
+          "end": 37.3349,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "you",
+          "start": 37.346,
+          "end": 37.4465,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "safe",
+          "start": 37.4576,
+          "end": 37.8706,
+          "highlight": true,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "and",
+          "start": 37.971,
+          "end": 38.0603,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "your",
+          "start": 38.0715,
+          "end": 38.1831,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "view",
+          "start": 38.1942,
+          "end": 38.3505,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "crystal",
+          "start": 38.3616,
+          "end": 38.7188,
+          "highlight": false,
+          "scene_id": "sunset_outro"
+        },
+        {
+          "word": "clear",
+          "start": 38.7299,
+          "end": 39.0759,
+          "highlight": true,
+          "scene_id": "sunset_outro"
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Have",
+      "start": 0.1,
+      "end": 0.2674,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "you",
+      "start": 0.2786,
+      "end": 0.3455,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "ever",
+      "start": 0.3567,
+      "end": 0.4906,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "wondered",
+      "start": 0.5018,
+      "end": 0.725,
+      "highlight": true,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "why",
+      "start": 0.7362,
+      "end": 0.9147,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "airplane",
+      "start": 0.937,
+      "end": 1.3165,
+      "highlight": true,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "windows",
+      "start": 1.3277,
+      "end": 1.6625,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "have",
+      "start": 1.6737,
+      "end": 1.8076,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "this",
+      "start": 1.8188,
+      "end": 1.9527,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "tiny",
+      "start": 1.9638,
+      "end": 2.2205,
+      "highlight": true,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "hole",
+      "start": 2.2317,
+      "end": 2.4326,
+      "highlight": true,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "at",
+      "start": 2.4438,
+      "end": 2.4995,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "the",
+      "start": 2.5107,
+      "end": 2.5777,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "bottom",
+      "start": 2.5888,
+      "end": 2.9125,
+      "highlight": false,
+      "scene_id": "hook_window"
+    },
+    {
+      "word": "At",
+      "start": 3.54,
+      "end": 3.7298,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "thirty-five",
+      "start": 3.7409,
+      "end": 4.2877,
+      "highlight": true,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "thousand",
+      "start": 4.2989,
+      "end": 4.6449,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "feet",
+      "start": 4.6561,
+      "end": 4.9128,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "the",
+      "start": 5.203,
+      "end": 5.2811,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "air",
+      "start": 5.2923,
+      "end": 5.4931,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "outside",
+      "start": 5.5043,
+      "end": 5.9395,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "is",
+      "start": 5.9507,
+      "end": 6.0512,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "freezing",
+      "start": 6.0623,
+      "end": 6.5199,
+      "highlight": true,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "and",
+      "start": 6.5534,
+      "end": 6.6427,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "way",
+      "start": 6.6538,
+      "end": 6.7877,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "too",
+      "start": 6.7989,
+      "end": 7.011,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "thin",
+      "start": 7.0221,
+      "end": 7.223,
+      "highlight": true,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "to",
+      "start": 7.2342,
+      "end": 7.3012,
+      "highlight": false,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "breathe",
+      "start": 7.3123,
+      "end": 7.6918,
+      "highlight": true,
+      "scene_id": "cabin_pressure"
+    },
+    {
+      "word": "To",
+      "start": 8.304,
+      "end": 8.4491,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "keep",
+      "start": 8.4603,
+      "end": 8.6053,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "you",
+      "start": 8.6165,
+      "end": 8.7058,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "alive",
+      "start": 8.717,
+      "end": 9.1187,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "the",
+      "start": 9.2527,
+      "end": 9.342,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "cabin",
+      "start": 9.3531,
+      "end": 9.6545,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "is",
+      "start": 9.6656,
+      "end": 9.7773,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "pressurized",
+      "start": 9.7884,
+      "end": 10.4357,
+      "highlight": true,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "and",
+      "start": 10.6143,
+      "end": 10.7147,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "that",
+      "start": 10.7259,
+      "end": 10.8375,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "window",
+      "start": 10.8486,
+      "end": 11.1723,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "is",
+      "start": 11.1835,
+      "end": 11.3174,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "actually",
+      "start": 11.3397,
+      "end": 11.7638,
+      "highlight": false,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "three",
+      "start": 11.775,
+      "end": 12.0429,
+      "highlight": true,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "separate",
+      "start": 12.054,
+      "end": 12.4,
+      "highlight": true,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "layers",
+      "start": 12.4111,
+      "end": 12.8353,
+      "highlight": true,
+      "scene_id": "three_panes"
+    },
+    {
+      "word": "The",
+      "start": 13.452,
+      "end": 13.6194,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "inner",
+      "start": 13.6306,
+      "end": 13.8203,
+      "highlight": true,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "pane",
+      "start": 13.8315,
+      "end": 13.9989,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "you",
+      "start": 14.01,
+      "end": 14.0882,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "touch",
+      "start": 14.0993,
+      "end": 14.4007,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "is",
+      "start": 14.4118,
+      "end": 14.49,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "just",
+      "start": 14.5011,
+      "end": 14.7243,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "thin",
+      "start": 14.7355,
+      "end": 14.8918,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "plastic",
+      "start": 14.9029,
+      "end": 15.3158,
+      "highlight": true,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "to",
+      "start": 15.327,
+      "end": 15.394,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "stop",
+      "start": 15.4051,
+      "end": 15.6953,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "passengers",
+      "start": 15.7065,
+      "end": 16.2757,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "from",
+      "start": 16.2868,
+      "end": 16.4319,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "scratching",
+      "start": 16.4431,
+      "end": 16.856,
+      "highlight": true,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "the",
+      "start": 16.8672,
+      "end": 16.9453,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "real",
+      "start": 16.9565,
+      "end": 17.1685,
+      "highlight": true,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "glass",
+      "start": 17.1797,
+      "end": 17.6484,
+      "highlight": false,
+      "scene_id": "scratch_pane"
+    },
+    {
+      "word": "The",
+      "start": 18.264,
+      "end": 18.4091,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "tiny",
+      "start": 18.4203,
+      "end": 18.6881,
+      "highlight": true,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "hole",
+      "start": 18.6993,
+      "end": 18.9671,
+      "highlight": true,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "is",
+      "start": 18.9783,
+      "end": 19.0676,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "drilled",
+      "start": 19.0788,
+      "end": 19.3913,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "through",
+      "start": 19.4024,
+      "end": 19.4917,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "the",
+      "start": 19.5028,
+      "end": 19.5698,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "middle",
+      "start": 19.581,
+      "end": 19.8042,
+      "highlight": true,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "pane",
+      "start": 19.8153,
+      "end": 20.1502,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "it's",
+      "start": 20.4515,
+      "end": 20.5408,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "called",
+      "start": 20.552,
+      "end": 20.7863,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "a",
+      "start": 20.7975,
+      "end": 20.831,
+      "highlight": false,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "bleed",
+      "start": 20.8421,
+      "end": 21.0877,
+      "highlight": true,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "hole",
+      "start": 21.0988,
+      "end": 21.4225,
+      "highlight": true,
+      "scene_id": "bleed_hole"
+    },
+    {
+      "word": "It",
+      "start": 22.02,
+      "end": 22.1986,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "lets",
+      "start": 22.2098,
+      "end": 22.3548,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "cabin",
+      "start": 22.366,
+      "end": 22.6562,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "air",
+      "start": 22.6673,
+      "end": 22.7901,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "pass",
+      "start": 22.8013,
+      "end": 23.0803,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "into",
+      "start": 23.0914,
+      "end": 23.2142,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "the",
+      "start": 23.2254,
+      "end": 23.3147,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "gap",
+      "start": 23.3258,
+      "end": 23.6271,
+      "highlight": true,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "forcing",
+      "start": 23.895,
+      "end": 24.2187,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "the",
+      "start": 24.2298,
+      "end": 24.308,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "thick",
+      "start": 24.3191,
+      "end": 24.587,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "outer",
+      "start": 24.5981,
+      "end": 24.8213,
+      "highlight": true,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "pane",
+      "start": 24.8325,
+      "end": 25.0669,
+      "highlight": true,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "to",
+      "start": 25.078,
+      "end": 25.1338,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "take",
+      "start": 25.145,
+      "end": 25.357,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "all",
+      "start": 25.3682,
+      "end": 25.4687,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "the",
+      "start": 25.4798,
+      "end": 25.5468,
+      "highlight": false,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "pressure",
+      "start": 25.558,
+      "end": 25.9709,
+      "highlight": true,
+      "scene_id": "pressure_route"
+    },
+    {
+      "word": "That",
+      "start": 26.568,
+      "end": 26.7912,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "way",
+      "start": 26.8024,
+      "end": 27.0479,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "if",
+      "start": 27.126,
+      "end": 27.2153,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "the",
+      "start": 27.2265,
+      "end": 27.3158,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "outer",
+      "start": 27.3269,
+      "end": 27.5948,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "pane",
+      "start": 27.606,
+      "end": 27.8403,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "ever",
+      "start": 27.8515,
+      "end": 27.9966,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "cracks",
+      "start": 28.0078,
+      "end": 28.4877,
+      "highlight": true,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "the",
+      "start": 28.6774,
+      "end": 28.7555,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "untouched",
+      "start": 28.7667,
+      "end": 29.1908,
+      "highlight": true,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "middle",
+      "start": 29.2019,
+      "end": 29.4363,
+      "highlight": true,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "pane",
+      "start": 29.4475,
+      "end": 29.7376,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "acts",
+      "start": 29.7488,
+      "end": 29.972,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "as",
+      "start": 29.9832,
+      "end": 30.0725,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "a",
+      "start": 30.0836,
+      "end": 30.1171,
+      "highlight": false,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "backup",
+      "start": 30.1283,
+      "end": 30.5635,
+      "highlight": true,
+      "scene_id": "failsafe_crack"
+    },
+    {
+      "word": "And",
+      "start": 31.164,
+      "end": 31.3091,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "it",
+      "start": 31.3203,
+      "end": 31.3872,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "also",
+      "start": 31.3984,
+      "end": 31.6663,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "lets",
+      "start": 31.6774,
+      "end": 31.8894,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "trapped",
+      "start": 31.9006,
+      "end": 32.1908,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "moisture",
+      "start": 32.202,
+      "end": 32.5702,
+      "highlight": true,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "escape",
+      "start": 32.5814,
+      "end": 32.9609,
+      "highlight": true,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "so",
+      "start": 33.251,
+      "end": 33.3292,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "the",
+      "start": 33.3403,
+      "end": 33.4185,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "window",
+      "start": 33.4296,
+      "end": 33.7086,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "never",
+      "start": 33.7198,
+      "end": 33.9653,
+      "highlight": true,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "fogs",
+      "start": 33.9765,
+      "end": 34.3895,
+      "highlight": true,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "up",
+      "start": 34.4006,
+      "end": 34.568,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "or",
+      "start": 34.702,
+      "end": 34.7577,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "freezes",
+      "start": 34.7689,
+      "end": 35.1819,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "over",
+      "start": 35.193,
+      "end": 35.4943,
+      "highlight": false,
+      "scene_id": "no_fog"
+    },
+    {
+      "word": "One",
+      "start": 36.096,
+      "end": 36.3192,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "tiny",
+      "start": 36.3304,
+      "end": 36.5871,
+      "highlight": true,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "hole",
+      "start": 36.5983,
+      "end": 36.8884,
+      "highlight": true,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "keeping",
+      "start": 37.067,
+      "end": 37.3349,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "you",
+      "start": 37.346,
+      "end": 37.4465,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "safe",
+      "start": 37.4576,
+      "end": 37.8706,
+      "highlight": true,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "and",
+      "start": 37.971,
+      "end": 38.0603,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "your",
+      "start": 38.0715,
+      "end": 38.1831,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "view",
+      "start": 38.1942,
+      "end": 38.3505,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "crystal",
+      "start": 38.3616,
+      "end": 38.7188,
+      "highlight": false,
+      "scene_id": "sunset_outro"
+    },
+    {
+      "word": "clear",
+      "start": 38.7299,
+      "end": 39.0759,
+      "highlight": true,
+      "scene_id": "sunset_outro"
+    }
+  ]
+}
