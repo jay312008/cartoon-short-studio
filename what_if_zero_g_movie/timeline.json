@@ -1,0 +1,78 @@
+{
+  "total_duration": 68.64,
+  "fps": 24,
+  "scenes": [
+    {
+      "id": "01_hook_city",
+      "shot": "wide_street",
+      "badge": "09:59:50 AM",
+      "text": "What if gravity turned off for ten seconds every single hour? Picture a normal sunny morning in your neighborhood. The tram is rolling past the corner shops, and people are walking to work.",
+      "start": 0.0,
+      "end": 9.528,
+      "duration": 9.528
+    },
+    {
+      "id": "02_sidewalk_walk",
+      "shot": "side_track",
+      "badge": "09:59:55 AM",
+      "text": "You're strolling past the bakery, coffee in hand, completely relaxed. You have no idea that in five seconds, the entire planet is about to let go.",
+      "start": 9.528,
+      "end": 18.312,
+      "duration": 8.784
+    },
+    {
+      "id": "03_countdown_realize",
+      "shot": "closeup_worried",
+      "badge": "10:00:00 \u2014 ZERO-G!",
+      "text": "The clock strikes ten. Suddenly, your stomach drops. Your shoes lift an inch off the pavement... and every single person on the street freezes in shock.",
+      "start": 18.312,
+      "end": 26.448,
+      "duration": 8.136
+    },
+    {
+      "id": "04_zero_g_lift",
+      "shot": "zero_g_wide",
+      "badge": "T+03s FLOATING",
+      "text": "Within three seconds, you and everyone around you are drifting twenty feet into the sky! Bicycles, coffee cups, and street cones float right beside you.",
+      "start": 26.448,
+      "end": 34.872,
+      "duration": 8.424
+    },
+    {
+      "id": "05_zero_g_closeup",
+      "shot": "zero_g_closeup",
+      "badge": "T+07s NO GRIP",
+      "text": "You wave your arms trying to swim back down, but air gives you almost zero push. If you didn't grab a lamppost or balcony railing in time, you're stuck up here.",
+      "start": 34.872,
+      "end": 43.464,
+      "duration": 8.592
+    },
+    {
+      "id": "06_gravity_returns",
+      "shot": "drop_landing",
+      "badge": "10:00:10 \u2014 GRAVITY ON!",
+      "text": "Then, at ten seconds sharp... gravity snaps back on! Everyone drops straight down toward the street, scrambling to land on awnings and soft bushes.",
+      "start": 43.464,
+      "end": 51.984,
+      "duration": 8.52
+    },
+    {
+      "id": "07_city_adapts",
+      "shot": "street_adapt",
+      "badge": "1 HOUR LATER",
+      "text": "Within a single week, the entire city changes forever. Every sidewalk gets heavy steel grab-bars, and every citizen wears a countdown watch on their wrist.",
+      "start": 51.984,
+      "end": 60.432,
+      "duration": 8.448
+    },
+    {
+      "id": "08_ending_hook",
+      "shot": "sunset_outro",
+      "badge": "10:59:58 AM",
+      "text": "You step outside, check your watch, and grip the railing just in time. Because in this city... ten seconds in the sky is just part of your morning commute.",
+      "start": 60.432,
+      "end": 68.64,
+      "duration": 8.208
+    }
+  ]
+}

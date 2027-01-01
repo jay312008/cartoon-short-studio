@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; width: 1280px; height: 720px; overflow: hidden; background: #cfe6fb; font-family: 'Segoe UI', Arial, sans-serif; }
+  canvas { display: block; width: 1280px; height: 720px; }
+  #badge {
+    position: absolute; top: 26px; left: 32px;
+    background: #1A1840; color: #FFF8E7;
+    border: 4px solid #FFE082; border-radius: 999px;
+    padding: 10px 26px; font-size: 24px; font-weight: 900;
+    letter-spacing: 1px; box-shadow: 0 6px 18px rgba(0,0,0,0.32);
+    z-index: 10;
+  }
+  #badge.alert { background: #E53935; border-color: #FFFFFF; color: #FFFFFF; }
+</style>
+</head>
+<body>
+<div id="badge">09:59:50 AM</div>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+    "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+
+const W = 960, H = 540;
+const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
+renderer.setSize(W, H);
+renderer.setPixelRatio(1);
+renderer.shadowMap.enabled = false;
+renderer.outputColorSpace = THREE.SRGBColorSpace;
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.08;
+document.body.appendChild(renderer.domElement);
+
+const pmrem = new THREE.PMREMGenerator(renderer);
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xd2e9ff);
+scene.fog = new THREE.Fog(0xdceeff, 11, 28);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+
+const camera = new THREE.PerspectiveCamera(38, W / H, 0.08, 80);
+
+const sun = new THREE.DirectionalLight(0xffe7c2, 2.3);
+sun.position.set(8, 14, 10);
+sun.castShadow = false;
+scene.add(sun);
+
+// Continuous extended ground/street plane so diorama edges NEVER show!
+const groundMat = new THREE.MeshStandardMaterial({ color: 0x3b3d46, roughness: 0.92 });
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(80, 80), groundMat);
+ground.rotation.x = -Math.PI / 2;
+ground.position.y = -2.02;
+ground.receiveShadow = true;
+scene.add(ground);
+
+// Road markings in front of the sculpted street
+const paintMat = new THREE.MeshStandardMaterial({ color: 0xf4efe4, roughness: 0.7 });
+for (let i = -10; i <= 10; i++) {
+  const dash = new THREE.Mesh(new THREE.BoxGeometry(0.55, 0.01, 0.10), paintMat);
+  dash.position.set(i * 1.4, -2.01, 3.2);
+  scene.add(dash);
+}
+
+const dracoLoader = new DRACOLoader();
+dracoLoader.setDecoderPath('https://unpkg.com/three@0.160.0/examples/jsm/libs/draco/gltf/');
+const loader = new GLTFLoader();
+loader.setDRACOLoader(dracoLoader);
+
+const texLoader = new THREE.TextureLoader();
+const sprites = {};
+let hero = null;
+let npcs = [];
+let mixer = null;
+let timeline = null;
+
+window.cityReady = false;
+
+loader.load('./LittlestTokyo.glb', (gltf) => {
+  const heroBlock = gltf.scene;
+  heroBlock.position.set(0, 0, 0);
+  heroBlock.scale.set(0.01, 0.01, 0.01);
+  heroBlock.traverse((o) => {
+    if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; }
+  });
+  scene.add(heroBlock);
+
+  if (gltf.animations && gltf.animations.length > 0) {
+    mixer = new THREE.AnimationMixer(heroBlock);
+    mixer.clipAction(gltf.animations[0]).play();
+  }
+  window.cityReady = true;
+});
+
+const npcConfigs = [
+  { id: 'npc1', x0: -1.6, z: 2.45, vx:  0.22, ph: 0 },
+  { id: 'npc2', x0:  2.2, z: 2.55, vx: -0.18, ph: 1 },
+  { id: 'npc3', x0: -2.6, z: 2.75, vx:  0.25, ph: 2 },
+  { id: 'npc4', x0:  1.4, z: 2.85, vx: -0.20, ph: 3 },
+  { id: 'npc1', x0: -0.5, z: 2.95, vx:  0.16, ph: 1 },
+];
+
+window.initEpisode = (dataMap, tl) => {
+  timeline = tl;
+  for (const [k, url] of Object.entries(dataMap)) {
+    const tex = texLoader.load(url);
+    tex.colorSpace = THREE.SRGBColorSpace;
+    sprites[k] = new THREE.MeshBasicMaterial({
+      map: tex, alphaTest: 0.4, transparent: true, side: THREE.DoubleSide
+    });
+  }
+  hero = new THREE.Mesh(new THREE.PlaneGeometry(0.92, 0.92), sprites['hero_front_0']);
+  scene.add(hero);
+
+  npcs = npcConfigs.map((cfg) => {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(0.88, 0.88), sprites[`${cfg.id}_front_0`]);
+    scene.add(m);
+    return { mesh: m, cfg };
+  });
+};
+
+const badgeEl = document.getElementById('badge');
+const GROUND_Y = -1.56;
+
+window.renderFrame = (f) => {
+  const t = f / 24.0;
+  if (mixer) mixer.setTime(t);
+
+  // Find active scene
+  let sc = timeline.scenes[timeline.scenes.length - 1];
+  for (const s of timeline.scenes) {
+    if (t >= s.start && t < s.end) { sc = s; break; }
+  }
+  const u = Math.min(1, Math.max(0, (t - sc.start) / Math.max(0.01, sc.duration)));
+  badgeEl.textContent = sc.badge;
+  badgeEl.className = (sc.badge.includes('ZERO-G') || sc.badge.includes('FLOATING') || sc.badge.includes('GRAVITY ON')) ? 'alert' : '';
+
+  // Warm sunset tint on outro
+  if (sc.shot === 'sunset_outro') {
+    scene.background.setHex(0xffc996);
+    scene.fog.color.setHex(0xffcfa0);
+    sun.color.setHex(0xffb56b);
+  } else {
+    scene.background.setHex(0xd2e9ff);
+    scene.fog.color.setHex(0xdceeff);
+    sun.color.setHex(0xffe7c2);
+  }
+
+  const walkPh = Math.floor(f / 4) % 4;
+
+  // Update NPCs
+  for (const n of npcs) {
+    const ph = (walkPh + n.cfg.ph) % 4;
+    const xPos = n.cfg.x0 + n.cfg.vx * (t % 12);
+    if (sc.shot === 'zero_g_wide' || sc.shot === 'zero_g_closeup') {
+      const lift = (sc.shot === 'zero_g_wide') ? (u * 1.8 + 0.3) : (1.8 + Math.sin(t * 2 + n.cfg.ph) * 0.25);
+      n.mesh.position.set(xPos, GROUND_Y + lift, n.cfg.z);
+      n.mesh.rotation.z = Math.sin(t * 3 + n.cfg.ph) * 0.2;
+      n.mesh.material = sprites[`${n.cfg.id}_float_${ph}`];
+    } else if (sc.shot === 'drop_landing') {
+      const drop = Math.max(0, (1 - Math.min(1, u * 1.6)) * 1.9);
+      n.mesh.position.set(xPos, GROUND_Y + drop, n.cfg.z);
+      n.mesh.rotation.z = drop > 0.1 ? 0.15 : 0;
+      n.mesh.material = drop > 0.1 ? sprites[`${n.cfg.id}_float_${ph}`] : sprites[`${n.cfg.id}_front_${ph}`];
+    } else {
+      n.mesh.position.set(xPos, GROUND_Y, n.cfg.z);
+      n.mesh.rotation.z = 0;
+      n.mesh.material = sprites[`${n.cfg.id}_front_${ph}`];
+    }
+  }
+
+  // Hero & Camera per shot (framed tight inside the sculpted street!)
+  hero.rotation.set(0, 0, 0);
+  if (sc.shot === 'wide_street') {
+    const hx = -0.2 + u * 0.9;
+    hero.position.set(hx, GROUND_Y, 2.55);
+    hero.material = sprites[`hero_front_${walkPh}`];
+    camera.fov = 36; camera.updateProjectionMatrix();
+    camera.position.set(0.2 + u * 0.4, -0.75, 5.8 - u * 0.5);
+    camera.lookAt(0.2, -0.95, 0.8);
+
+  } else if (sc.shot === 'side_track') {
+    // Hero walks screen-right (+X) in front of the sculpted storefronts!
+    const hx = -1.2 + u * 2.2;
+    hero.position.set(hx, GROUND_Y, 2.50);
+    hero.material = sprites[`hero_side_${walkPh}`];
+    camera.fov = 34; camera.updateProjectionMatrix();
+    camera.position.set(hx - 0.1, -1.18, 4.75);
+    camera.lookAt(hx + 0.15, -1.12, 1.5);
+
+  } else if (sc.shot === 'closeup_worried') {
+    const lift = u > 0.65 ? (u - 0.65) * 0.45 : 0;
+    hero.position.set(0.85, GROUND_Y + lift, 2.55);
+    hero.material = (u < 0.55) ? sprites['hero_worried'] : sprites['hero_shocked'];
+    camera.fov = 31 - u * 3.5; camera.updateProjectionMatrix();
+    camera.position.set(0.90, -1.28 + lift * 0.5, 3.85 - u * 0.25);
+    camera.lookAt(0.85, -1.32 + lift, 2.55);
+
+  } else if (sc.shot === 'zero_g_wide') {
+    const lift = u * 2.1 + 0.2;
+    hero.position.set(0.6 + Math.sin(u * 4) * 0.2, GROUND_Y + lift, 2.55);
+    hero.rotation.z = Math.sin(u * 4) * 0.18;
+    hero.material = sprites[`hero_float_${walkPh}`];
+    camera.fov = 40; camera.updateProjectionMatrix();
+    camera.position.set(0.4, -0.8 + u * 1.4, 5.6 + u * 1.1);
+    camera.lookAt(0.4, -0.6 + u * 1.5, 1.2);
+
+  } else if (sc.shot === 'zero_g_closeup') {
+    const lift = 1.9 + Math.sin(u * 5) * 0.18;
+    hero.position.set(0.75, GROUND_Y + lift, 2.55);
+    hero.rotation.z = Math.sin(u * 5) * 0.15;
+    hero.material = sprites[`hero_float_${walkPh}`];
+    camera.fov = 32; camera.updateProjectionMatrix();
+    camera.position.set(0.85, GROUND_Y + lift + 0.18, 4.1);
+    camera.lookAt(0.75, GROUND_Y + lift + 0.12, 2.55);
+
+  } else if (sc.shot === 'drop_landing') {
+    const drop = Math.max(0, (1 - Math.min(1, u * 1.55)) * 2.2);
+    hero.position.set(0.75, GROUND_Y + drop, 2.55);
+    hero.material = drop > 0.12 ? sprites[`hero_float_${walkPh}`] : sprites['hero_worried'];
+    camera.fov = 38; camera.updateProjectionMatrix();
+    camera.position.set(0.6, -0.6 - (1 - drop / 2.2) * 0.5, 5.5);
+    camera.lookAt(0.6, -1.0 + drop * 0.5, 2.0);
+
+  } else if (sc.shot === 'street_adapt') {
+    const hx = -0.8 + u * 1.8;
+    hero.position.set(hx, GROUND_Y, 2.55);
+    hero.material = sprites[`hero_side_${walkPh}`];
+    camera.fov = 35; camera.updateProjectionMatrix();
+    camera.position.set(hx, -1.12, 4.9);
+    camera.lookAt(hx + 0.1, -1.05, 1.5);
+
+  } else {
+    // sunset_outro
+    hero.position.set(0.85, GROUND_Y, 2.55);
+    hero.material = sprites['hero_front_0'];
+    camera.fov = 36; camera.updateProjectionMatrix();
+    camera.position.set(0.85 - u * 0.6, -1.05 + u * 0.35, 4.4 + u * 1.4);
+    camera.lookAt(0.6, -1.0, 1.5);
+  }
+
+  for (const n of npcs) n.mesh.lookAt(camera.position.x, n.mesh.position.y, camera.position.z);
+  renderer.render(scene, camera);
+};
+</script>
+</body>
+</html>
